@@ -1,0 +1,162 @@
+import { Link, useParams } from 'react-router-dom'
+import { Info, PlayCircle, Terminal, Users } from 'lucide-react'
+import PageHeader from '../components/PageHeader'
+import Panel from '../components/Panel'
+import QueryView from '../components/QueryView'
+import KeyValuePanel from '../components/KeyValuePanel'
+import DataTable from '../components/DataTable'
+import EmptyState from '../components/EmptyState'
+import RiskBadge from '../components/RiskBadge'
+import SessionLink from '../components/SessionLink'
+import Timestamp from '../components/Timestamp'
+import LoadingSkeleton from '../components/LoadingSkeleton'
+import { useAttacker } from '../hooks/useApi'
+import type { Session } from '../types/api'
+import { eventLabel, formatDuration, formatNumber } from '../utils/format'
+
+function Bars({ items }: { items: { label: string; count: number }[] }) {
+  const max = Math.max(1, ...items.map((i) => i.count))
+  return (
+    <ul className="space-y-2">
+      {items.map((item) => (
+        <li key={item.label}>
+          <div className="mb-1 flex justify-between text-xs">
+            <span className="text-fg-soft">{item.label}</span>
+            <span className="font-mono text-muted">{item.count}</span>
+          </div>
+          <div className="h-2 rounded-full bg-raised">
+            <div className="h-2 rounded-full bg-accent" style={{ width: `${(item.count / max) * 100}%` }} />
+          </div>
+        </li>
+      ))}
+    </ul>
+  )
+}
+
+export default function AttackerDetail() {
+  const { attackerId = '' } = useParams()
+  const attacker = useAttacker(attackerId)
+
+  return (
+    <div>
+      <QueryView query={attacker} loading={<LoadingSkeleton variant="header" />} errorTitle="Attacker could not be loaded">
+        {(a) => (
+          <>
+            <PageHeader
+              breadcrumb={[{ label: 'Attackers', to: '/attackers' }, { label: a.name }]}
+              eyebrow={a.kind === 'lab_attacker' ? 'Lab attacker' : 'Source-IP group'}
+              title={a.name}
+              description={a.attacker_type ?? undefined}
+              actions={
+                <>
+                  <Link className="btn" to={`/sessions?attacker=${encodeURIComponent(a.id)}`}>
+                    Sessions
+                  </Link>
+                  <Link className="btn btn-primary" to={`/playback?attacker=${encodeURIComponent(a.id)}`}>
+                    <PlayCircle size={15} aria-hidden="true" /> Replay activity
+                  </Link>
+                </>
+              }
+            />
+            <div role="note" className="mb-5 flex items-start gap-3 rounded-xl border border-line bg-card px-4 py-3 text-[13px] text-muted">
+              <Info size={16} className="mt-0.5 shrink-0 text-accent" aria-hidden="true" />
+              <p>{a.note}</p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-5 xl:grid-cols-3">
+              <Panel title="Identity within the lab" className="xl:col-span-2" bodyClassName="p-4 md:p-5">
+                <KeyValuePanel
+                  columns={3}
+                  items={[
+                    { label: 'Attacker ID', value: a.id, copy: a.id, mono: true },
+                    { label: 'Profile', value: a.profile },
+                    { label: 'Category', value: a.category },
+                    { label: 'Source IP', value: a.source_ip, copy: a.source_ip, mono: true },
+                    { label: 'Container / source', value: a.source_identifier, mono: true },
+                    { label: 'Client fingerprint', value: a.client_fingerprint ?? a.clients.join(', '), mono: true },
+                    { label: 'Lab run', value: a.run_name ?? a.lab_run_id },
+                    { label: 'First seen', value: <Timestamp value={a.first_seen} /> },
+                    { label: 'Last seen', value: <Timestamp value={a.last_seen} /> },
+                  ]}
+                />
+              </Panel>
+              <Panel title="Activity summary" bodyClassName="p-4 md:p-5">
+                <div className="mb-4 flex items-center justify-between">
+                  <span className="text-sm text-muted">Highest stored risk</span>
+                  <RiskBadge level={a.highest_risk_level} score={a.highest_risk} showScore size="md" />
+                </div>
+                <dl className="grid grid-cols-2 gap-3">
+                  {[
+                    ['SSH sessions', a.ssh_sessions],
+                    ['HTTP sessions', a.http_sessions],
+                    ['Events', a.event_count],
+                    ['ML anomalies', a.ml_anomalies],
+                  ].map(([label, value]) => (
+                    <div key={label as string} className="soft-panel px-3 py-2">
+                      <dt className="text-xs text-muted">{label}</dt>
+                      <dd className="font-mono text-lg font-semibold text-fg">{formatNumber(value)}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </Panel>
+            </div>
+
+            <Panel title="Sessions" description="Every stored session linked to this source." className="mt-5">
+              <DataTable<Session>
+                caption="Sessions of this attacker"
+                rows={a.sessions}
+                rowKey={(s) => s.session_id}
+                empty={<EmptyState icon={Users} title="No sessions linked" message="Sessions are linked after the logs are exported and the pipeline runs." compact />}
+                columns={[
+                  { key: 'id', header: 'Session', render: (s) => <SessionLink sessionId={s.session_id} /> },
+                  { key: 'svc', header: 'Service', render: (s) => <span className="chip">{s.service}</span> },
+                  { key: 'ip', header: 'Recorded source IP', render: (s) => <span className="font-mono">{s.source_ip ?? '—'}</span> },
+                  { key: 'start', header: 'Started', render: (s) => <Timestamp value={s.first_seen} /> },
+                  { key: 'dur', header: 'Duration', align: 'right', render: (s) => <span className="font-mono">{formatDuration(s.duration_seconds)}</span> },
+                  { key: 'ev', header: 'Events', align: 'right', render: (s) => <span className="font-mono">{formatNumber(s.event_count)}</span> },
+                  { key: 'risk', header: 'Risk', render: (s) => <RiskBadge level={s.risk_level} score={s.risk_score} showScore /> },
+                ]}
+              />
+            </Panel>
+
+            <div className="mt-5 grid grid-cols-1 gap-5 xl:grid-cols-2">
+              <Panel title="Shell commands" description="Typed into Cowrie's emulated shell (never executed on a real host)." bodyClassName="p-4 md:p-5">
+                {a.commands.length === 0 ? (
+                  <EmptyState icon={Terminal} title="No shell commands" compact />
+                ) : (
+                  <ol className="space-y-1.5">
+                    {a.commands.map((c, i) => (
+                      <li key={`${c.session_id}-${i}`} className="flex items-baseline gap-3 text-[13px]">
+                        <span className="w-6 shrink-0 text-right font-mono text-xs text-faint">{i + 1}</span>
+                        <code className="code-block flex-1 py-1">{c.command}</code>
+                      </li>
+                    ))}
+                  </ol>
+                )}
+              </Panel>
+              <Panel title="Behaviour" description="SSH attack-chain stages and HTTP decoy activity, counted from stored events." bodyClassName="space-y-5 p-4 md:p-5">
+                {a.stages.length > 0 && <Bars items={a.stages.map((s) => ({ label: s.stage, count: s.count }))} />}
+                {a.http_activity.length > 0 && <Bars items={a.http_activity.map((h) => ({ label: eventLabel(h.event_type), count: h.count }))} />}
+                {a.logins.length > 0 && (
+                  <div>
+                    <p className="mb-2 text-xs font-semibold text-muted">Authentication</p>
+                    <ul className="flex flex-wrap gap-2">
+                      {a.logins.map((l) => (
+                        <li key={`${l.event_type}-${l.username}`} className="chip">
+                          {l.event_type.endsWith('failed') ? 'Failed' : 'Accepted'}: <span className="font-mono">{l.username ?? '—'}</span> ×{l.count}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+                {!a.stages.length && !a.http_activity.length && !a.logins.length && (
+                  <EmptyState title="No behaviour recorded yet" compact />
+                )}
+              </Panel>
+            </div>
+          </>
+        )}
+      </QueryView>
+    </div>
+  )
+}

@@ -1,0 +1,16 @@
+{
+ "checked_at": "2026-12-02T18:20:34+00:00",
+ "public_ip": "182.179.174.119",
+ "public_ip_class": "public",
+ "service": "https://api.ipify.org",
+ "lan_ip": "10.164.38.45",
+ "lan_ip_class": "private",
+ "interface": "wlp0s20f3",
+ "router": "10.164.38.103",
+ "local_ips": [
+  "10.164.38.45"
+ ],
+ "cgnat": "check router",
+ "reachable_verified": false,
+ "note": "The public IP belongs to the internet connection. Reachability is only proven by a test from an external network."
+}

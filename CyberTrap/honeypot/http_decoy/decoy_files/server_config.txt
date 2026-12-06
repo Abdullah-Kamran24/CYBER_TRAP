@@ -1,0 +1,8 @@
+SIMULATED SERVER CONFIGURATION
+
+Environment: CyberTrap Lab
+Server: demo.internal
+Database: synthetic_database
+Access Token: CT_DEMO_TOKEN_001
+
+This is a nonfunctional laboratory token.

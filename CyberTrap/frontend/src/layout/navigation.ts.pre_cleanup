@@ -1,0 +1,92 @@
+import {
+  Activity,
+  Bot,
+  BrainCircuit,
+  FileText,
+  Fingerprint,
+  GitBranch,
+  Globe2,
+  LayoutDashboard,
+  ListTree,
+  Network,
+  Server,
+  Settings,
+  ShieldAlert,
+  FileLock2,
+  Users,
+  Workflow,
+  type LucideIcon,
+} from 'lucide-react'
+
+export interface NavItem {
+  to: string
+  label: string
+  number: string
+  icon: LucideIcon
+  description: string
+  /** Older paths that still open this page (kept so bookmarks and links keep working). */
+  aliases?: string[]
+}
+
+export interface NavGroup {
+  label: string
+  items: NavItem[]
+}
+
+export const NAV_GROUPS: NavGroup[] = [
+  {
+    label: 'Overview',
+    items: [
+      { to: '/', number: '01', label: 'Dashboard', icon: LayoutDashboard, description: 'Security statistics, activity and honeypot health' },
+    ],
+  },
+  {
+    label: 'Monitoring',
+    items: [
+      { to: '/monitoring', number: '02', label: 'Live Monitoring', icon: Activity, description: 'Events as they are captured (live stream)' },
+      { to: '/attackers', number: '03', label: 'Attackers', icon: Users, description: 'Lab attacker identities and source-IP groups' },
+      { to: '/sessions', number: '04', label: 'Sessions', icon: ListTree, description: 'All SSH and HTTP sessions with risk and ML results' },
+      { to: '/attack-chains', number: '05', label: 'Attack Chains', icon: GitBranch, description: 'Chronological session reconstruction' },
+      { to: '/threat-intel', number: '06', label: 'Global Threat Intelligence', icon: Globe2, description: 'Lab topology, genuine GeoIP data and a separate synthetic preview', aliases: ['/map'] },
+      { to: '/topology', number: '07', label: 'Lab Topology', icon: Workflow, description: 'Live lab nodes, connections and attack playback' },
+    ],
+  },
+  {
+    label: 'Intelligence',
+    items: [
+      { to: '/behavior', number: '08', label: 'Behaviour Analysis', icon: Network, description: 'Behaviour similarity and session comparison' },
+      { to: '/fingerprints', number: '09', label: 'Device Fingerprinting', icon: Fingerprint, description: 'SSH client and HTTP User-Agent fingerprints', aliases: ['/devices'] },
+      { to: '/ml', number: '10', label: 'AI/ML Detection', icon: BrainCircuit, description: 'Isolation Forest status, predictions and evaluation', aliases: ['/ai'] },
+      { to: '/risks', number: '11', label: 'Risk Analysis', icon: ShieldAlert, description: 'Explainable experimental risk scores' },
+      { to: '/deception', number: '12', label: 'Deception Events', icon: FileLock2, description: 'Decoy files, probes and honeytokens', aliases: ['/decoys'] },
+    ],
+  },
+  {
+    label: 'Investigation',
+    items: [
+      { to: '/chatbot', number: '13', label: 'Investigation Chatbot', icon: Bot, description: 'Database-driven investigation assistant' },
+    ],
+  },
+  {
+    label: 'System',
+    items: [
+      { to: '/reports', number: '14', label: 'Reports', icon: FileText, description: 'Investigation reports and CSV/JSON exports' },
+      { to: '/lab', number: '15', label: 'Lab Management', icon: Server, description: 'Containers, isolation, simulation runs and remote access', aliases: ['/honeypots'] },
+      { to: '/settings', number: '16', label: 'Settings', icon: Settings, description: 'Connection, live stream, GeoIP, model and theme' },
+    ],
+  },
+]
+
+export const ALL_NAV_ITEMS: NavItem[] = NAV_GROUPS.flatMap((g) => g.items)
+
+/** Extra page titles for routes that are not in the sidebar. */
+const EXTRA_ITEMS: NavItem[] = [
+  { to: '/playback', number: '07', label: 'Attack Playback', icon: Workflow, description: 'Replay of recorded events in stored order' },
+]
+
+export function findNavItem(pathname: string): NavItem | undefined {
+  if (pathname === '/') return ALL_NAV_ITEMS[0]
+  const matches = (item: NavItem) =>
+    [item.to, ...(item.aliases ?? [])].some((path) => path !== '/' && pathname.startsWith(path))
+  return ALL_NAV_ITEMS.find(matches) ?? EXTRA_ITEMS.find(matches)
+}

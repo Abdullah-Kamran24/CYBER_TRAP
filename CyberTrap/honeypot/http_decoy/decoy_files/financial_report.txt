@@ -1,0 +1,6 @@
+FICTIONAL FINANCIAL REPORT
+
+Reporting Period: 2026
+Revenue: 500000
+Expenses: 320000
+Currency: DEMO

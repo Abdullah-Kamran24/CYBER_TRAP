@@ -1,0 +1,18 @@
+{% extends "portal_base.html" %}
+{% block title %}{{ title }}{% endblock %}
+{% block content %}
+<div class="page-head"><h1>{{ title }}</h1></div>
+{% if active == 'dashboard' %}
+<div class="cards">
+  <div class="card"><div class="label">Shipments in transit</div><div class="value">1,284</div></div>
+  <div class="card"><div class="label">Open exceptions</div><div class="value">37</div></div>
+  <div class="card"><div class="label">Partner integrations</div><div class="value">18</div></div>
+  <div class="card"><div class="label">Documents this week</div><div class="value">3</div></div>
+</div>
+<p style="margin-top:22px;color:#4b5563">Latest uploads are available under <a href="/portal/documents">Documents</a>.</p>
+{% else %}
+<div class="panel"><div class="empty">
+  You do not have access to the {{ title }} module.<br>Request access from IT Operations ({{ org.support }}).
+</div></div>
+{% endif %}
+{% endblock %}

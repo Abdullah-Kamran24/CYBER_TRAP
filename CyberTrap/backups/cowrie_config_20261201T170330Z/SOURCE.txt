@@ -1,0 +1,4 @@
+container=cybertrap_cowrie
+base=/cowrie/cowrie-git
+pickle=/cowrie/cowrie-git/src/cowrie/data/fs.pickle
+userdb=/cowrie/cowrie-git/etc/userdb.example

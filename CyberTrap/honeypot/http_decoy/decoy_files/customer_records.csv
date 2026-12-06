@@ -1,0 +1,41 @@
+customer_id,company,contact_name,email,phone,city,account_tier,credit_limit_usd,last_order
+CUS-10401,Summit Supply Co,Morgan Ainsley,morgan.ainsley@example.com,+1-555-0186,Northgate,Platinum,145000,2026-10-25
+CUS-10402,Silverline Supply Co,Blair Pryce,blair.pryce@example.com,+1-555-0110,Lakemoor,Standard,78000,2026-07-15
+CUS-10403,Granite Supply Co,Alex Sorensen,alex.sorensen@example.com,+1-555-0160,Westbrook,Gold,242000,2026-09-26
+CUS-10404,Summit Imports,Harper Vance,harper.vance@example.com,+1-555-0153,Lakemoor,Platinum,142000,2026-09-10
+CUS-10405,Cedar Freight,Emerson Ramos,emerson.ramos@example.com,+1-555-0157,Ashby,Gold,113000,2026-07-13
+CUS-10406,Silverline Freight,Sawyer Holloway,sawyer.holloway@example.com,+1-555-0164,Millbrook,Gold,239000,2026-09-28
+CUS-10407,Silverline Logistics,Reese Pryce,reese.pryce@example.com,+1-555-0176,Riverton,Platinum,62000,2026-08-27
+CUS-10408,Summit Imports,Jordan Vance,jordan.vance@example.com,+1-555-0189,Northgate,Gold,41000,2026-10-08
+CUS-10409,Silverline Imports,Morgan Ibarra,morgan.ibarra@example.com,+1-555-0179,Westbrook,Platinum,107000,2026-09-18
+CUS-10410,Silverline Traders,Finley Vance,finley.vance@example.com,+1-555-0165,Port Calder,Gold,217000,2026-09-01
+CUS-10411,Silverline Logistics,Jordan Ramos,jordan.ramos@example.com,+1-555-0172,Ashby,Standard,71000,2026-10-15
+CUS-10412,Northwind Logistics,Hayden Sorensen,hayden.sorensen@example.com,+1-555-0194,Riverton,Gold,86000,2026-10-26
+CUS-10413,Cedar Traders,Morgan Ibarra,morgan.ibarra@example.com,+1-555-0133,Northgate,Platinum,127000,2026-07-21
+CUS-10414,Granite Freight,Quinn Sorensen,quinn.sorensen@example.com,+1-555-0134,Northgate,Standard,120000,2026-07-03
+CUS-10415,Summit Logistics,Alex Ibarra,alex.ibarra@example.com,+1-555-0135,Port Calder,Standard,163000,2026-07-25
+CUS-10416,Granite Supply Co,Logan Castell,logan.castell@example.com,+1-555-0110,Ashby,Platinum,154000,2026-10-23
+CUS-10417,Ironleaf Traders,Arden Ramos,arden.ramos@example.com,+1-555-0185,Eastfield,Platinum,229000,2026-09-03
+CUS-10418,Bluewater Logistics,Reese Takeda,reese.takeda@example.com,+1-555-0149,Northgate,Gold,211000,2026-08-17
+CUS-10419,Harbor Freight,Jamie Kowal,jamie.kowal@example.com,+1-555-0159,Lakemoor,Standard,218000,2026-09-21
+CUS-10420,Harbor Logistics,Devon Hale,devon.hale@example.com,+1-555-0170,Ashby,Platinum,82000,2026-10-11
+CUS-10421,Silverline Logistics,Morgan Sorensen,morgan.sorensen@example.com,+1-555-0189,Eastfield,Standard,156000,2026-08-14
+CUS-10422,Silverline Logistics,Kendall Ainsley,kendall.ainsley@example.com,+1-555-0139,Lakemoor,Platinum,107000,2026-07-07
+CUS-10423,Harbor Imports,Finley Takeda,finley.takeda@example.com,+1-555-0179,Riverton,Gold,227000,2026-08-16
+CUS-10424,Bluewater Imports,Ellis Hale,ellis.hale@example.com,+1-555-0177,Port Calder,Platinum,234000,2026-08-06
+CUS-10425,Northwind Distribution,Marlowe Takeda,marlowe.takeda@example.com,+1-555-0164,Northgate,Standard,103000,2026-09-06
+CUS-10426,Cedar Traders,Devon Takeda,devon.takeda@example.com,+1-555-0173,Northgate,Gold,124000,2026-08-11
+CUS-10427,Silverline Freight,Hayden Sorensen,hayden.sorensen@example.com,+1-555-0177,Westbrook,Standard,222000,2026-08-08
+CUS-10428,Silverline Imports,Alex Okafor,alex.okafor@example.com,+1-555-0152,Northgate,Platinum,205000,2026-08-01
+CUS-10429,Granite Logistics,Devon Takeda,devon.takeda@example.com,+1-555-0197,Port Calder,Standard,163000,2026-09-18
+CUS-10430,Ironleaf Logistics,Blair Pryce,blair.pryce@example.com,+1-555-0147,Westbrook,Platinum,147000,2026-08-04
+CUS-10431,Northwind Supply Co,Quinn Lindqvist,quinn.lindqvist@example.com,+1-555-0123,Riverton,Gold,189000,2026-08-21
+CUS-10432,Granite Distribution,Finley Lindqvist,finley.lindqvist@example.com,+1-555-0185,Lakemoor,Gold,243000,2026-09-06
+CUS-10433,Summit Freight,Quinn Castell,quinn.castell@example.com,+1-555-0162,Westbrook,Gold,8000,2026-07-04
+CUS-10434,Cedar Freight,Avery Hale,avery.hale@example.com,+1-555-0122,Ashby,Gold,204000,2026-10-20
+CUS-10435,Harbor Traders,Finley Marsh,finley.marsh@example.com,+1-555-0150,Port Calder,Platinum,123000,2026-10-22
+CUS-10436,Cedar Traders,Morgan Duarte,morgan.duarte@example.com,+1-555-0147,Ashby,Standard,193000,2026-10-01
+CUS-10437,Cedar Imports,Rowan Ainsley,rowan.ainsley@example.com,+1-555-0125,Westbrook,Gold,86000,2026-07-18
+CUS-10438,Harbor Imports,Skyler Brennan,skyler.brennan@example.com,+1-555-0124,Eastfield,Platinum,36000,2026-07-02
+CUS-10439,Granite Logistics,Casey Vance,casey.vance@example.com,+1-555-0192,Westbrook,Standard,113000,2026-08-12
+CUS-10440,Northwind Supply Co,Reese Kowal,reese.kowal@example.com,+1-555-0163,Port Calder,Standard,51000,2026-07-22

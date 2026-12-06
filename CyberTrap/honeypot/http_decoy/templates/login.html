@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in | {{ org.name }} {{ org.portal }}</title>
+  <link rel="stylesheet" href="/static/portal.css">
+</head>
+<body>
+<div class="auth">
+  <section class="auth-brand">
+    <div class="logo">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="2"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 12l9 4 9-4"/><path d="M3 17l9 4 9-4"/></svg>
+      {{ org.name }}
+    </div>
+    <h1>{{ org.portal }}</h1>
+    <p>Internal platform for managing shipments, warehouse documents, partner integrations and incident response.</p>
+    <ul>
+      <li>Document management</li>
+      <li>Partner integrations and APIs</li>
+      <li>Warehouse and fleet diagnostics</li>
+    </ul>
+    <div class="notice">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l10 18H2L12 2z"/><path d="M12 9v5M12 17h.01"/></svg>
+      Authorised employees only. Access is logged and monitored.
+    </div>
+  </section>
+  <section class="auth-form">
+    <div class="auth-card">
+      <h2>Employee Authentication</h2>
+      {% if error %}<div class="alert alert-error">{{ error }}</div>{% endif %}
+      <form method="POST" action="/login" autocomplete="off">
+        <div class="field">
+          <label for="username">Corporate Email</label>
+          <input id="username" name="username" type="text" maxlength="64" placeholder="name@{{ org.domain }}" value="{{ username }}" required autofocus>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" maxlength="128" required>
+        </div>
+        <button class="btn-primary" type="submit">Sign In</button>
+      </form>
+      <div class="auth-links">
+        <a href="/forgot-password">Forgot password?</a>
+        <span style="color:#6b7280">SSO unavailable</span>
+      </div>
+      <p class="auth-help">Problems signing in? Contact IT Operations @ {{ org.support }}</p>
+    </div>
+  </section>
+</div>
+</body>
+</html>

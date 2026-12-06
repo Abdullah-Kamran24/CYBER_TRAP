@@ -1,0 +1,32 @@
+# CyberTrap - Cowrie SSH authentication (UserDB format)
+#
+# Format: username:x:password     ("x" is an unused field kept by Cowrie)
+#   password     exact password that is ACCEPTED
+#   !password    password that is REJECTED
+#   *            any password is accepted (wildcard)
+#   /regex/i     regular expression (prefix with ! to reject)
+# Cowrie checks the lines top to bottom and the first matching line decides.
+# A login that matches no line fails, and every failed attempt is still
+# logged as cowrie.login.failed.
+#
+# Why root/232323 was accepted before:
+#   the container had no userdb.txt, so Cowrie used its built-in
+#   etc/userdb.example, which REJECTS root/root and root/123456 explicitly
+#   (lines "root:x:!root" and "root:x:!123456") and then ACCEPTS ANY other
+#   root password with the wildcard line "root:x:*". 232323 matched the
+#   wildcard. ./scripts/cowrie_configure.sh --show prints the file in use.
+#
+# CyberTrap demonstration policy (documented in docs/DEMO_GUIDE.md):
+#   only the demo credentials below open the simulated terminal; every other
+#   password fails and is logged.
+#
+# Demo credentials:   root / Corvane@2026
+#                     backup / backup2026
+root:x:Corvane@2026
+backup:x:backup2026
+#
+# To return to the permissive Cowrie behaviour (any root password except the
+# rejected ones), replace the lines above with:
+#   root:x:!root
+#   root:x:!123456
+#   root:x:*

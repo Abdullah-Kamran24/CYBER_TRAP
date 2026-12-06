@@ -1,0 +1,100 @@
+import { describe, expect, it } from 'vitest'
+import { nextBackoff, parseMessage, streamUrl, MAX_MESSAGES } from '../hooks/useLiveEvents'
+import { stepDelay } from '../utils/playback'
+import { layoutTopology } from '../components/topology/TopologyGraph'
+import { findNavItem } from '../layout/navigation'
+import { validatePreferences } from '../hooks/usePreferences'
+import { isCapture } from '../types/events'
+import type { Topology } from '../types/topology'
+
+describe('live stream helpers', () => {
+  it('parses a stored event message and rejects malformed or unknown ones', () => {
+    const message = parseMessage(
+      JSON.stringify({ kind: 'ssh.command', label: 'Shell command', service: 'SSH', session_id: 'a1b2c3d4e5f6', command: 'whoami', event_key: '7' }),
+      '7:0',
+      new Date('2026-01-01T00:00:00Z'),
+    )
+    expect(message?.kind).toBe('ssh.command')
+    expect(message?.command).toBe('whoami')
+    expect(message?.received_at).toBe('2026-01-01T00:00:00.000Z')
+    expect(message?.id).toContain('7:0')
+    expect(parseMessage('not json', '1:1')).toBeNull()
+    expect(parseMessage(JSON.stringify({ kind: 'shell.exec', session_id: 'x' }), '1:1')).toBeNull()
+    expect(parseMessage(JSON.stringify({ kind: 'ssh.command', session_id: 'x'.repeat(200) }), '1:1')).toBeNull()
+  })
+
+  it('treats unknown services as SSH and keeps HTTP', () => {
+    expect(parseMessage(JSON.stringify({ kind: 'http.decoy', service: 'HTTP', session_id: 'HTTP_1' }), '0:1')?.service).toBe('HTTP')
+    expect(parseMessage(JSON.stringify({ kind: 'ssh.connection', service: 'FTP', session_id: 's' }), '1:0')?.service).toBe('SSH')
+  })
+
+  it('backs off exponentially up to 30 seconds', () => {
+    expect([0, 1, 2, 3, 10].map(nextBackoff)).toEqual([1000, 2000, 4000, 8000, 30000])
+  })
+
+  it('resumes from a valid cursor only', () => {
+    expect(streamUrl(null)).toBe('/api/stream')
+    expect(streamUrl('12:34')).toBe('/api/stream?cursor=12%3A34')
+    expect(streamUrl('12:34&x=1')).toBe('/api/stream')
+    expect(MAX_MESSAGES).toBeGreaterThan(50)
+  })
+
+  it('separates captured events from analysis updates', () => {
+    expect(isCapture({ kind: 'http.honeytoken' })).toBe(true)
+    expect(isCapture({ kind: 'risk.updated' })).toBe(false)
+    expect(isCapture({ kind: 'ml.updated' })).toBe(false)
+  })
+})
+
+describe('playback timing', () => {
+  it('uses the recorded gap divided by speed, within limits', () => {
+    expect(stepDelay('2026-01-01T00:00:00Z', '2026-01-01T00:00:02Z', 2)).toBe(1000)
+    expect(stepDelay('2026-01-01T00:00:00Z', '2026-01-01T00:10:00Z', 1)).toBe(4000)
+    expect(stepDelay('2026-01-01T00:00:00Z', '2026-01-01T00:00:00Z', 1)).toBe(250)
+    expect(stepDelay(null, 'bad', 1)).toBe(1000)
+  })
+})
+
+describe('topology layout', () => {
+  const topology: Topology = {
+    generated_at: '2026-01-01T00:00:00Z',
+    lab_status_checked_at: null,
+    note: '',
+    nodes: [
+      { id: 'cowrie', type: 'honeypot', label: 'Cowrie', port: 2222 },
+      { id: 'http', type: 'honeypot', label: 'HTTP', port: 8080 },
+      { id: 'collector', type: 'pipeline', label: 'Collector' },
+      { id: 'database', type: 'pipeline', label: 'DB' },
+      { id: 'analysis', type: 'pipeline', label: 'Analysis' },
+      { id: 'dashboard', type: 'pipeline', label: 'Dashboard' },
+      ...Array.from({ length: 15 }, (_, i) => ({ id: `ip:10.0.0.${i}`, type: 'attacker' as const, label: `Source ${i}` })),
+    ],
+    edges: [],
+  }
+
+  it('places every drawn node and limits attacker rows', () => {
+    const layout = layoutTopology(topology, 12)
+    expect(layout.attackers).toHaveLength(12)
+    expect(layout.positions.get('cowrie')).toBeDefined()
+    expect(layout.positions.get('dashboard')).toBeDefined()
+    expect(layout.gateway).toBeUndefined()
+    const ys = layout.attackers.map((a) => layout.positions.get(a.id)!.y)
+    expect([...ys].sort((a, b) => a - b)).toEqual(ys)
+  })
+})
+
+describe('navigation and preferences', () => {
+  it('keeps the earlier paths working', () => {
+    expect(findNavItem('/map')?.label).toBe('Global Threat Intelligence')
+    expect(findNavItem('/devices')?.label).toBe('Device Fingerprinting')
+    expect(findNavItem('/ai')?.label).toBe('AI/ML Detection')
+    expect(findNavItem('/attackers/RUN_1-A')?.label).toBe('Attackers')
+    expect(findNavItem('/playback')?.label).toBe('Attack Playback')
+  })
+
+  it('defaults to the soft light theme and validates stored values', () => {
+    expect(validatePreferences({}).theme).toBe('light')
+    expect(validatePreferences({ theme: 'dark' }).theme).toBe('dark')
+    expect(validatePreferences({ theme: 'neon' }).theme).toBe('light')
+  })
+})

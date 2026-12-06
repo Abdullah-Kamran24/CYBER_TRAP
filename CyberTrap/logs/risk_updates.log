@@ -1,0 +1,184 @@
+2026-12-02T17:14:38Z
+[CYBERTRAP RISK UPDATE]
+  Attacker:       10.164.38.101
+  Session:        -
+  Event:          -
+  Rule:           -
+  Previous score: none
+  New score:      0 (+0)
+  Risk level:     Low
+
+2026-12-02T17:15:12Z
+[CYBERTRAP RISK UPDATE]
+  Attacker:       10.164.38.101
+  Session:        a0621cee7d35
+  Event:          cowrie.login.success
+  Rule:           decoy_login  (Logged in to the fake SSH terminal.)
+  Previous score: 0 (Low)
+  New score:      10 (+10)
+  Risk level:     Low
+
+2026-12-02T17:15:40Z
+[CYBERTRAP RISK UPDATE]
+  Attacker:       10.164.38.101
+  Session:        a0621cee7d35
+  Event:          cowrie.command.input
+  Rule:           discovery  (Ran system discovery commands after logging in.)
+  Previous score: 10 (Low)
+  New score:      20 (+10)
+  Risk level:     Low
+
+2026-12-02T17:19:50Z
+[CYBERTRAP RISK UPDATE]
+  Attacker:       10.164.38.101
+  Session:        d89df1c7025c
+  Event:          cowrie.login.failed
+  Rule:           failed_single  (Failed SSH login attempt(s) on the honeypot.)
+  Previous score: 20 (Low)
+  New score:      25 (+5)
+  Risk level:     Medium
+
+2026-12-02T17:20:07Z
+[CYBERTRAP RISK UPDATE]
+  Attacker:       10.164.38.101
+  Session:        d89df1c7025c
+  Event:          cowrie.login.failed
+  Rule:           failed_multiple  (Repeated failed SSH logins (3 or more): password guessing.)
+  Previous score: 25 (Medium)
+  New score:      35 (+10)
+  Risk level:     Medium
+
+2026-12-02T17:40:34Z
+[CYBERTRAP RISK UPDATE]
+  Attacker:       10.164.38.101
+  Session:        1c6c9b71e6d3
+  Event:          decoy.accessed
+  Rule:           ssh_decoy_access  (Opened a planted decoy file in the fake SSH server.)
+  Previous score: 35 (Medium)
+  New score:      55 (+20)
+  Risk level:     High
+  !!! WARNING: 10.164.38.101 reached HIGH risk. Investigate in the dashboard (Attackers).
+
+2026-12-02T17:46:24Z
+[CYBERTRAP RISK UPDATE]
+  Attacker:       10.164.38.101
+  Session:        23c8fce774e0
+  Event:          cowrie.command.input
+  Rule:           credential_access  (Suspicious command: tried to read credential files.)
+  Previous score: 55 (High)
+  New score:      75 (+20)
+  Risk level:     Critical
+  !!! WARNING: 10.164.38.101 reached CRITICAL risk. Investigate in the dashboard (Attackers).
+
+2026-12-02T17:47:51Z
+[CYBERTRAP RISK UPDATE]
+  Attacker:       10.164.38.101
+  Session:        23c8fce774e0
+  Event:          cowrie.command.input
+  Rule:           tool_download  (Suspicious command: tried to download tools or payloads.)
+  Previous score: 75 (Critical)
+  New score:      95 (+20)
+  Risk level:     Critical
+
+2026-12-02T17:48:02Z
+[CYBERTRAP RISK UPDATE]
+  Attacker:       10.164.38.101
+  Session:        23c8fce774e0
+  Event:          cowrie.command.input
+  Rule:           privilege  (Suspicious command: tried to escalate privileges.)
+  Previous score: 95 (Critical)
+  New score:      100 (+5)
+  Risk level:     Critical
+
+2026-12-03T08:00:50Z
+[CYBERTRAP RISK UPDATE]
+  Attacker:       172.26.8.195
+  Session:        -
+  Event:          -
+  Rule:           -
+  Previous score: none
+  New score:      0 (+0)
+  Risk level:     Low
+
+2026-12-03T08:03:05Z
+[CYBERTRAP RISK UPDATE]
+  Attacker:       172.26.8.195
+  Session:        9bf4eeb47e47
+  Event:          cowrie.login.failed
+  Rule:           failed_single  (Failed SSH login attempt(s) on the honeypot.)
+  Previous score: 0 (Low)
+  New score:      5 (+5)
+  Risk level:     Low
+
+2026-12-03T08:03:22Z
+[CYBERTRAP RISK UPDATE]
+  Attacker:       172.26.8.195
+  Session:        9bf4eeb47e47
+  Event:          cowrie.login.success
+  Rule:           decoy_login  (Logged in to the fake SSH terminal.)
+  Previous score: 5 (Low)
+  New score:      15 (+10)
+  Risk level:     Low
+
+2026-12-03T08:18:57Z
+[CYBERTRAP RISK UPDATE]
+  Attacker:       172.26.8.195
+  Session:        214d1532dea7
+  Event:          cowrie.login.failed
+  Rule:           failed_multiple  (Repeated failed SSH logins (3 or more): password guessing.)
+  Previous score: 15 (Low)
+  New score:      25 (+10)
+  Risk level:     Medium
+
+2026-12-03T08:37:29Z
+[CYBERTRAP RISK UPDATE]
+  Attacker:       172.26.8.195
+  Session:        c56cc5406ec3
+  Event:          cowrie.command.input
+  Rule:           discovery  (Ran system discovery commands after logging in.)
+  Previous score: 25 (Medium)
+  New score:      35 (+10)
+  Risk level:     Medium
+
+2026-12-03T08:42:37Z
+[CYBERTRAP RISK UPDATE]
+  Attacker:       172.26.8.195
+  Session:        96d01c87197c
+  Event:          cowrie.command.input
+  Rule:           credential_access  (Suspicious command: tried to read credential files.)
+  Previous score: 35 (Medium)
+  New score:      55 (+20)
+  Risk level:     High
+  !!! WARNING: 172.26.8.195 reached HIGH risk. Investigate in the dashboard (Attackers).
+
+2026-12-03T08:43:09Z
+[CYBERTRAP RISK UPDATE]
+  Attacker:       172.26.8.195
+  Session:        96d01c87197c
+  Event:          decoy.accessed
+  Rule:           ssh_decoy_access  (Opened a planted decoy file in the fake SSH server.)
+  Previous score: 55 (High)
+  New score:      75 (+20)
+  Risk level:     Critical
+  !!! WARNING: 172.26.8.195 reached CRITICAL risk. Investigate in the dashboard (Attackers).
+
+2026-12-03T08:44:02Z
+[CYBERTRAP RISK UPDATE]
+  Attacker:       172.26.8.195
+  Session:        96d01c87197c
+  Event:          cowrie.command.input
+  Rule:           tool_download  (Suspicious command: tried to download tools or payloads.)
+  Previous score: 75 (Critical)
+  New score:      95 (+20)
+  Risk level:     Critical
+
+2026-12-03T08:45:31Z
+[CYBERTRAP RISK UPDATE]
+  Attacker:       172.26.8.195
+  Session:        96d01c87197c
+  Event:          cowrie.command.input
+  Rule:           privilege  (Suspicious command: tried to escalate privileges.)
+  Previous score: 95 (Critical)
+  New score:      100 (+5)
+  Risk level:     Critical
+

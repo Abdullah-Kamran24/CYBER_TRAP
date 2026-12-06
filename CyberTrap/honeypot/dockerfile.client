@@ -1,0 +1,33 @@
+# CyberTrap controlled test client (laboratory only).
+# Build from the project root:
+#   sudo docker build -f honeypot/dockerfile.client -t cybertrap_client honeypot
+# Run on the isolated lab network:
+#   sudo docker run --rm --network cybertrap_lab cybertrap_client all
+#   sudo docker run --rm --network cybertrap_lab cybertrap_client --profile reconnaissance
+# Several attackers at once: ./scripts/simulate_attackers.sh
+
+FROM alpine:3.20
+
+RUN apk add --no-cache \
+        bash \
+        ca-certificates \
+        curl \
+        openssh-client \
+        python3 \
+        py3-paramiko \
+        sshpass \
+    && addgroup -g 10002 lab \
+    && adduser -D -u 10002 -G lab lab
+
+WORKDIR /opt/cybertrap
+
+COPY client/simulate_attack.py /opt/cybertrap/simulate_attack.py
+COPY client/attacker_profiles.json /opt/cybertrap/attacker_profiles.json
+
+RUN chmod 0555 /opt/cybertrap/simulate_attack.py \
+    && chmod 0444 /opt/cybertrap/attacker_profiles.json
+
+USER lab
+
+ENTRYPOINT ["python3", "/opt/cybertrap/simulate_attack.py"]
+CMD ["--help"]

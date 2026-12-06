@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "description": "Controlled CyberTrap lab attacker profiles. Targets are the CyberTrap honeypots only; commands are typed into Cowrie's emulated shell and never run on the host. Successful SSH logins use the documented demo credentials (honeypot/cowrie/userdb.txt); every other password fails.",
+  "limits": {
+    "max_login_attempts": 10,
+    "min_attempt_interval_seconds": 0.5,
+    "max_commands": 25,
+    "max_http_requests": 30
+  },
+  "default_order": [
+    "normal",
+    "bruteforce",
+    "reconnaissance",
+    "file_discovery",
+    "http",
+    "honeytoken"
+  ],
+  "profiles": {
+    "normal": {
+      "label": "Normal SSH user",
+      "attacker_type": "Normal SSH user (baseline)",
+      "category": "baseline",
+      "service": "ssh",
+      "banner": "SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13",
+      "failures": [],
+      "login": [
+        "backup",
+        "backup2026"
+      ],
+      "commands": [
+        "whoami",
+        "pwd",
+        "ls",
+        "uname -a",
+        "id"
+      ],
+      "command_delay": 1.2
+    },
+    "bruteforce": {
+      "label": "SSH brute-force simulation",
+      "attacker_type": "Controlled SSH brute force",
+      "category": "credential_attack",
+      "service": "ssh",
+      "banner": "SSH-2.0-libssh2_1.11.0",
+      "failures": [
+        [
+          "root",
+          "root"
+        ],
+        [
+          "root",
+          "123456"
+        ],
+        [
+          "root",
+          "honeypot"
+        ],
+        [
+          "root",
+          "Honeypot1"
+        ],
+        [
+          "root",
+          "myhoneypot"
+        ],
+        [
+          "root",
+          "root"
+        ]
+      ],
+      "max_attempts": 6,
+      "attempt_interval": 1.0,
+      "login": null,
+      "commands": []
+    },
+    "reconnaissance": {
+      "label": "Reconnaissance",
+      "attacker_type": "Shell reconnaissance",
+      "category": "reconnaissance",
+      "service": "ssh",
+      "banner": "SSH-2.0-PuTTY_Release_0.81",
+      "failures": [
+        [
+          "root",
+          "123456"
+        ]
+      ],
+      "attempt_interval": 1.0,
+      "login": [
+        "root",
+        "Corvane@2026"
+      ],
+      "commands": [
+        "whoami",
+        "id",
+        "uname -a",
+        "pwd",
+        "ls",
+        "cat /etc/passwd",
+        "ps",
+        "netstat"
+      ],
+      "command_delay": 1.0
+    },
+    "file_discovery": {
+      "label": "File discovery and credential access",
+      "attacker_type": "File discovery and credential access",
+      "category": "credential_access",
+      "service": "ssh",
+      "banner": "SSH-2.0-Go",
+      "failures": [],
+      "login": [
+        "root",
+        "Corvane@2026"
+      ],
+      "commands": [
+        "find /home -type f",
+        "cat /etc/passwd",
+        "ls -la",
+        "cat admin_passwords.txt",
+        "cat /root/config.txt"
+      ],
+      "command_delay": 1.0
+    },
+    "http": {
+      "label": "HTTP reconnaissance",
+      "attacker_type": "HTTP reconnaissance",
+      "category": "web_reconnaissance",
+      "service": "http",
+      "user_agent": "curl/8.5.0 (CyberTrap lab recon)",
+      "requests": [
+        [
+          "GET",
+          "/"
+        ],
+        [
+          "GET",
+          "/robots.txt"
+        ],
+        [
+          "GET",
+          "/admin"
+        ],
+        [
+          "GET",
+          "/.env"
+        ]
+      ],
+      "request_delay": 0.6
+    },
+    "honeytoken": {
+      "label": "Honeytoken access",
+      "attacker_type": "Portal login, decoy documents and honeytoken use",
+      "category": "honeytoken",
+      "service": "http",
+      "user_agent": "Mozilla/5.0 (X11; Linux x86_64) CyberTrap-Lab-Collector/1.0",
+      "requests": [
+        [
+          "GET",
+          "/"
+        ],
+        [
+          "POST",
+          "/login",
+          {
+            "username": "admin@corvane.lab",
+            "password": "lab-guess-1"
+          }
+        ],
+        [
+          "POST",
+          "/login",
+          {
+            "username": "j.harper@corvane.lab",
+            "password": "Harbor#2026"
+          }
+        ],
+        [
+          "GET",
+          "/portal/documents"
+        ],
+        [
+          "GET",
+          "/portal/documents/database_backup.sql/view"
+        ],
+        [
+          "GET",
+          "/portal/documents/customer_records.csv/download"
+        ],
+        [
+          "GET",
+          "/portal/documents/confidential_report.pdf/download"
+        ],
+        [
+          "POST",
+          "/api/v1/integrations/status",
+          {
+            "api_key": "CYBERTRAP-FAKE-KEY-001"
+          }
+        ]
+      ],
+      "request_delay": 0.6
+    }
+  }
+}

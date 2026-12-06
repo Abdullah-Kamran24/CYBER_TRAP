@@ -1,0 +1,15 @@
+# warehouse-sync integration (production)
+[service]
+name = warehouse-sync
+environment = production
+portal = http://ops-portal.corvane.lab:8080
+
+[api]
+endpoint = /api/v1/integrations/status
+header = X-API-Key
+api_key = CYBERTRAP-FAKE-KEY-001
+
+[database]
+host = db-prd-02.corvane.lab
+name = corvane_ops
+user = svc-integration

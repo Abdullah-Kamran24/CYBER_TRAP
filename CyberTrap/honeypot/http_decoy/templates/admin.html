@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Administration | {{ org.name }}</title>
+  <link rel="stylesheet" href="/static/portal.css">
+</head>
+<body style="background:#0f1a2b">
+  <div class="center-box" style="max-width:440px">
+    <h2 style="margin-top:0;font-weight:500">System administration</h2>
+    <p style="color:#6b7280;font-size:14px;margin-top:-6px">{{ org.name }} infrastructure console</p>
+    {% if error %}<div class="alert alert-error">{{ error }}</div>{% endif %}
+    <form method="POST" action="/admin/login" autocomplete="off">
+      <div class="field"><label for="username">Administrator ID</label><input id="username" name="username" maxlength="64" required></div>
+      <div class="field"><label for="password">Password</label><input id="password" name="password" type="password" maxlength="128" required></div>
+      <button class="btn-primary" type="submit">Sign in</button>
+    </form>
+    <p class="auth-help">Privileged access requires a hardware token. Contact {{ org.support }}.</p>
+  </div>
+</body>
+</html>

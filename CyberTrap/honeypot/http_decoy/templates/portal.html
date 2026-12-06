@@ -1,0 +1,30 @@
+{% extends "portal_base.html" %}
+{% block title %}Documents{% endblock %}
+{% block content %}
+<div class="page-head">
+  <h1>Documents</h1>
+  <div class="page-actions"><span class="muted-link">Shared drive: OPS-PRD-01</span></div>
+</div>
+<div class="panel">
+  <div class="toolbar">
+    <span class="filter">Add filter criteria &oplus;</span>
+    <div class="tool-buttons"><span>Group By</span><span>Columns</span></div>
+  </div>
+  <table class="files">
+    <thead><tr><th>Filename</th><th>Description</th><th style="text-align:right">File size</th><th>Format</th><th>Loaded on</th><th>Actions</th></tr></thead>
+    <tbody>
+    {% for f in files %}
+      <tr>
+        <td><a href="/portal/documents/{{ f.name }}/view">{{ f.name }}</a>{% if f.name.endswith('.pdf') %}<span class="tag">Restricted</span>{% endif %}</td>
+        <td>{{ f.description }}</td>
+        <td class="num">{{ f.size }}</td>
+        <td>{{ f.format }}</td>
+        <td>{{ f.loaded }}</td>
+        <td class="row-actions"><a href="/portal/documents/{{ f.name }}/view">View</a><a href="/portal/documents/{{ f.name }}/download">Download</a></td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  <div class="table-foot"><span>Results per page: <b>20</b></span><span>1-{{ files|length }} of {{ files|length }} Results</span></div>
+</div>
+{% endblock %}

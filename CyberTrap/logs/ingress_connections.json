@@ -1,0 +1,753 @@
+{"client_ip": "192.168.1.11", "client_port": 48316, "conn_key": "079763a1605f4273a02ef752fd7adbdc", "event": "open", "service": "HTTP", "timestamp": "2026-11-30T14:39:20.642889+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 33182}
+{"bytes_in": 80, "bytes_out": 2542, "conn_key": "079763a1605f4273a02ef752fd7adbdc", "event": "close", "timestamp": "2026-11-30T14:39:20.651145+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 33558, "conn_key": "558937b579ad4673a8a2d0079d76a300", "event": "open", "service": "HTTP", "timestamp": "2026-11-30T14:39:32.718933+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 52638}
+{"bytes_in": 90, "bytes_out": 467, "conn_key": "558937b579ad4673a8a2d0079d76a300", "event": "close", "timestamp": "2026-11-30T14:39:32.726297+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 37488, "conn_key": "bd748d8b817741d199863749ce685fca", "event": "open", "service": "HTTP", "timestamp": "2026-11-30T14:39:46.148187+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 33828}
+{"bytes_in": 85, "bytes_out": 1993, "conn_key": "bd748d8b817741d199863749ce685fca", "event": "close", "timestamp": "2026-11-30T14:39:46.157698+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 34162, "conn_key": "b529c9ba3fb04ea1ac99e634e60ee887", "event": "open", "service": "HTTP", "timestamp": "2026-11-30T14:40:13.583457+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 33946}
+{"bytes_in": 84, "bytes_out": 432, "conn_key": "b529c9ba3fb04ea1ac99e634e60ee887", "event": "close", "timestamp": "2026-11-30T14:40:13.594124+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 43248, "conn_key": "dfa67eec93ef44a9931447de34f9edfc", "event": "open", "service": "HTTP", "timestamp": "2026-11-30T14:40:29.532037+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 38508}
+{"bytes_in": 80, "bytes_out": 2543, "conn_key": "dfa67eec93ef44a9931447de34f9edfc", "event": "close", "timestamp": "2026-11-30T14:40:29.547120+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 43256, "conn_key": "09586007a9bc4494b7be253f21b8e84c", "event": "open", "service": "HTTP", "timestamp": "2026-11-30T14:40:29.642897+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 38516}
+{"bytes_in": 90, "bytes_out": 466, "conn_key": "09586007a9bc4494b7be253f21b8e84c", "event": "close", "timestamp": "2026-11-30T14:40:29.673419+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 43270, "conn_key": "287cba9f19844a3d82a957d07150dd33", "event": "open", "service": "HTTP", "timestamp": "2026-11-30T14:40:29.775817+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 38522}
+{"bytes_in": 85, "bytes_out": 1993, "conn_key": "287cba9f19844a3d82a957d07150dd33", "event": "close", "timestamp": "2026-11-30T14:40:29.786295+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 43284, "conn_key": "7b6ced0160f1423b8edcf034c787270a", "event": "open", "service": "HTTP", "timestamp": "2026-11-30T14:40:29.861596+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 38538}
+{"bytes_in": 84, "bytes_out": 431, "conn_key": "7b6ced0160f1423b8edcf034c787270a", "event": "close", "timestamp": "2026-11-30T14:40:29.876981+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 47114, "conn_key": "2eb4d235880f45e8a3415f46a48e6912", "event": "open", "service": "SSH", "timestamp": "2026-11-30T14:45:12.737125+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 52286}
+{"bytes_in": 3739, "bytes_out": 3064, "conn_key": "2eb4d235880f45e8a3415f46a48e6912", "event": "close", "timestamp": "2026-11-30T14:46:55.748378+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 51732, "conn_key": "7c2b94060dc54cce98ef1db0b80c9d3e", "event": "open", "service": "SSH", "timestamp": "2026-11-30T14:46:58.070555+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 51556}
+{"bytes_in": 7003, "bytes_out": 8680, "conn_key": "7c2b94060dc54cce98ef1db0b80c9d3e", "event": "close", "timestamp": "2026-11-30T14:49:47.367614+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 36688, "conn_key": "e4bb71da93e84cf0b0c10ac464296e9f", "event": "open", "service": "HTTP", "timestamp": "2026-11-30T16:40:36.194717+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 59564}
+{"bytes_in": 80, "bytes_out": 2543, "conn_key": "e4bb71da93e84cf0b0c10ac464296e9f", "event": "close", "timestamp": "2026-11-30T16:40:36.204443+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 47292, "conn_key": "a9ec8d28e74e4294a1d8b24643fbd214", "event": "open", "service": "HTTP", "timestamp": "2026-11-30T16:41:45.954524+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 60870}
+{"bytes_in": 90, "bytes_out": 469, "conn_key": "a9ec8d28e74e4294a1d8b24643fbd214", "event": "close", "timestamp": "2026-11-30T16:41:45.968204+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 56080, "conn_key": "efd346036eda44ccbe560ce45f00ebe5", "event": "open", "service": "SSH", "timestamp": "2026-11-30T16:53:09.339494+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 51610}
+{"bytes_in": 4731, "bytes_out": 4776, "conn_key": "efd346036eda44ccbe560ce45f00ebe5", "event": "close", "timestamp": "2026-11-30T16:58:22.737122+00:00"}
+{"client_ip": "192.168.1.25", "event": "rejected", "reason": "not in ALLOWED_CLIENTS", "service": "HTTP", "timestamp": "2026-12-01T17:12:13.149008+00:00"}
+{"client_ip": "192.168.1.25", "event": "rejected", "reason": "not in ALLOWED_CLIENTS", "service": "HTTP", "timestamp": "2026-12-01T17:12:13.149652+00:00"}
+{"client_ip": "192.168.1.25", "event": "rejected", "reason": "not in ALLOWED_CLIENTS", "service": "HTTP", "timestamp": "2026-12-01T17:12:14.189889+00:00"}
+{"client_ip": "192.168.1.25", "event": "rejected", "reason": "not in ALLOWED_CLIENTS", "service": "HTTP", "timestamp": "2026-12-01T17:12:14.190195+00:00"}
+{"client_ip": "192.168.1.25", "event": "rejected", "reason": "not in ALLOWED_CLIENTS", "service": "HTTP", "timestamp": "2026-12-01T17:12:57.362880+00:00"}
+{"client_ip": "192.168.1.25", "event": "rejected", "reason": "not in ALLOWED_CLIENTS", "service": "HTTP", "timestamp": "2026-12-01T17:12:57.363172+00:00"}
+{"client_ip": "192.168.1.25", "event": "rejected", "reason": "not in ALLOWED_CLIENTS", "service": "HTTP", "timestamp": "2026-12-01T17:12:58.401938+00:00"}
+{"client_ip": "192.168.1.25", "event": "rejected", "reason": "not in ALLOWED_CLIENTS", "service": "HTTP", "timestamp": "2026-12-01T17:12:58.404439+00:00"}
+{"client_ip": "192.168.1.25", "event": "rejected", "reason": "not in ALLOWED_CLIENTS", "service": "HTTP", "timestamp": "2026-12-01T17:12:58.404713+00:00"}
+{"client_ip": "192.168.1.25", "event": "rejected", "reason": "not in ALLOWED_CLIENTS", "service": "HTTP", "timestamp": "2026-12-01T17:13:11.805629+00:00"}
+{"client_ip": "192.168.1.25", "event": "rejected", "reason": "not in ALLOWED_CLIENTS", "service": "HTTP", "timestamp": "2026-12-01T17:14:23.250429+00:00"}
+{"client_ip": "192.168.1.25", "event": "rejected", "reason": "not in ALLOWED_CLIENTS", "service": "HTTP", "timestamp": "2026-12-01T17:14:23.253485+00:00"}
+{"client_ip": "192.168.1.25", "event": "rejected", "reason": "not in ALLOWED_CLIENTS", "service": "HTTP", "timestamp": "2026-12-01T17:14:23.253687+00:00"}
+{"client_ip": "192.168.1.25", "event": "rejected", "reason": "not in ALLOWED_CLIENTS", "service": "HTTP", "timestamp": "2026-12-01T17:14:24.285038+00:00"}
+{"client_ip": "192.168.1.25", "event": "rejected", "reason": "not in ALLOWED_CLIENTS", "service": "HTTP", "timestamp": "2026-12-01T17:14:24.287094+00:00"}
+{"client_ip": "192.168.1.25", "event": "rejected", "reason": "not in ALLOWED_CLIENTS", "service": "HTTP", "timestamp": "2026-12-01T17:14:24.287295+00:00"}
+{"client_ip": "192.168.1.25", "event": "rejected", "reason": "not in ALLOWED_CLIENTS", "service": "HTTP", "timestamp": "2026-12-01T17:15:08.857317+00:00"}
+{"client_ip": "192.168.1.25", "event": "rejected", "reason": "not in ALLOWED_CLIENTS", "service": "HTTP", "timestamp": "2026-12-01T17:15:08.857515+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 39092, "conn_key": "affdb726841e4a469d2fcf8d681ff7b1", "event": "open", "service": "SSH", "timestamp": "2026-12-01T17:20:06.223504+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 55458}
+{"bytes_in": 2363, "bytes_out": 1368, "conn_key": "affdb726841e4a469d2fcf8d681ff7b1", "event": "close", "timestamp": "2026-12-01T17:20:49.389255+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 51132, "conn_key": "8294c110aa2d4af193e0623010bc3a80", "event": "open", "service": "SSH", "timestamp": "2026-12-01T17:20:54.136743+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 57234}
+{"bytes_in": 2203, "bytes_out": 1288, "conn_key": "8294c110aa2d4af193e0623010bc3a80", "event": "close", "timestamp": "2026-12-01T17:22:54.178913+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 46690, "conn_key": "0914f276803a4453a6e45eebfe782993", "event": "open", "service": "SSH", "timestamp": "2026-12-01T17:26:57.752467+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 49928}
+{"client_ip": "192.168.1.25", "event": "rejected", "reason": "not in ALLOWED_CLIENTS", "service": "SSH", "timestamp": "2026-12-01T17:27:31.676735+00:00"}
+{"bytes_in": 2363, "bytes_out": 1368, "conn_key": "0914f276803a4453a6e45eebfe782993", "event": "close", "timestamp": "2026-12-01T17:28:26.722888+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 58196, "conn_key": "24686d5ddf934ec1a0bfd117acecf555", "event": "open", "service": "SSH", "timestamp": "2026-12-01T17:28:42.853903+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 47948}
+{"client_ip": "192.168.1.11", "client_port": 43396, "conn_key": "66e6d43469c04b2ebfea668767a77070", "event": "open", "service": "SSH", "timestamp": "2026-12-01T17:34:29.748329+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 33730}
+{"bytes_in": 3643, "bytes_out": 3304, "conn_key": "24686d5ddf934ec1a0bfd117acecf555", "event": "close", "timestamp": "2026-12-01T17:35:06.740633+00:00"}
+{"bytes_in": 6811, "bytes_out": 8456, "conn_key": "66e6d43469c04b2ebfea668767a77070", "event": "close", "timestamp": "2026-12-01T17:38:30.429196+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 47230, "conn_key": "255c4e2f943d474cbfb34635d55439ff", "event": "open", "service": "SSH", "timestamp": "2026-12-01T17:38:46.772022+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 38992}
+{"client_ip": "192.168.1.11", "client_port": 43722, "conn_key": "8757c6cf4d10497195f69909772a85ba", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:40:00.939547+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 50282}
+{"client_ip": "192.168.1.11", "client_port": 43734, "conn_key": "1ff94505d24c40dca9af45209e33aa7e", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:40:00.948455+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 50298}
+{"bytes_in": 434, "bytes_out": 2535, "conn_key": "8757c6cf4d10497195f69909772a85ba", "event": "close", "timestamp": "2026-12-01T17:40:00.964883+00:00"}
+{"bytes_in": 533, "bytes_out": 7395, "conn_key": "1ff94505d24c40dca9af45209e33aa7e", "event": "close", "timestamp": "2026-12-01T17:40:01.067088+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 43746, "conn_key": "758ba785389f48ccb51079e97397b8de", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:40:01.345467+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 50312}
+{"bytes_in": 573, "bytes_out": 681, "conn_key": "758ba785389f48ccb51079e97397b8de", "event": "close", "timestamp": "2026-12-01T17:40:01.362354+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 47074, "conn_key": "af198e9818cf48a5a83b01e2a7c8d002", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:40:50.886665+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 50632}
+{"client_ip": "192.168.1.11", "client_port": 47080, "conn_key": "794caa9746694dc1a1e1f0108f5d16e2", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:40:50.887132+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 50638}
+{"bytes_in": 844, "bytes_out": 2641, "conn_key": "af198e9818cf48a5a83b01e2a7c8d002", "event": "close", "timestamp": "2026-12-01T17:40:50.903577+00:00"}
+{"bytes_in": 588, "bytes_out": 296, "conn_key": "794caa9746694dc1a1e1f0108f5d16e2", "event": "close", "timestamp": "2026-12-01T17:40:51.027796+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 36076, "conn_key": "b9957fa92496409ab7cc33a0699a2255", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:41:21.077631+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 55190}
+{"bytes_in": 848, "bytes_out": 2641, "conn_key": "b9957fa92496409ab7cc33a0699a2255", "event": "close", "timestamp": "2026-12-01T17:41:21.095685+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 36086, "conn_key": "099af974271844c28b1ac8f955cef127", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:41:22.155917+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 55194}
+{"bytes_in": 635, "bytes_out": 296, "conn_key": "099af974271844c28b1ac8f955cef127", "event": "close", "timestamp": "2026-12-01T17:41:22.169204+00:00"}
+{"bytes_in": 2843, "bytes_out": 2040, "conn_key": "255c4e2f943d474cbfb34635d55439ff", "event": "close", "timestamp": "2026-12-01T17:41:58.608943+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 48552, "conn_key": "3a8ec55b77f24114be8db496632c721f", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:42:08.654703+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 43964}
+{"client_ip": "192.168.1.11", "client_port": 48536, "conn_key": "e3705ebc819144d59ad18bdad0215dc8", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:42:08.655172+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 43978}
+{"bytes_in": 858, "bytes_out": 0, "conn_key": "e3705ebc819144d59ad18bdad0215dc8", "event": "close", "timestamp": "2026-12-01T17:42:41.282882+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 44966, "conn_key": "8c553ac07f5b45838613af52b38bbdf5", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:42:41.288588+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 43244}
+{"bytes_in": 857, "bytes_out": 709, "conn_key": "3a8ec55b77f24114be8db496632c721f", "event": "close", "timestamp": "2026-12-01T17:42:41.297227+00:00"}
+{"bytes_in": 745, "bytes_out": 4120, "conn_key": "8c553ac07f5b45838613af52b38bbdf5", "event": "close", "timestamp": "2026-12-01T17:42:41.364591+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 44974, "conn_key": "af17df3a9f8f4058970f40480643f259", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:42:41.693587+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 43250}
+{"bytes_in": 682, "bytes_out": 296, "conn_key": "af17df3a9f8f4058970f40480643f259", "event": "close", "timestamp": "2026-12-01T17:42:41.708536+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 59658, "conn_key": "1182e646678f4a0d8acfc0bfccc701ee", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:43:05.239456+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 35228}
+{"bytes_in": 731, "bytes_out": 2065, "conn_key": "1182e646678f4a0d8acfc0bfccc701ee", "event": "close", "timestamp": "2026-12-01T17:43:05.897652+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 59664, "conn_key": "9247d521d86d481c8353e6e7311b5186", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:43:05.899017+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 35238}
+{"bytes_in": 682, "bytes_out": 296, "conn_key": "9247d521d86d481c8353e6e7311b5186", "event": "close", "timestamp": "2026-12-01T17:43:05.978970+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 59670, "conn_key": "9b200fbb2d8a492ca0a744c68c78f955", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:43:06.867808+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 35240}
+{"client_ip": "192.168.1.11", "client_port": 59684, "conn_key": "257acba1fb074ef8bfdd976c9b88cc92", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:43:06.904166+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 35256}
+{"bytes_in": 731, "bytes_out": 2439, "conn_key": "9b200fbb2d8a492ca0a744c68c78f955", "event": "close", "timestamp": "2026-12-01T17:43:06.904591+00:00"}
+{"bytes_in": 682, "bytes_out": 296, "conn_key": "257acba1fb074ef8bfdd976c9b88cc92", "event": "close", "timestamp": "2026-12-01T17:43:06.959469+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 59160, "conn_key": "b7ac825085e44ea6b2d81ed4055db520", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:43:08.177338+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 35258}
+{"client_ip": "192.168.1.11", "client_port": 59152, "conn_key": "5d99b9fcd3f34f5d8f331c23adc9af8c", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:43:08.177785+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 35264}
+{"client_ip": "192.168.1.11", "client_port": 59140, "conn_key": "cfab46c0cbfc464c9d5dc2945d84ef8f", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:43:08.178053+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 35268}
+{"bytes_in": 731, "bytes_out": 0, "conn_key": "5d99b9fcd3f34f5d8f331c23adc9af8c", "event": "close", "timestamp": "2026-12-01T17:43:09.677547+00:00"}
+{"bytes_in": 731, "bytes_out": 0, "conn_key": "cfab46c0cbfc464c9d5dc2945d84ef8f", "event": "close", "timestamp": "2026-12-01T17:43:14.379831+00:00"}
+{"bytes_in": 731, "bytes_out": 4120, "conn_key": "b7ac825085e44ea6b2d81ed4055db520", "event": "close", "timestamp": "2026-12-01T17:43:14.397630+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 59166, "conn_key": "262e5f8c86a641be82282013ca6736bb", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:43:14.491025+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 49466}
+{"bytes_in": 682, "bytes_out": 296, "conn_key": "262e5f8c86a641be82282013ca6736bb", "event": "close", "timestamp": "2026-12-01T17:43:14.522182+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 59178, "conn_key": "d13e8008f6254c30ac2619344d896c4e", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:43:14.587445+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 49474}
+{"client_ip": "192.168.1.11", "client_port": 59190, "conn_key": "7762f128be894706a53e73e0adfcbc0f", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:43:14.654292+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 49480}
+{"bytes_in": 731, "bytes_out": 2065, "conn_key": "d13e8008f6254c30ac2619344d896c4e", "event": "close", "timestamp": "2026-12-01T17:43:14.664465+00:00"}
+{"bytes_in": 682, "bytes_out": 296, "conn_key": "7762f128be894706a53e73e0adfcbc0f", "event": "close", "timestamp": "2026-12-01T17:43:14.712024+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 59206, "conn_key": "e47afce2b0d144908d5f784f9b80063c", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:43:15.548502+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 49482}
+{"client_ip": "192.168.1.11", "client_port": 59208, "conn_key": "ce77a1c661914b02a1acf76e7e0def6b", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:43:15.620466+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 49498}
+{"bytes_in": 731, "bytes_out": 4119, "conn_key": "e47afce2b0d144908d5f784f9b80063c", "event": "close", "timestamp": "2026-12-01T17:43:15.631767+00:00"}
+{"bytes_in": 681, "bytes_out": 296, "conn_key": "ce77a1c661914b02a1acf76e7e0def6b", "event": "close", "timestamp": "2026-12-01T17:43:15.722078+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 41490, "conn_key": "7fa4df803294449fb2c70af8b7b273f4", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:43:18.667703+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 49508}
+{"client_ip": "192.168.1.11", "client_port": 41506, "conn_key": "462330378b71412faee0af36b6a9fa0b", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:43:18.688509+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 49514}
+{"bytes_in": 755, "bytes_out": 3244, "conn_key": "7fa4df803294449fb2c70af8b7b273f4", "event": "close", "timestamp": "2026-12-01T17:43:18.703422+00:00"}
+{"bytes_in": 706, "bytes_out": 296, "conn_key": "462330378b71412faee0af36b6a9fa0b", "event": "close", "timestamp": "2026-12-01T17:43:18.746881+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 41508, "conn_key": "d4ae4d9dc22c41589ba00a4d5aa46e56", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:43:22.290022+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 59050}
+{"bytes_in": 755, "bytes_out": 4120, "conn_key": "d4ae4d9dc22c41589ba00a4d5aa46e56", "event": "close", "timestamp": "2026-12-01T17:43:22.364981+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 41518, "conn_key": "ee176c7e6c254455ad0f8ff2b63ff6be", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:43:23.603210+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 59054}
+{"bytes_in": 682, "bytes_out": 296, "conn_key": "ee176c7e6c254455ad0f8ff2b63ff6be", "event": "close", "timestamp": "2026-12-01T17:43:23.617783+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 41534, "conn_key": "e85d89a9793c4146831ea1c121000f43", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:43:27.326664+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 59058}
+{"client_ip": "192.168.1.11", "client_port": 46650, "conn_key": "767cd358b1554a439d49877159fc9d12", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:43:27.327105+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 59066}
+{"bytes_in": 760, "bytes_out": 4842, "conn_key": "e85d89a9793c4146831ea1c121000f43", "event": "close", "timestamp": "2026-12-01T17:43:27.342092+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 33542, "conn_key": "7933e09680f342cdb6daed8e124b4df6", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:44:57.886726+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 55282}
+{"bytes_in": 0, "bytes_out": 0, "conn_key": "767cd358b1554a439d49877159fc9d12", "event": "close", "timestamp": "2026-12-01T17:46:40.006599+00:00"}
+{"bytes_in": 80, "bytes_out": 2536, "conn_key": "7933e09680f342cdb6daed8e124b4df6", "event": "close", "timestamp": "2026-12-01T17:46:40.021590+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 45694, "conn_key": "8695924059634ffd87ec7d7b248e4a0e", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:46:40.373973+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 43196}
+{"bytes_in": 732, "bytes_out": 2068, "conn_key": "8695924059634ffd87ec7d7b248e4a0e", "event": "close", "timestamp": "2026-12-01T17:46:40.388880+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 45686, "conn_key": "01c819543b8943ebbb6d462180267d58", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:46:41.340869+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 43202}
+{"client_ip": "192.168.1.11", "client_port": 45680, "conn_key": "ad291eee7ec74142bd9283be99a539b0", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:46:41.341396+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 43212}
+{"bytes_in": 636, "bytes_out": 0, "conn_key": "ad291eee7ec74142bd9283be99a539b0", "event": "close", "timestamp": "2026-12-01T17:50:28.643790+00:00"}
+{"bytes_in": 0, "bytes_out": 0, "conn_key": "01c819543b8943ebbb6d462180267d58", "event": "close", "timestamp": "2026-12-01T17:50:29.579739+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 35924, "conn_key": "6fab1305b3d041cba9b1752b41556782", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:50:29.692765+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 53888}
+{"client_ip": "192.168.1.11", "client_port": 35946, "conn_key": "9d95f1ede7f3410da32e18d291e76ed2", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:50:29.733099+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 53900}
+{"bytes_in": 756, "bytes_out": 4120, "conn_key": "6fab1305b3d041cba9b1752b41556782", "event": "close", "timestamp": "2026-12-01T17:50:29.745740+00:00"}
+{"bytes_in": 585, "bytes_out": 7395, "conn_key": "9d95f1ede7f3410da32e18d291e76ed2", "event": "close", "timestamp": "2026-12-01T17:50:29.832904+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 35936, "conn_key": "0ce2d20705a54f09a612d3e963418e76", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:50:29.927256+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 53902}
+{"client_ip": "192.168.1.11", "client_port": 36588, "conn_key": "2dbbe6c723ba40b1bd23e1f89ad910ed", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:50:53.711377+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 44468}
+{"bytes_in": 0, "bytes_out": 0, "conn_key": "0ce2d20705a54f09a612d3e963418e76", "event": "close", "timestamp": "2026-12-01T17:52:14.883976+00:00"}
+{"bytes_in": 141, "bytes_out": 521, "conn_key": "2dbbe6c723ba40b1bd23e1f89ad910ed", "event": "close", "timestamp": "2026-12-01T17:52:14.898854+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 53758, "conn_key": "cbf1d325a5304fefb0372ceb7072eba4", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:56:06.598135+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 51494}
+{"bytes_in": 721, "bytes_out": 629, "conn_key": "cbf1d325a5304fefb0372ceb7072eba4", "event": "close", "timestamp": "2026-12-01T17:56:06.673833+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 53772, "conn_key": "96f209261d81472ead85b2f81458aa21", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:56:09.015720+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 51498}
+{"bytes_in": 682, "bytes_out": 2538, "conn_key": "96f209261d81472ead85b2f81458aa21", "event": "close", "timestamp": "2026-12-01T17:56:09.030060+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 51526, "conn_key": "a8fe6692aad748b3bd026ad565a3e719", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:56:09.565514+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 38344}
+{"bytes_in": 586, "bytes_out": 296, "conn_key": "a8fe6692aad748b3bd026ad565a3e719", "event": "close", "timestamp": "2026-12-01T17:56:09.579398+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 37644, "conn_key": "92092a04e90647fc9fc41a4d9b2432a4", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:56:23.362983+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 53694}
+{"client_ip": "192.168.1.11", "client_port": 37640, "conn_key": "9d35f73c7aeb41bcbc1efd69143b6a6c", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:56:23.363230+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 53706}
+{"bytes_in": 846, "bytes_out": 2641, "conn_key": "92092a04e90647fc9fc41a4d9b2432a4", "event": "close", "timestamp": "2026-12-01T17:56:23.376024+00:00"}
+{"bytes_in": 636, "bytes_out": 296, "conn_key": "9d35f73c7aeb41bcbc1efd69143b6a6c", "event": "close", "timestamp": "2026-12-01T17:56:23.720932+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 35028, "conn_key": "af4240e152b94b059c81633fa1e477bc", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:56:32.346452+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 45682}
+{"client_ip": "192.168.1.11", "client_port": 35030, "conn_key": "17b0a200d3234b07947d73dfcad62d83", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:56:32.346664+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 45696}
+{"client_ip": "192.168.1.11", "client_port": 35040, "conn_key": "52fd6b3eede24d379ec535f1e48e9171", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:56:32.346974+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 45710}
+{"bytes_in": 849, "bytes_out": 2643, "conn_key": "af4240e152b94b059c81633fa1e477bc", "event": "close", "timestamp": "2026-12-01T17:56:32.361567+00:00"}
+{"bytes_in": 638, "bytes_out": 296, "conn_key": "17b0a200d3234b07947d73dfcad62d83", "event": "close", "timestamp": "2026-12-01T17:56:32.549923+00:00"}
+{"bytes_in": 860, "bytes_out": 710, "conn_key": "52fd6b3eede24d379ec535f1e48e9171", "event": "close", "timestamp": "2026-12-01T17:57:17.079416+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 38728, "conn_key": "e3e1f65683f14679af7bbdf47e0dab3b", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:57:17.667379+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 33262}
+{"bytes_in": 746, "bytes_out": 4120, "conn_key": "e3e1f65683f14679af7bbdf47e0dab3b", "event": "close", "timestamp": "2026-12-01T17:57:17.677601+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 55710, "conn_key": "70e5e1a4b3744b1fa3ea2e966ea61cb3", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:57:17.744499+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 33266}
+{"bytes_in": 635, "bytes_out": 296, "conn_key": "70e5e1a4b3744b1fa3ea2e966ea61cb3", "event": "close", "timestamp": "2026-12-01T17:57:17.758958+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 44322, "conn_key": "e70f855429f3406f9262b410ea0c1d23", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:57:45.923041+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 35980}
+{"bytes_in": 764, "bytes_out": 2331, "conn_key": "e70f855429f3406f9262b410ea0c1d23", "event": "close", "timestamp": "2026-12-01T17:57:46.035899+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 44330, "conn_key": "5ca4a937aaa64ac191c2b585a93b126a", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T17:57:46.046255+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 35986}
+{"bytes_in": 0, "bytes_out": 0, "conn_key": "5ca4a937aaa64ac191c2b585a93b126a", "event": "close", "timestamp": "2026-12-01T18:02:19.023888+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 41872, "conn_key": "c15883aed6d84850914c6c5e258e1492", "event": "open", "service": "SSH", "timestamp": "2026-12-01T18:06:49.271900+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 48306}
+{"client_ip": "192.168.1.11", "client_port": 40586, "conn_key": "fd549ee700a14002b4e9191bc9a39142", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:08:32.404922+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 42748}
+{"client_ip": "192.168.1.11", "client_port": 40564, "conn_key": "b1f74a3b4d7446429655326e561332cf", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:08:32.407173+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 42756}
+{"bytes_in": 729, "bytes_out": 2059, "conn_key": "fd549ee700a14002b4e9191bc9a39142", "event": "close", "timestamp": "2026-12-01T18:08:32.420534+00:00"}
+{"bytes_in": 633, "bytes_out": 296, "conn_key": "b1f74a3b4d7446429655326e561332cf", "event": "close", "timestamp": "2026-12-01T18:08:32.913073+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 40578, "conn_key": "77192f69a7624dd9b012a25973234906", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:08:33.153430+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 42758}
+{"bytes_in": 729, "bytes_out": 2065, "conn_key": "77192f69a7624dd9b012a25973234906", "event": "close", "timestamp": "2026-12-01T18:08:39.212048+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 42094, "conn_key": "da53eb261db34a0483dd2ca64bcf6fec", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:08:39.255442+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 54554}
+{"bytes_in": 635, "bytes_out": 296, "conn_key": "da53eb261db34a0483dd2ca64bcf6fec", "event": "close", "timestamp": "2026-12-01T18:08:39.351404+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 42100, "conn_key": "bd05a33641a7402e9140ee1ae0166602", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:08:41.229739+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 54564}
+{"client_ip": "192.168.1.11", "client_port": 42104, "conn_key": "13f26eda59254856b33ba9def2e3f8f2", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:08:41.320633+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 54576}
+{"bytes_in": 731, "bytes_out": 4120, "conn_key": "bd05a33641a7402e9140ee1ae0166602", "event": "close", "timestamp": "2026-12-01T18:08:41.324848+00:00"}
+{"bytes_in": 682, "bytes_out": 296, "conn_key": "13f26eda59254856b33ba9def2e3f8f2", "event": "close", "timestamp": "2026-12-01T18:08:41.380109+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 42116, "conn_key": "727dfce5bcb541f8b29a527626aa65b1", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:08:42.568115+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 54584}
+{"bytes_in": 731, "bytes_out": 2439, "conn_key": "727dfce5bcb541f8b29a527626aa65b1", "event": "close", "timestamp": "2026-12-01T18:08:42.580798+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 42120, "conn_key": "75f7a38e2a9a49418e35dfa4304d9b58", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:08:42.637852+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 54586}
+{"bytes_in": 682, "bytes_out": 296, "conn_key": "75f7a38e2a9a49418e35dfa4304d9b58", "event": "close", "timestamp": "2026-12-01T18:08:42.652289+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 42128, "conn_key": "280c23a4534748e8b32083e7309821c3", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:08:43.361033+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 54590}
+{"client_ip": "192.168.1.11", "client_port": 42142, "conn_key": "f84580646fbb4457853bc5a57a662dad", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:08:43.384079+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 54592}
+{"bytes_in": 731, "bytes_out": 4120, "conn_key": "280c23a4534748e8b32083e7309821c3", "event": "close", "timestamp": "2026-12-01T18:08:43.394098+00:00"}
+{"bytes_in": 682, "bytes_out": 296, "conn_key": "f84580646fbb4457853bc5a57a662dad", "event": "close", "timestamp": "2026-12-01T18:08:43.437625+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 59874, "conn_key": "255daaaba4294b139060bd1367df2f3a", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:08:51.259575+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 54274}
+{"client_ip": "192.168.1.11", "client_port": 59880, "conn_key": "765dada53ea0457491189939b04c3575", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:08:51.328759+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 54284}
+{"bytes_in": 721, "bytes_out": 629, "conn_key": "255daaaba4294b139060bd1367df2f3a", "event": "close", "timestamp": "2026-12-01T18:08:51.337535+00:00"}
+{"bytes_in": 682, "bytes_out": 2539, "conn_key": "765dada53ea0457491189939b04c3575", "event": "close", "timestamp": "2026-12-01T18:08:51.359601+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 59890, "conn_key": "868756736b5941e39f70902368c0403b", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:08:51.429199+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 54294}
+{"bytes_in": 634, "bytes_out": 296, "conn_key": "868756736b5941e39f70902368c0403b", "event": "close", "timestamp": "2026-12-01T18:08:51.439726+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 49216, "conn_key": "71c9674d480448c6bad3de6ccdb7280f", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:10:23.318925+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 58928}
+{"client_ip": "192.168.1.11", "client_port": 49218, "conn_key": "a07dd19f7734420faaebb6e3138ad914", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:10:23.319380+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 58940}
+{"bytes_in": 846, "bytes_out": 2642, "conn_key": "71c9674d480448c6bad3de6ccdb7280f", "event": "close", "timestamp": "2026-12-01T18:10:23.334012+00:00"}
+{"bytes_in": 638, "bytes_out": 296, "conn_key": "a07dd19f7734420faaebb6e3138ad914", "event": "close", "timestamp": "2026-12-01T18:10:23.591303+00:00"}
+{"bytes_in": 3419, "bytes_out": 2712, "conn_key": "c15883aed6d84850914c6c5e258e1492", "event": "close", "timestamp": "2026-12-01T18:10:34.778986+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 46458, "conn_key": "41b6d35fe95d4b6d94129a2a93cf15a2", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:11:09.702808+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 33024}
+{"client_ip": "192.168.1.11", "client_port": 46462, "conn_key": "ce54645623534f668da60561caaf237c", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:11:09.713787+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 33030}
+{"bytes_in": 847, "bytes_out": 2642, "conn_key": "41b6d35fe95d4b6d94129a2a93cf15a2", "event": "close", "timestamp": "2026-12-01T18:11:09.717167+00:00"}
+{"bytes_in": 591, "bytes_out": 296, "conn_key": "ce54645623534f668da60561caaf237c", "event": "close", "timestamp": "2026-12-01T18:11:09.782507+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 56008, "conn_key": "e702a8a5cf3f4b22b7fc6bb8b97b8f7d", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:11:42.316754+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 46258}
+{"client_ip": "192.168.1.11", "client_port": 56022, "conn_key": "b9db9627d66e443189e4adf35f28aa7e", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:11:42.317444+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 46264}
+{"bytes_in": 860, "bytes_out": 710, "conn_key": "e702a8a5cf3f4b22b7fc6bb8b97b8f7d", "event": "close", "timestamp": "2026-12-01T18:11:42.325629+00:00"}
+{"bytes_in": 746, "bytes_out": 4120, "conn_key": "b9db9627d66e443189e4adf35f28aa7e", "event": "close", "timestamp": "2026-12-01T18:11:42.342399+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 56034, "conn_key": "a46b096e6f3c435f8c6d76a5385e4bff", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:11:42.427894+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 46272}
+{"bytes_in": 635, "bytes_out": 296, "conn_key": "a46b096e6f3c435f8c6d76a5385e4bff", "event": "close", "timestamp": "2026-12-01T18:11:42.434613+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 52452, "conn_key": "7eb6b6c3961d48a5a9e8d848bff6bf7b", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:12:05.807530+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 34916}
+{"client_ip": "192.168.1.11", "client_port": 52454, "conn_key": "3a8571fefe8b427aa13fe97254a8b6f7", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:12:05.848219+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 34918}
+{"bytes_in": 764, "bytes_out": 2332, "conn_key": "7eb6b6c3961d48a5a9e8d848bff6bf7b", "event": "close", "timestamp": "2026-12-01T18:12:05.851574+00:00"}
+{"bytes_in": 0, "bytes_out": 0, "conn_key": "3a8571fefe8b427aa13fe97254a8b6f7", "event": "close", "timestamp": "2026-12-01T18:14:50.293567+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 57314, "conn_key": "c720ae0780074280bcde11b7624f59c3", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:14:50.303015+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 34176}
+{"client_ip": "192.168.1.11", "client_port": 57326, "conn_key": "5604462c8cfb44128ab271d7a6beb75e", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:14:50.303710+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 34192}
+{"bytes_in": 732, "bytes_out": 2439, "conn_key": "c720ae0780074280bcde11b7624f59c3", "event": "close", "timestamp": "2026-12-01T18:14:50.318477+00:00"}
+{"bytes_in": 636, "bytes_out": 296, "conn_key": "5604462c8cfb44128ab271d7a6beb75e", "event": "close", "timestamp": "2026-12-01T18:14:50.364180+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 57336, "conn_key": "b3a496aa920447cea4516a6225e054a9", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:14:51.862091+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 34198}
+{"client_ip": "192.168.1.11", "client_port": 57344, "conn_key": "bd48cefc4b9047c3a038b1e2ece2a533", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:14:52.106564+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 34212}
+{"bytes_in": 732, "bytes_out": 2065, "conn_key": "b3a496aa920447cea4516a6225e054a9", "event": "close", "timestamp": "2026-12-01T18:14:52.109904+00:00"}
+{"bytes_in": 636, "bytes_out": 296, "conn_key": "bd48cefc4b9047c3a038b1e2ece2a533", "event": "close", "timestamp": "2026-12-01T18:14:52.143485+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 57352, "conn_key": "1510eed83aba450f89bc4f77e017325a", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:14:52.722996+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 34218}
+{"client_ip": "192.168.1.11", "client_port": 57358, "conn_key": "66bc4eeadd4649058d2ddbdec2324976", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:14:52.926480+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 34228}
+{"bytes_in": 732, "bytes_out": 4120, "conn_key": "1510eed83aba450f89bc4f77e017325a", "event": "close", "timestamp": "2026-12-01T18:14:52.935246+00:00"}
+{"bytes_in": 682, "bytes_out": 296, "conn_key": "66bc4eeadd4649058d2ddbdec2324976", "event": "close", "timestamp": "2026-12-01T18:14:52.977557+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 45442, "conn_key": "ea18729d317e41078dd986824e3092eb", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:17:49.882552+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 36784}
+{"client_ip": "192.168.1.11", "client_port": 45458, "conn_key": "8cf57cfe7ae54cb0a8dcf7941ac912a5", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:17:49.886608+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 36796}
+{"bytes_in": 741, "bytes_out": 442, "conn_key": "ea18729d317e41078dd986824e3092eb", "event": "close", "timestamp": "2026-12-01T18:17:49.897979+00:00"}
+{"bytes_in": 757, "bytes_out": 4120, "conn_key": "8cf57cfe7ae54cb0a8dcf7941ac912a5", "event": "close", "timestamp": "2026-12-01T18:17:49.951682+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 45470, "conn_key": "1302282d7853459080ac81bde29596a4", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:17:50.215675+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 36800}
+{"bytes_in": 635, "bytes_out": 296, "conn_key": "1302282d7853459080ac81bde29596a4", "event": "close", "timestamp": "2026-12-01T18:17:50.221722+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 51838, "conn_key": "db6c997d3b454241a057a0a75e5446b4", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:24:37.220348+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 44844}
+{"client_ip": "192.168.1.11", "client_port": 51850, "conn_key": "56e3329c5ff34a87bffb8d5337f13684", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:24:37.860678+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 44846}
+{"bytes_in": 731, "bytes_out": 2439, "conn_key": "db6c997d3b454241a057a0a75e5446b4", "event": "close", "timestamp": "2026-12-01T18:24:37.872300+00:00"}
+{"bytes_in": 635, "bytes_out": 296, "conn_key": "56e3329c5ff34a87bffb8d5337f13684", "event": "close", "timestamp": "2026-12-01T18:24:38.015127+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 34064, "conn_key": "84ef7a86e20d4f8283b390f956d79f58", "event": "open", "service": "SSH", "timestamp": "2026-12-01T18:24:43.656316+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 60866}
+{"bytes_in": 4891, "bytes_out": 4952, "conn_key": "84ef7a86e20d4f8283b390f956d79f58", "event": "close", "timestamp": "2026-12-01T18:29:22.335610+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 47546, "conn_key": "75b8c3a1864142b8b08e7d191f30f48a", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:34:53.127445+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 39484}
+{"client_ip": "192.168.1.11", "client_port": 47540, "conn_key": "739580950c534949b7a4c53566fa4d7d", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:34:53.128112+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 39500}
+{"bytes_in": 450, "bytes_out": 0, "conn_key": "739580950c534949b7a4c53566fa4d7d", "event": "close", "timestamp": "2026-12-01T18:35:01.503024+00:00"}
+{"bytes_in": 663, "bytes_out": 442, "conn_key": "75b8c3a1864142b8b08e7d191f30f48a", "event": "close", "timestamp": "2026-12-01T18:35:01.514775+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 42632, "conn_key": "9e6adf09a6cd45d7aa2928fdfdc23ce8", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:35:01.739017+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 53864}
+{"bytes_in": 679, "bytes_out": 4120, "conn_key": "9e6adf09a6cd45d7aa2928fdfdc23ce8", "event": "close", "timestamp": "2026-12-01T18:35:01.755038+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 42654, "conn_key": "56a59f3916d34b4087c3509a4f6a65da", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:35:03.260865+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 53876}
+{"client_ip": "192.168.1.11", "client_port": 42646, "conn_key": "4f897bb351434abfaaf97a97e868b3eb", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:35:03.261111+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 53892}
+{"bytes_in": 663, "bytes_out": 442, "conn_key": "56a59f3916d34b4087c3509a4f6a65da", "event": "close", "timestamp": "2026-12-01T18:36:03.999620+00:00"}
+{"bytes_in": 635, "bytes_out": 296, "conn_key": "4f897bb351434abfaaf97a97e868b3eb", "event": "close", "timestamp": "2026-12-01T18:36:04.012237+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 44404, "conn_key": "7f191586cd7b4307bb799d407297685e", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:36:04.060449+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 45026}
+{"bytes_in": 679, "bytes_out": 4121, "conn_key": "7f191586cd7b4307bb799d407297685e", "event": "close", "timestamp": "2026-12-01T18:36:04.075387+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 44408, "conn_key": "633d87df8e714f6d888d12a655cd04b3", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:36:04.159261+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 45032}
+{"bytes_in": 636, "bytes_out": 296, "conn_key": "633d87df8e714f6d888d12a655cd04b3", "event": "close", "timestamp": "2026-12-01T18:36:04.173853+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 42570, "conn_key": "06215bde861042d88f3068a8ad11e679", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:36:09.760332+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 53768}
+{"bytes_in": 722, "bytes_out": 630, "conn_key": "06215bde861042d88f3068a8ad11e679", "event": "close", "timestamp": "2026-12-01T18:36:09.774889+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 42582, "conn_key": "6bec11ce007348ce82a4b1085e1d4c4b", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:36:10.995726+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 53784}
+{"bytes_in": 683, "bytes_out": 2536, "conn_key": "6bec11ce007348ce82a4b1085e1d4c4b", "event": "close", "timestamp": "2026-12-01T18:36:11.010919+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 42574, "conn_key": "249bef7b379f4bd89fd55e793de6fac7", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:36:11.050175+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 53788}
+{"bytes_in": 584, "bytes_out": 296, "conn_key": "249bef7b379f4bd89fd55e793de6fac7", "event": "close", "timestamp": "2026-12-01T18:36:11.263828+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 54462, "conn_key": "6dcb407f9f1744389be16b61da96a643", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:39:25.615462+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 48628}
+{"bytes_in": 856, "bytes_out": 2649, "conn_key": "6dcb407f9f1744389be16b61da96a643", "event": "close", "timestamp": "2026-12-01T18:39:25.631893+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 54474, "conn_key": "95dc6f8e5f194a288eb5720413e58d11", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:39:26.607354+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 48632}
+{"bytes_in": 589, "bytes_out": 296, "conn_key": "95dc6f8e5f194a288eb5720413e58d11", "event": "close", "timestamp": "2026-12-01T18:39:26.620839+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 46644, "conn_key": "40400c2ea4d34a87b8251a1cf821485a", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:40:18.096214+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 46864}
+{"client_ip": "192.168.1.11", "client_port": 46658, "conn_key": "04735f1a766344f29a9901151e70a837", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:40:18.284418+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 46866}
+{"bytes_in": 684, "bytes_out": 956, "conn_key": "40400c2ea4d34a87b8251a1cf821485a", "event": "close", "timestamp": "2026-12-01T18:40:18.291980+00:00"}
+{"bytes_in": 646, "bytes_out": 296, "conn_key": "04735f1a766344f29a9901151e70a837", "event": "close", "timestamp": "2026-12-01T18:40:18.345131+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 46662, "conn_key": "0b35b8d42b1042cd9918ada8b017ffa1", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:40:22.639733+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 54170}
+{"bytes_in": 679, "bytes_out": 2536, "conn_key": "0b35b8d42b1042cd9918ada8b017ffa1", "event": "close", "timestamp": "2026-12-01T18:40:22.919119+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 46676, "conn_key": "98e740fb554b4793bedbbdb007e4a3e7", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:40:22.922928+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 54180}
+{"bytes_in": 631, "bytes_out": 296, "conn_key": "98e740fb554b4793bedbbdb007e4a3e7", "event": "close", "timestamp": "2026-12-01T18:40:22.973820+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 33130, "conn_key": "d20fadd2b8074ba4b0deaa478c1e4849", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:41:45.104171+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 59692}
+{"client_ip": "192.168.1.11", "client_port": 33124, "conn_key": "8a5506248b6e4876a9d4599f2477e7c7", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:41:45.104607+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 59704}
+{"bytes_in": 705, "bytes_out": 2536, "conn_key": "d20fadd2b8074ba4b0deaa478c1e4849", "event": "close", "timestamp": "2026-12-01T18:41:45.119212+00:00"}
+{"bytes_in": 584, "bytes_out": 296, "conn_key": "8a5506248b6e4876a9d4599f2477e7c7", "event": "close", "timestamp": "2026-12-01T18:41:45.203770+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 33136, "conn_key": "b3776fb8428040bcb87df6dde39ae7bf", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:41:46.195244+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 59710}
+{"client_ip": "192.168.1.11", "client_port": 33148, "conn_key": "1a22be2982b24477a494892fa74bae9d", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:41:46.208840+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 59716}
+{"bytes_in": 705, "bytes_out": 2536, "conn_key": "b3776fb8428040bcb87df6dde39ae7bf", "event": "close", "timestamp": "2026-12-01T18:41:46.221491+00:00"}
+{"bytes_in": 631, "bytes_out": 296, "conn_key": "1a22be2982b24477a494892fa74bae9d", "event": "close", "timestamp": "2026-12-01T18:41:46.296778+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 33160, "conn_key": "0d8bfe749dee4905832062e5e6b4c67f", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:41:46.770735+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 59720}
+{"client_ip": "192.168.1.11", "client_port": 33168, "conn_key": "2482d8695a5f4a15836a226c4c511947", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:41:46.772508+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 59724}
+{"bytes_in": 705, "bytes_out": 2538, "conn_key": "0d8bfe749dee4905832062e5e6b4c67f", "event": "close", "timestamp": "2026-12-01T18:41:46.786094+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 33158, "conn_key": "8fd0a2c19f6542d6b6f8868533c2d310", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:41:46.854069+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 59738}
+{"bytes_in": 633, "bytes_out": 296, "conn_key": "2482d8695a5f4a15836a226c4c511947", "event": "close", "timestamp": "2026-12-01T18:41:46.890931+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 34816, "conn_key": "8375242f16bf4668a7659e2ebe2b6ffe", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:41:50.544483+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 46182}
+{"bytes_in": 855, "bytes_out": 710, "conn_key": "8fd0a2c19f6542d6b6f8868533c2d310", "event": "close", "timestamp": "2026-12-01T18:41:50.552090+00:00"}
+{"bytes_in": 741, "bytes_out": 4119, "conn_key": "8375242f16bf4668a7659e2ebe2b6ffe", "event": "close", "timestamp": "2026-12-01T18:41:50.577575+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 34824, "conn_key": "c306e67eb418404f94ca171ca800a4e5", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:41:50.636368+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 46190}
+{"bytes_in": 681, "bytes_out": 296, "conn_key": "c306e67eb418404f94ca171ca800a4e5", "event": "close", "timestamp": "2026-12-01T18:41:50.646632+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 42142, "conn_key": "aa213419fdd0403abac50395f28cecda", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:42:07.403038+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 37508}
+{"client_ip": "192.168.1.11", "client_port": 42156, "conn_key": "6ce4650327ec4fb2a971f9e18d443cd0", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:42:07.654702+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 37512}
+{"bytes_in": 730, "bytes_out": 2065, "conn_key": "aa213419fdd0403abac50395f28cecda", "event": "close", "timestamp": "2026-12-01T18:42:07.658202+00:00"}
+{"bytes_in": 681, "bytes_out": 296, "conn_key": "6ce4650327ec4fb2a971f9e18d443cd0", "event": "close", "timestamp": "2026-12-01T18:42:07.708748+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 42168, "conn_key": "eeba2cdf22414ab2a5393ad29870dc31", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:42:08.567886+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 37514}
+{"client_ip": "192.168.1.11", "client_port": 42170, "conn_key": "823fe0dcf8604468b6e3f14f336b02de", "event": "open", "service": "HTTP", "timestamp": "2026-12-01T18:42:08.732527+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 37520}
+{"bytes_in": 730, "bytes_out": 4119, "conn_key": "eeba2cdf22414ab2a5393ad29870dc31", "event": "close", "timestamp": "2026-12-01T18:42:08.733426+00:00"}
+{"bytes_in": 681, "bytes_out": 296, "conn_key": "823fe0dcf8604468b6e3f14f336b02de", "event": "close", "timestamp": "2026-12-01T18:42:08.797700+00:00"}
+{"client_ip": "192.168.1.25", "event": "rejected", "reason": "not in ALLOWED_CLIENTS", "service": "HTTP", "timestamp": "2026-12-02T16:33:48.501089+00:00"}
+{"client_ip": "192.168.1.11", "client_port": 58908, "conn_key": "8ab2c1dd06ed495e86da616f7b6437c6", "event": "open", "service": "HTTP", "timestamp": "2026-12-02T17:07:09.267429+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 59370}
+{"bytes_in": 80, "bytes_out": 2535, "conn_key": "8ab2c1dd06ed495e86da616f7b6437c6", "event": "close", "timestamp": "2026-12-02T17:07:09.282357+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 55308, "conn_key": "238232cd273b4dfaa4b15deb061a1aee", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T17:14:27.189700+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 33674}
+{"bytes_in": 80, "bytes_out": 2534, "conn_key": "238232cd273b4dfaa4b15deb061a1aee", "event": "close", "timestamp": "2026-12-02T17:14:27.204316+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 33570, "conn_key": "3e88ce5c77e548c8b34cf80d0872cadf", "event": "open", "mode": "lan", "service": "SSH", "timestamp": "2026-12-02T17:14:37.609956+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 38582}
+{"bytes_in": 4379, "bytes_out": 4536, "conn_key": "3e88ce5c77e548c8b34cf80d0872cadf", "event": "close", "timestamp": "2026-12-02T17:19:17.834911+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 41258, "conn_key": "f1ba7b6a53834d81b1902593aec3ccc7", "event": "open", "mode": "lan", "service": "SSH", "timestamp": "2026-12-02T17:19:41.505716+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 57680}
+{"bytes_in": 2363, "bytes_out": 1368, "conn_key": "f1ba7b6a53834d81b1902593aec3ccc7", "event": "close", "timestamp": "2026-12-02T17:20:03.726077+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 50464, "conn_key": "70891a29d9234cf48d43e4c02dd9c434", "event": "open", "mode": "lan", "service": "SSH", "timestamp": "2026-12-02T17:21:25.784627+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 36234}
+{"bytes_in": 2363, "bytes_out": 1368, "conn_key": "70891a29d9234cf48d43e4c02dd9c434", "event": "close", "timestamp": "2026-12-02T17:21:54.513500+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 37288, "conn_key": "2bd71936fe7045c6980cbb4c52931b67", "event": "open", "mode": "lan", "service": "SSH", "timestamp": "2026-12-02T17:27:38.192095+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 44248}
+{"bytes_in": 3483, "bytes_out": 2552, "conn_key": "2bd71936fe7045c6980cbb4c52931b67", "event": "close", "timestamp": "2026-12-02T17:29:53.027433+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 33628, "conn_key": "b810de3056d343b2a1537b2577837cad", "event": "open", "mode": "lan", "service": "SSH", "timestamp": "2026-12-02T17:37:29.598222+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 45872}
+{"bytes_in": 2363, "bytes_out": 1368, "conn_key": "b810de3056d343b2a1537b2577837cad", "event": "close", "timestamp": "2026-12-02T17:38:38.619173+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 54698, "conn_key": "20f44d6c78404e80a2f680f25b0a2075", "event": "open", "mode": "lan", "service": "SSH", "timestamp": "2026-12-02T17:38:57.780501+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 59436}
+{"bytes_in": 6107, "bytes_out": 7784, "conn_key": "20f44d6c78404e80a2f680f25b0a2075", "event": "close", "timestamp": "2026-12-02T17:43:21.066535+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 45408, "conn_key": "2f846253ef694cf7859ec5e92c44b6a1", "event": "open", "mode": "lan", "service": "SSH", "timestamp": "2026-12-02T17:44:39.218383+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 46722}
+{"bytes_in": 14363, "bytes_out": 24824, "conn_key": "2f846253ef694cf7859ec5e92c44b6a1", "event": "close", "timestamp": "2026-12-02T17:49:48.509271+00:00"}
+{"client_ip": "10.164.38.45", "event": "rejected", "reason": "not in ALLOWED_CLIENTS", "service": "SSH", "timestamp": "2026-12-02T18:14:46.447841+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 39398, "conn_key": "0f37aa983e2c47cba77b0d30dddaedc9", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T18:55:39.972534+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 43708}
+{"bytes_in": 80, "bytes_out": 2534, "conn_key": "0f37aa983e2c47cba77b0d30dddaedc9", "event": "close", "timestamp": "2026-12-02T18:55:39.986730+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 34218, "conn_key": "5bcb18633fbe4ef5af4eb00e87b60044", "event": "open", "mode": "lan", "service": "SSH", "timestamp": "2026-12-02T18:55:48.271455+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 59026}
+{"bytes_in": 2843, "bytes_out": 2040, "conn_key": "5bcb18633fbe4ef5af4eb00e87b60044", "event": "close", "timestamp": "2026-12-02T18:59:00.893643+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 47862, "conn_key": "0b81b073e2524c1aaa3b5aa3da6b065f", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T18:59:56.694025+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 59418}
+{"bytes_in": 80, "bytes_out": 2535, "conn_key": "0b81b073e2524c1aaa3b5aa3da6b065f", "event": "close", "timestamp": "2026-12-02T18:59:56.703310+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 54998, "conn_key": "0dd84fac946b4f65bab1f0fea6916a09", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:00:17.110766+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 39314}
+{"client_ip": "10.164.38.101", "client_port": 55006, "conn_key": "1e98b83567f44a7e88ca7166731b99fa", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:00:17.111205+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 39318}
+{"bytes_in": 434, "bytes_out": 2536, "conn_key": "0dd84fac946b4f65bab1f0fea6916a09", "event": "close", "timestamp": "2026-12-02T19:00:17.125284+00:00"}
+{"bytes_in": 534, "bytes_out": 7395, "conn_key": "1e98b83567f44a7e88ca7166731b99fa", "event": "close", "timestamp": "2026-12-02T19:00:17.321447+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 55014, "conn_key": "d12519351f624ff7bd857853de7ab23a", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:00:17.433557+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 39330}
+{"bytes_in": 574, "bytes_out": 681, "conn_key": "d12519351f624ff7bd857853de7ab23a", "event": "close", "timestamp": "2026-12-02T19:00:17.440346+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 55856, "conn_key": "13f6f8ed3ed14ea8b614d246678aba1c", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:01:00.846527+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 38046}
+{"client_ip": "10.164.38.101", "client_port": 55850, "conn_key": "138de7fa673347e8aa366b274ae9e1a0", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:01:00.846838+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 38060}
+{"bytes_in": 853, "bytes_out": 711, "conn_key": "13f6f8ed3ed14ea8b614d246678aba1c", "event": "close", "timestamp": "2026-12-02T19:01:00.858634+00:00"}
+{"bytes_in": 742, "bytes_out": 4121, "conn_key": "138de7fa673347e8aa366b274ae9e1a0", "event": "close", "timestamp": "2026-12-02T19:01:00.891346+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 55866, "conn_key": "827cea6d125d4dad95835e4365c3d431", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:01:01.055365+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 38068}
+{"bytes_in": 636, "bytes_out": 296, "conn_key": "827cea6d125d4dad95835e4365c3d431", "event": "close", "timestamp": "2026-12-02T19:01:01.067924+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 47532, "conn_key": "a4d255db44204472ab9225dc8900da56", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:02:13.442807+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 48470}
+{"client_ip": "10.164.38.101", "client_port": 47534, "conn_key": "f92a33e4016e423aa89e49a3ea6150db", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:02:13.588411+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 48486}
+{"bytes_in": 722, "bytes_out": 629, "conn_key": "a4d255db44204472ab9225dc8900da56", "event": "close", "timestamp": "2026-12-02T19:02:13.593778+00:00"}
+{"bytes_in": 682, "bytes_out": 2539, "conn_key": "f92a33e4016e423aa89e49a3ea6150db", "event": "close", "timestamp": "2026-12-02T19:02:13.614475+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 47536, "conn_key": "0cb96b018e2f47088ff522fdf787b07d", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:02:13.665053+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 48502}
+{"bytes_in": 634, "bytes_out": 296, "conn_key": "0cb96b018e2f47088ff522fdf787b07d", "event": "close", "timestamp": "2026-12-02T19:02:13.675576+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 49726, "conn_key": "efcf49e0a1b342bd8b6915b8f237647e", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:03:43.481676+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 54842}
+{"client_ip": "10.164.38.101", "client_port": 49738, "conn_key": "0441cd47dbc14e6780285e6a325fd3f9", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:03:43.482392+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 54856}
+{"bytes_in": 843, "bytes_out": 2642, "conn_key": "efcf49e0a1b342bd8b6915b8f237647e", "event": "close", "timestamp": "2026-12-02T19:03:43.493224+00:00"}
+{"bytes_in": 589, "bytes_out": 296, "conn_key": "0441cd47dbc14e6780285e6a325fd3f9", "event": "close", "timestamp": "2026-12-02T19:03:43.586300+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 35248, "conn_key": "bc0dbd72a93e4fa0a3cda919eb14f6c3", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:03:56.897546+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 40242}
+{"client_ip": "10.164.38.101", "client_port": 35236, "conn_key": "f089f7c2a4514c57a476961a9fd28108", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:03:56.898034+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 40246}
+{"bytes_in": 848, "bytes_out": 0, "conn_key": "f089f7c2a4514c57a476961a9fd28108", "event": "close", "timestamp": "2026-12-02T19:03:58.452036+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 35262, "conn_key": "87f3498cb2ab4ded8340fca8f0575c85", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:03:58.499007+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 40254}
+{"bytes_in": 848, "bytes_out": 2644, "conn_key": "bc0dbd72a93e4fa0a3cda919eb14f6c3", "event": "close", "timestamp": "2026-12-02T19:03:58.503254+00:00"}
+{"bytes_in": 638, "bytes_out": 296, "conn_key": "87f3498cb2ab4ded8340fca8f0575c85", "event": "close", "timestamp": "2026-12-02T19:03:58.553744+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 46062, "conn_key": "7c480d80589043ffa70ef1430c78d0d3", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:04:03.462442+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 45370}
+{"client_ip": "10.164.38.101", "client_port": 46054, "conn_key": "1d996c732a7e4b7ba357c828d0c97fb4", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:04:03.462793+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 45384}
+{"bytes_in": 860, "bytes_out": 713, "conn_key": "7c480d80589043ffa70ef1430c78d0d3", "event": "close", "timestamp": "2026-12-02T19:04:03.470072+00:00"}
+{"bytes_in": 749, "bytes_out": 4121, "conn_key": "1d996c732a7e4b7ba357c828d0c97fb4", "event": "close", "timestamp": "2026-12-02T19:04:03.486543+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 46068, "conn_key": "e5eee5f41b5f470eb43f7d8e59b41275", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:04:03.517096+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 45386}
+{"bytes_in": 683, "bytes_out": 296, "conn_key": "e5eee5f41b5f470eb43f7d8e59b41275", "event": "close", "timestamp": "2026-12-02T19:04:03.523463+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 39678, "conn_key": "aa071e41898e434d811d489422f23172", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:04:14.316591+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 57670}
+{"client_ip": "10.164.38.101", "client_port": 39684, "conn_key": "45c34802840a48a6992c8af68b85e265", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:04:14.513710+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 57674}
+{"bytes_in": 732, "bytes_out": 2065, "conn_key": "aa071e41898e434d811d489422f23172", "event": "close", "timestamp": "2026-12-02T19:04:14.521273+00:00"}
+{"bytes_in": 683, "bytes_out": 296, "conn_key": "45c34802840a48a6992c8af68b85e265", "event": "close", "timestamp": "2026-12-02T19:04:14.576331+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 39696, "conn_key": "d0378e982e3f4a1d8288b261143350f4", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:04:18.381794+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 57684}
+{"client_ip": "10.164.38.101", "client_port": 39712, "conn_key": "f07e4baf968d440a8c9a5a1ede27bd76", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:04:18.587007+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 57690}
+{"bytes_in": 733, "bytes_out": 2068, "conn_key": "d0378e982e3f4a1d8288b261143350f4", "event": "close", "timestamp": "2026-12-02T19:04:18.590981+00:00"}
+{"bytes_in": 684, "bytes_out": 296, "conn_key": "f07e4baf968d440a8c9a5a1ede27bd76", "event": "close", "timestamp": "2026-12-02T19:04:18.623251+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 39726, "conn_key": "0fb71ca318e0465bb61003b6f3950298", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:04:19.659327+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 57696}
+{"client_ip": "10.164.38.101", "client_port": 39740, "conn_key": "324f2e728e424002ab2a91a5c3da77bf", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:04:19.869027+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 57698}
+{"bytes_in": 731, "bytes_out": 2059, "conn_key": "0fb71ca318e0465bb61003b6f3950298", "event": "close", "timestamp": "2026-12-02T19:04:19.873009+00:00"}
+{"bytes_in": 681, "bytes_out": 296, "conn_key": "324f2e728e424002ab2a91a5c3da77bf", "event": "close", "timestamp": "2026-12-02T19:04:19.914409+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 39746, "conn_key": "3f46baf48e2f4e4e8cbf9fb8ccff24b7", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:04:21.065223+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 57714}
+{"client_ip": "10.164.38.101", "client_port": 39756, "conn_key": "82394a7ec10f4ab6a44123b72b6bc1a2", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:04:21.272133+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 57724}
+{"bytes_in": 729, "bytes_out": 2062, "conn_key": "3f46baf48e2f4e4e8cbf9fb8ccff24b7", "event": "close", "timestamp": "2026-12-02T19:04:21.278752+00:00"}
+{"bytes_in": 682, "bytes_out": 296, "conn_key": "82394a7ec10f4ab6a44123b72b6bc1a2", "event": "close", "timestamp": "2026-12-02T19:04:21.393463+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 39764, "conn_key": "f59e6f3f776e4d11925b3ad68c80ade9", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:04:22.806284+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 52736}
+{"client_ip": "10.164.38.101", "client_port": 39768, "conn_key": "ebb15834955a443fa44f26da273cf47d", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:04:23.012205+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 52742}
+{"bytes_in": 731, "bytes_out": 2439, "conn_key": "f59e6f3f776e4d11925b3ad68c80ade9", "event": "close", "timestamp": "2026-12-02T19:04:23.021519+00:00"}
+{"bytes_in": 683, "bytes_out": 296, "conn_key": "ebb15834955a443fa44f26da273cf47d", "event": "close", "timestamp": "2026-12-02T19:04:23.125505+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 39762, "conn_key": "017fbf71c97d467691c8e5949d1d3740", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:04:24.207474+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 52746}
+{"client_ip": "10.164.38.101", "client_port": 39772, "conn_key": "b8de080d157f437690fd316aa4e9eff2", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:04:24.448051+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 52752}
+{"bytes_in": 732, "bytes_out": 4121, "conn_key": "017fbf71c97d467691c8e5949d1d3740", "event": "close", "timestamp": "2026-12-02T19:04:24.452125+00:00"}
+{"bytes_in": 683, "bytes_out": 296, "conn_key": "b8de080d157f437690fd316aa4e9eff2", "event": "close", "timestamp": "2026-12-02T19:04:24.497223+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 39786, "conn_key": "eb212e85c1264b8ea33751b4d678a26e", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:04:29.150984+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 52754}
+{"client_ip": "10.164.38.101", "client_port": 39796, "conn_key": "3fb7ff3eafe54ce48d8233cf95ae6c7b", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:04:29.153568+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 52764}
+{"bytes_in": 765, "bytes_out": 2334, "conn_key": "eb212e85c1264b8ea33751b4d678a26e", "event": "close", "timestamp": "2026-12-02T19:04:29.164287+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 44880, "conn_key": "f5250fbf08eb4123b74fce1f3d470e60", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:04:34.588513+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 35062}
+{"bytes_in": 760, "bytes_out": 4725, "conn_key": "3fb7ff3eafe54ce48d8233cf95ae6c7b", "event": "close", "timestamp": "2026-12-02T19:04:34.594813+00:00"}
+{"bytes_in": 711, "bytes_out": 296, "conn_key": "f5250fbf08eb4123b74fce1f3d470e60", "event": "close", "timestamp": "2026-12-02T19:04:34.640889+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 44888, "conn_key": "4e56df22f4264679a8e3e1f8b1b4a221", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:04:37.227472+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 35074}
+{"client_ip": "10.164.38.101", "client_port": 44894, "conn_key": "5331dbfdf51f481f838b590d7958a8cb", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:04:37.453800+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 35090}
+{"bytes_in": 760, "bytes_out": 2065, "conn_key": "4e56df22f4264679a8e3e1f8b1b4a221", "event": "close", "timestamp": "2026-12-02T19:04:37.456648+00:00"}
+{"bytes_in": 685, "bytes_out": 296, "conn_key": "5331dbfdf51f481f838b590d7958a8cb", "event": "close", "timestamp": "2026-12-02T19:04:37.500117+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 44908, "conn_key": "9b11bcbc45cb4f5ebdeb115a545509a3", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:04:38.712038+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 35106}
+{"client_ip": "10.164.38.101", "client_port": 44918, "conn_key": "6d00c8af2be3410cbfafd0666b68169a", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:04:38.988036+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 35116}
+{"bytes_in": 734, "bytes_out": 4123, "conn_key": "9b11bcbc45cb4f5ebdeb115a545509a3", "event": "close", "timestamp": "2026-12-02T19:04:38.996980+00:00"}
+{"bytes_in": 685, "bytes_out": 296, "conn_key": "6d00c8af2be3410cbfafd0666b68169a", "event": "close", "timestamp": "2026-12-02T19:04:39.098787+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 47132, "conn_key": "7036ddde088c4a2b87796e32b014aac1", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:04:49.025701+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 59862}
+{"client_ip": "10.164.38.101", "client_port": 47146, "conn_key": "0a40676130c140b8aec00f11de9faed7", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:04:49.126794+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 59864}
+{"bytes_in": 763, "bytes_out": 4843, "conn_key": "7036ddde088c4a2b87796e32b014aac1", "event": "close", "timestamp": "2026-12-02T19:04:49.134008+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 47162, "conn_key": "9cabf45645724abdb9ccac6323b2bfd2", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:04:51.688836+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 59874}
+{"bytes_in": 758, "bytes_out": 4725, "conn_key": "0a40676130c140b8aec00f11de9faed7", "event": "close", "timestamp": "2026-12-02T19:04:51.699161+00:00"}
+{"bytes_in": 711, "bytes_out": 296, "conn_key": "9cabf45645724abdb9ccac6323b2bfd2", "event": "close", "timestamp": "2026-12-02T19:04:51.768199+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 43222, "conn_key": "500d462163cb4dc7953d41251c15981e", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:04:53.649255+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 41222}
+{"client_ip": "10.164.38.101", "client_port": 43230, "conn_key": "90b8bb5e0e064ca2a5172b408412ce13", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:04:53.839672+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 41226}
+{"bytes_in": 760, "bytes_out": 2065, "conn_key": "500d462163cb4dc7953d41251c15981e", "event": "close", "timestamp": "2026-12-02T19:04:53.849334+00:00"}
+{"bytes_in": 685, "bytes_out": 296, "conn_key": "90b8bb5e0e064ca2a5172b408412ce13", "event": "close", "timestamp": "2026-12-02T19:04:53.920358+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 43246, "conn_key": "304d3bc61cc8446c9b700eb635e57699", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:04:55.166858+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 41228}
+{"client_ip": "10.164.38.101", "client_port": 43250, "conn_key": "3479ccaec9af45c2833906621a1760fb", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:04:55.169185+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 41238}
+{"bytes_in": 734, "bytes_out": 4123, "conn_key": "304d3bc61cc8446c9b700eb635e57699", "event": "close", "timestamp": "2026-12-02T19:04:55.179826+00:00"}
+{"bytes_in": 685, "bytes_out": 296, "conn_key": "3479ccaec9af45c2833906621a1760fb", "event": "close", "timestamp": "2026-12-02T19:04:55.287218+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 47894, "conn_key": "adedd16f8936477d9dab274747b74768", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:05:09.329037+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 44086}
+{"client_ip": "10.164.38.101", "client_port": 47908, "conn_key": "dd993f564cad4a8c827a89718355c40e", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:05:09.329912+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 44098}
+{"bytes_in": 764, "bytes_out": 5328, "conn_key": "adedd16f8936477d9dab274747b74768", "event": "close", "timestamp": "2026-12-02T19:05:09.343252+00:00"}
+{"bytes_in": 735, "bytes_out": 2068, "conn_key": "dd993f564cad4a8c827a89718355c40e", "event": "close", "timestamp": "2026-12-02T19:05:13.817288+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 53208, "conn_key": "987b1aaaa40a4ce09c0db83e504a3414", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:05:13.908739+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 55334}
+{"bytes_in": 686, "bytes_out": 296, "conn_key": "987b1aaaa40a4ce09c0db83e504a3414", "event": "close", "timestamp": "2026-12-02T19:05:14.019020+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 53220, "conn_key": "26d01258f16a4f0eaab781d7a947ff02", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:05:15.356067+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 55336}
+{"client_ip": "10.164.38.101", "client_port": 53232, "conn_key": "6366239b571040b0bfd48506df673406", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:05:15.356409+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 55344}
+{"client_ip": "10.164.38.101", "client_port": 53244, "conn_key": "0ebf6ac452da4952927d51fab48f5cdf", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:05:15.356526+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 55352}
+{"bytes_in": 735, "bytes_out": 4123, "conn_key": "26d01258f16a4f0eaab781d7a947ff02", "event": "close", "timestamp": "2026-12-02T19:05:15.366172+00:00"}
+{"bytes_in": 685, "bytes_out": 296, "conn_key": "6366239b571040b0bfd48506df673406", "event": "close", "timestamp": "2026-12-02T19:05:15.564169+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 53246, "conn_key": "0de85d2d90f3432b8726b2df651c140d", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:05:21.370214+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 55368}
+{"bytes_in": 734, "bytes_out": 2065, "conn_key": "0ebf6ac452da4952927d51fab48f5cdf", "event": "close", "timestamp": "2026-12-02T19:05:21.375800+00:00"}
+{"bytes_in": 685, "bytes_out": 296, "conn_key": "0de85d2d90f3432b8726b2df651c140d", "event": "close", "timestamp": "2026-12-02T19:05:21.410466+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 53250, "conn_key": "a0844c50663b4a3099543005c7872be6", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:05:23.028138+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 58000}
+{"bytes_in": 734, "bytes_out": 4123, "conn_key": "a0844c50663b4a3099543005c7872be6", "event": "close", "timestamp": "2026-12-02T19:05:23.051656+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 53262, "conn_key": "4caf6bd22f4e49f2bc4d61b2cbb8897f", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:05:23.054369+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 58006}
+{"bytes_in": 685, "bytes_out": 296, "conn_key": "4caf6bd22f4e49f2bc4d61b2cbb8897f", "event": "close", "timestamp": "2026-12-02T19:05:23.155955+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 39298, "conn_key": "4976d22eef17445c95e88e600266cd32", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:07:03.178391+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 40978}
+{"client_ip": "10.164.38.101", "client_port": 39300, "conn_key": "6dd6f5e55cd1473e968529bf7839dcbf", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:07:03.394819+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 40988}
+{"bytes_in": 764, "bytes_out": 5328, "conn_key": "4976d22eef17445c95e88e600266cd32", "event": "close", "timestamp": "2026-12-02T19:07:03.401875+00:00"}
+{"bytes_in": 767, "bytes_out": 2336, "conn_key": "6dd6f5e55cd1473e968529bf7839dcbf", "event": "close", "timestamp": "2026-12-02T19:07:07.601200+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 39316, "conn_key": "6361d765269f4089958fd3de9f9fa249", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:07:07.680585+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 40990}
+{"bytes_in": 761, "bytes_out": 3249, "conn_key": "6361d765269f4089958fd3de9f9fa249", "event": "close", "timestamp": "2026-12-02T19:07:58.089253+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 43876, "conn_key": "4db2cb77aef54504944366afe391bbc0", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:07:58.146115+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 55366}
+{"bytes_in": 664, "bytes_out": 296, "conn_key": "4db2cb77aef54504944366afe391bbc0", "event": "close", "timestamp": "2026-12-02T19:07:58.206665+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 43892, "conn_key": "9c83f1797cf64be7b0a7b9c2fea57f21", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:08:02.568018+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 52398}
+{"client_ip": "10.164.38.101", "client_port": 43904, "conn_key": "e26cb9093e364600b35e6848cee84f17", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:08:02.778598+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 52406}
+{"bytes_in": 760, "bytes_out": 2065, "conn_key": "9c83f1797cf64be7b0a7b9c2fea57f21", "event": "close", "timestamp": "2026-12-02T19:08:02.786887+00:00"}
+{"bytes_in": 686, "bytes_out": 296, "conn_key": "e26cb9093e364600b35e6848cee84f17", "event": "close", "timestamp": "2026-12-02T19:08:02.845307+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 60404, "conn_key": "cc0ca9b4c5c54f5caaec8b3f8b5e78aa", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:08:03.680669+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 52408}
+{"client_ip": "10.164.38.101", "client_port": 60418, "conn_key": "5546c3e6ca17443188fa53da2437ab32", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:08:03.916401+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 52420}
+{"bytes_in": 735, "bytes_out": 4124, "conn_key": "cc0ca9b4c5c54f5caaec8b3f8b5e78aa", "event": "close", "timestamp": "2026-12-02T19:08:03.922493+00:00"}
+{"bytes_in": 686, "bytes_out": 296, "conn_key": "5546c3e6ca17443188fa53da2437ab32", "event": "close", "timestamp": "2026-12-02T19:08:04.123409+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 36440, "conn_key": "917682bdcd944cdba45c860d2f7a9430", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:13:07.680820+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 34878}
+{"client_ip": "10.164.38.101", "client_port": 36452, "conn_key": "d71b5528ecf547b3a1854060e7749833", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:13:07.977496+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 34894}
+{"bytes_in": 760, "bytes_out": 3249, "conn_key": "917682bdcd944cdba45c860d2f7a9430", "event": "close", "timestamp": "2026-12-02T19:13:07.978224+00:00"}
+{"bytes_in": 664, "bytes_out": 296, "conn_key": "d71b5528ecf547b3a1854060e7749833", "event": "close", "timestamp": "2026-12-02T19:13:08.031907+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 56308, "conn_key": "f66a501e899943dcbe227fa78b8a8536", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:15:34.512731+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 38874}
+{"bytes_in": 141, "bytes_out": 521, "conn_key": "f66a501e899943dcbe227fa78b8a8536", "event": "close", "timestamp": "2026-12-02T19:15:34.519670+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 41662, "conn_key": "e71782d5f53f4bf5b16c52c4e640e20e", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:16:37.168336+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 49378}
+{"client_ip": "10.164.38.101", "client_port": 41678, "conn_key": "c947beaf60a84e3192e1cb759908ae7c", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:16:37.170555+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 49386}
+{"bytes_in": 750, "bytes_out": 627, "conn_key": "e71782d5f53f4bf5b16c52c4e640e20e", "event": "close", "timestamp": "2026-12-02T19:16:37.182023+00:00"}
+{"bytes_in": 705, "bytes_out": 2539, "conn_key": "c947beaf60a84e3192e1cb759908ae7c", "event": "close", "timestamp": "2026-12-02T19:16:37.273798+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 41694, "conn_key": "5a8b859183a3429797b8a0155c9fef87", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:16:37.344018+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 49390}
+{"bytes_in": 587, "bytes_out": 296, "conn_key": "5a8b859183a3429797b8a0155c9fef87", "event": "close", "timestamp": "2026-12-02T19:16:37.350258+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 58846, "conn_key": "61895123be7740d1a3715de84484c5fc", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:16:46.398894+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 57684}
+{"client_ip": "10.164.38.101", "client_port": 58844, "conn_key": "341498e5d2704720bd53ae61b4a161a0", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:16:46.399156+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 57700}
+{"client_ip": "10.164.38.101", "client_port": 58848, "conn_key": "2bd6dd3576a84a159938c35ccbdf20f7", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:16:46.399286+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 57704}
+{"bytes_in": 837, "bytes_out": 2637, "conn_key": "61895123be7740d1a3715de84484c5fc", "event": "close", "timestamp": "2026-12-02T19:16:46.411798+00:00"}
+{"bytes_in": 638, "bytes_out": 296, "conn_key": "341498e5d2704720bd53ae61b4a161a0", "event": "close", "timestamp": "2026-12-02T19:16:46.605214+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 34738, "conn_key": "0a793c9dda414a34af7136d8133bed5f", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:16:59.717817+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 55950}
+{"bytes_in": 850, "bytes_out": 2638, "conn_key": "2bd6dd3576a84a159938c35ccbdf20f7", "event": "close", "timestamp": "2026-12-02T19:16:59.724122+00:00"}
+{"bytes_in": 638, "bytes_out": 296, "conn_key": "0a793c9dda414a34af7136d8133bed5f", "event": "close", "timestamp": "2026-12-02T19:16:59.786782+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 35752, "conn_key": "e737e5a759af4624964a4c77dce8ec9b", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:17:14.040949+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 37038}
+{"client_ip": "10.164.38.101", "client_port": 35748, "conn_key": "2b018c72e46644ce9ace3c57b444aec0", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:17:14.041381+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 37044}
+{"bytes_in": 860, "bytes_out": 713, "conn_key": "e737e5a759af4624964a4c77dce8ec9b", "event": "close", "timestamp": "2026-12-02T19:17:14.053856+00:00"}
+{"bytes_in": 749, "bytes_out": 4123, "conn_key": "2b018c72e46644ce9ace3c57b444aec0", "event": "close", "timestamp": "2026-12-02T19:17:14.088909+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 35758, "conn_key": "82b72b8af62141039438296cc39e1481", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:17:14.244826+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 37056}
+{"bytes_in": 685, "bytes_out": 296, "conn_key": "82b72b8af62141039438296cc39e1481", "event": "close", "timestamp": "2026-12-02T19:17:14.252347+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 35770, "conn_key": "5501d0b7557c4740a5032e638a7e7f44", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:17:17.117016+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 37060}
+{"client_ip": "10.164.38.101", "client_port": 35786, "conn_key": "9252a9ad1ba44561a92ce411f9f773d0", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:17:17.133087+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 37074}
+{"bytes_in": 759, "bytes_out": 3248, "conn_key": "5501d0b7557c4740a5032e638a7e7f44", "event": "close", "timestamp": "2026-12-02T19:17:17.532885+00:00"}
+{"bytes_in": 710, "bytes_out": 296, "conn_key": "9252a9ad1ba44561a92ce411f9f773d0", "event": "close", "timestamp": "2026-12-02T19:17:17.735615+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 35788, "conn_key": "9e8363b175e640df9ee9ea7f3b5473a1", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:17:18.841966+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 37084}
+{"client_ip": "10.164.38.101", "client_port": 35802, "conn_key": "c95d705f42c74ce8a6eb952103228126", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:17:18.842194+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 37100}
+{"bytes_in": 759, "bytes_out": 2065, "conn_key": "9e8363b175e640df9ee9ea7f3b5473a1", "event": "close", "timestamp": "2026-12-02T19:17:19.365989+00:00"}
+{"bytes_in": 685, "bytes_out": 296, "conn_key": "c95d705f42c74ce8a6eb952103228126", "event": "close", "timestamp": "2026-12-02T19:17:19.482454+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 35814, "conn_key": "581fa427e5f749b8b70a143273140bb6", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:17:20.066897+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 37114}
+{"client_ip": "10.164.38.101", "client_port": 35830, "conn_key": "9f3f22a652eb43f9ac7fbdb671db66df", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:17:20.155372+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 37116}
+{"bytes_in": 735, "bytes_out": 2068, "conn_key": "581fa427e5f749b8b70a143273140bb6", "event": "close", "timestamp": "2026-12-02T19:17:20.164532+00:00"}
+{"bytes_in": 686, "bytes_out": 296, "conn_key": "9f3f22a652eb43f9ac7fbdb671db66df", "event": "close", "timestamp": "2026-12-02T19:17:20.260261+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 35832, "conn_key": "2c3fa89b40044c30897373734f85d637", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:17:20.681029+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 37118}
+{"client_ip": "10.164.38.101", "client_port": 35846, "conn_key": "ea66d96f215d44d8a9906f9d7d1369cb", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:17:20.721178+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 37124}
+{"bytes_in": 733, "bytes_out": 2059, "conn_key": "2c3fa89b40044c30897373734f85d637", "event": "close", "timestamp": "2026-12-02T19:17:20.724217+00:00"}
+{"bytes_in": 683, "bytes_out": 296, "conn_key": "ea66d96f215d44d8a9906f9d7d1369cb", "event": "close", "timestamp": "2026-12-02T19:17:20.796492+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 35852, "conn_key": "a6099e3843f04c699b56988941d19d86", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:17:21.297560+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 37126}
+{"client_ip": "10.164.38.101", "client_port": 35860, "conn_key": "e9e7076d9e1d4088b0c7a1e36a767a04", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:17:21.376151+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 37142}
+{"bytes_in": 731, "bytes_out": 2062, "conn_key": "a6099e3843f04c699b56988941d19d86", "event": "close", "timestamp": "2026-12-02T19:17:21.379593+00:00"}
+{"bytes_in": 684, "bytes_out": 296, "conn_key": "e9e7076d9e1d4088b0c7a1e36a767a04", "event": "close", "timestamp": "2026-12-02T19:17:21.431367+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 35878, "conn_key": "7ce8fd4de8a04e14b99d445f49291abb", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:17:22.324613+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 38766}
+{"client_ip": "10.164.38.101", "client_port": 35862, "conn_key": "e551057699cc4f548f12aa3b0dc7ff17", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:17:22.325467+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 38772}
+{"bytes_in": 733, "bytes_out": 2439, "conn_key": "7ce8fd4de8a04e14b99d445f49291abb", "event": "close", "timestamp": "2026-12-02T19:17:22.338777+00:00"}
+{"bytes_in": 685, "bytes_out": 296, "conn_key": "e551057699cc4f548f12aa3b0dc7ff17", "event": "close", "timestamp": "2026-12-02T19:17:22.477470+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 35894, "conn_key": "2b4450273ad04b44aea90731d4b9f657", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:17:22.833254+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 38784}
+{"client_ip": "10.164.38.101", "client_port": 35896, "conn_key": "2aa7a79b74ad47c5b977c5989ed2bba5", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:17:22.852748+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 38790}
+{"bytes_in": 734, "bytes_out": 4123, "conn_key": "2b4450273ad04b44aea90731d4b9f657", "event": "close", "timestamp": "2026-12-02T19:17:22.861469+00:00"}
+{"bytes_in": 685, "bytes_out": 296, "conn_key": "2aa7a79b74ad47c5b977c5989ed2bba5", "event": "close", "timestamp": "2026-12-02T19:17:22.960533+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 52456, "conn_key": "55937f6245fb48c5ad29ce18cfffdf9b", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:17:27.344129+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 38794}
+{"bytes_in": 141, "bytes_out": 521, "conn_key": "55937f6245fb48c5ad29ce18cfffdf9b", "event": "close", "timestamp": "2026-12-02T19:17:27.350346+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 59656, "conn_key": "53a66ff205f6447bac97eba1e08bb72d", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:17:33.587047+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 53824}
+{"client_ip": "10.164.38.101", "client_port": 59646, "conn_key": "6f3ad2d1767347989e5abc2830dbda8c", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:17:33.587725+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 53826}
+{"bytes_in": 759, "bytes_out": 3246, "conn_key": "53a66ff205f6447bac97eba1e08bb72d", "event": "close", "timestamp": "2026-12-02T19:17:33.602309+00:00"}
+{"bytes_in": 708, "bytes_out": 296, "conn_key": "6f3ad2d1767347989e5abc2830dbda8c", "event": "close", "timestamp": "2026-12-02T19:17:33.719205+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 59672, "conn_key": "26d8183d83c84c82be95daf23171e188", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:17:39.728924+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 53842}
+{"client_ip": "10.164.38.101", "client_port": 59682, "conn_key": "115719ffcc204f709397cd273523b4a7", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:17:39.735456+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 53856}
+{"bytes_in": 757, "bytes_out": 4121, "conn_key": "26d8183d83c84c82be95daf23171e188", "event": "close", "timestamp": "2026-12-02T19:17:39.744186+00:00"}
+{"bytes_in": 683, "bytes_out": 296, "conn_key": "115719ffcc204f709397cd273523b4a7", "event": "close", "timestamp": "2026-12-02T19:17:39.788773+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 56214, "conn_key": "87d5de64b8cd4851a51c3ca09cb66076", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:17:44.077529+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 54144}
+{"client_ip": "10.164.38.101", "client_port": 56210, "conn_key": "37fc37fd96db4d05bc1bdaa6d813b8d0", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:17:44.080498+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 54150}
+{"bytes_in": 757, "bytes_out": 3248, "conn_key": "87d5de64b8cd4851a51c3ca09cb66076", "event": "close", "timestamp": "2026-12-02T19:17:44.089987+00:00"}
+{"bytes_in": 710, "bytes_out": 296, "conn_key": "37fc37fd96db4d05bc1bdaa6d813b8d0", "event": "close", "timestamp": "2026-12-02T19:17:44.136117+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 56232, "conn_key": "312fae47dffc47cc97e55a5714c78ab1", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:17:54.472198+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 45454}
+{"client_ip": "10.164.38.101", "client_port": 56248, "conn_key": "d5fc9c9e3e21450b8bf987a95057d9b0", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:17:54.505008+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 45456}
+{"bytes_in": 759, "bytes_out": 4123, "conn_key": "312fae47dffc47cc97e55a5714c78ab1", "event": "close", "timestamp": "2026-12-02T19:17:54.512530+00:00"}
+{"bytes_in": 685, "bytes_out": 296, "conn_key": "d5fc9c9e3e21450b8bf987a95057d9b0", "event": "close", "timestamp": "2026-12-02T19:17:54.558668+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 56264, "conn_key": "3a27c533dac1417fa2cea210b8cdb085", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:17:55.497979+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 45472}
+{"client_ip": "10.164.38.101", "client_port": 56272, "conn_key": "655e0725865e4428b1fbca49b619b621", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:17:55.541824+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 45484}
+{"bytes_in": 759, "bytes_out": 3248, "conn_key": "3a27c533dac1417fa2cea210b8cdb085", "event": "close", "timestamp": "2026-12-02T19:17:55.551824+00:00"}
+{"bytes_in": 710, "bytes_out": 296, "conn_key": "655e0725865e4428b1fbca49b619b621", "event": "close", "timestamp": "2026-12-02T19:17:55.645860+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 40494, "conn_key": "e62a457a48e14dd484d59f0522f38425", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:19:24.246521+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 48552}
+{"bytes_in": 141, "bytes_out": 520, "conn_key": "e62a457a48e14dd484d59f0522f38425", "event": "close", "timestamp": "2026-12-02T19:19:24.253669+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 40504, "conn_key": "7646889f96024cc28ed21b243b9db5d4", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-02T19:19:26.975127+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 48556}
+{"bytes_in": 141, "bytes_out": 521, "conn_key": "7646889f96024cc28ed21b243b9db5d4", "event": "close", "timestamp": "2026-12-02T19:19:26.979254+00:00"}
+{"client_ip": "10.164.38.101", "client_port": 42848, "conn_key": "c8ca386eeb3a47ac8d41fb11e694bd84", "event": "open", "mode": "lan", "service": "SSH", "timestamp": "2026-12-02T19:25:47.719948+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 48876}
+{"bytes_in": 6363, "bytes_out": 6920, "conn_key": "c8ca386eeb3a47ac8d41fb11e694bd84", "event": "close", "timestamp": "2026-12-02T19:26:52.492996+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 47534, "conn_key": "4a1603fed7314a7bb38f3ea338cdfa69", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T08:00:39.781686+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 52974}
+{"bytes_in": 78, "bytes_out": 2535, "conn_key": "4a1603fed7314a7bb38f3ea338cdfa69", "event": "close", "timestamp": "2026-12-03T08:00:39.790862+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 58264, "conn_key": "ec0dbe532e084664a1369352a52a5707", "event": "open", "mode": "lan", "service": "SSH", "timestamp": "2026-12-03T08:02:41.707188+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 40306}
+{"bytes_in": 3387, "bytes_out": 2632, "conn_key": "ec0dbe532e084664a1369352a52a5707", "event": "close", "timestamp": "2026-12-03T08:04:14.834703+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 58472, "conn_key": "757c6553f38a494798ad0bdd8e6058ce", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T08:18:14.844330+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 46024}
+{"bytes_in": 78, "bytes_out": 2536, "conn_key": "757c6553f38a494798ad0bdd8e6058ce", "event": "close", "timestamp": "2026-12-03T08:18:14.852450+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 35168, "conn_key": "e970e19eabad42f792d1d5956b4ba5c5", "event": "open", "mode": "lan", "service": "SSH", "timestamp": "2026-12-03T08:18:39.227009+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 48176}
+{"bytes_in": 2363, "bytes_out": 1368, "conn_key": "e970e19eabad42f792d1d5956b4ba5c5", "event": "close", "timestamp": "2026-12-03T08:18:51.907201+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 50018, "conn_key": "fb992bcf33114a4dad81cd88d61d94f0", "event": "open", "mode": "lan", "service": "SSH", "timestamp": "2026-12-03T08:21:18.436672+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 32840}
+{"bytes_in": 3163, "bytes_out": 2392, "conn_key": "fb992bcf33114a4dad81cd88d61d94f0", "event": "close", "timestamp": "2026-12-03T08:23:24.277249+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 48616, "conn_key": "04625451423d4b37aca1653b16a42aa5", "event": "open", "mode": "lan", "service": "SSH", "timestamp": "2026-12-03T08:23:30.380337+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 45048}
+{"bytes_in": 3163, "bytes_out": 2392, "conn_key": "04625451423d4b37aca1653b16a42aa5", "event": "close", "timestamp": "2026-12-03T08:25:11.510288+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 40696, "conn_key": "2d2f2031e9fd40859ade8f0c83e66357", "event": "open", "mode": "lan", "service": "SSH", "timestamp": "2026-12-03T08:25:13.533459+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 49484}
+{"bytes_in": 2363, "bytes_out": 1368, "conn_key": "2d2f2031e9fd40859ade8f0c83e66357", "event": "close", "timestamp": "2026-12-03T08:25:29.708296+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 53386, "conn_key": "bf23e8922f0d45fda705507da33821cf", "event": "open", "mode": "lan", "service": "SSH", "timestamp": "2026-12-03T08:35:38.937620+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 54408}
+{"bytes_in": 5403, "bytes_out": 5752, "conn_key": "bf23e8922f0d45fda705507da33821cf", "event": "close", "timestamp": "2026-12-03T08:38:54.631692+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 52400, "conn_key": "c77cc81821ea40ff89383a86adfe1d26", "event": "open", "mode": "lan", "service": "SSH", "timestamp": "2026-12-03T08:40:53.796057+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 54230}
+{"bytes_in": 13627, "bytes_out": 31672, "conn_key": "c77cc81821ea40ff89383a86adfe1d26", "event": "close", "timestamp": "2026-12-03T08:46:07.781978+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 35278, "conn_key": "ce70dd51baf74896ab939145c6927744", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T08:47:41.923863+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 52886}
+{"client_ip": "172.26.8.195", "client_port": 35284, "conn_key": "bf60683bec3044b9828fffa3e8e4fdf9", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T08:47:41.924497+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 52894}
+{"bytes_in": 432, "bytes_out": 2535, "conn_key": "ce70dd51baf74896ab939145c6927744", "event": "close", "timestamp": "2026-12-03T08:47:41.938546+00:00"}
+{"bytes_in": 529, "bytes_out": 7395, "conn_key": "bf60683bec3044b9828fffa3e8e4fdf9", "event": "close", "timestamp": "2026-12-03T08:47:42.030944+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 35296, "conn_key": "c8f854ee1ccd412ebdebe505fb70e482", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T08:47:42.191908+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 52910}
+{"bytes_in": 569, "bytes_out": 681, "conn_key": "c8f854ee1ccd412ebdebe505fb70e482", "event": "close", "timestamp": "2026-12-03T08:47:42.205431+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 48746, "conn_key": "b9f534d42e58428193fe394421cc53ac", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T08:49:17.273166+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 54802}
+{"client_ip": "172.26.8.195", "client_port": 48756, "conn_key": "a93e2e6b866045fe909e5c9fef0e885b", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T08:49:17.273723+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 54804}
+{"bytes_in": 846, "bytes_out": 710, "conn_key": "b9f534d42e58428193fe394421cc53ac", "event": "close", "timestamp": "2026-12-03T08:49:17.280322+00:00"}
+{"bytes_in": 737, "bytes_out": 4120, "conn_key": "a93e2e6b866045fe909e5c9fef0e885b", "event": "close", "timestamp": "2026-12-03T08:49:17.301008+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 48768, "conn_key": "9b852b5213fd4b9c8ac011bdfbb34ce8", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T08:49:17.339177+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 54816}
+{"bytes_in": 631, "bytes_out": 296, "conn_key": "9b852b5213fd4b9c8ac011bdfbb34ce8", "event": "close", "timestamp": "2026-12-03T08:49:17.345244+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 38102, "conn_key": "453c11a3e75c4b08a613a248bb23f81b", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T08:49:37.268130+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 37092}
+{"client_ip": "172.26.8.195", "client_port": 38092, "conn_key": "cd19909874c14c4c843211054e4bda00", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T08:49:37.268479+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 37094}
+{"bytes_in": 717, "bytes_out": 0, "conn_key": "cd19909874c14c4c843211054e4bda00", "event": "close", "timestamp": "2026-12-03T08:49:48.022134+00:00"}
+{"bytes_in": 717, "bytes_out": 630, "conn_key": "453c11a3e75c4b08a613a248bb23f81b", "event": "close", "timestamp": "2026-12-03T08:49:48.035244+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 43012, "conn_key": "18e4c0b120ed48b9b50be6c5c5b7b232", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T08:49:48.039995+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 47746}
+{"bytes_in": 679, "bytes_out": 2539, "conn_key": "18e4c0b120ed48b9b50be6c5c5b7b232", "event": "close", "timestamp": "2026-12-03T08:49:48.064335+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 43014, "conn_key": "caafeee2c3bc4a4f88e1216cb07130f7", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T08:49:48.144214+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 47758}
+{"bytes_in": 583, "bytes_out": 296, "conn_key": "caafeee2c3bc4a4f88e1216cb07130f7", "event": "close", "timestamp": "2026-12-03T08:49:48.150591+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 37446, "conn_key": "f107e0a99c114011b5674b63fa411d7e", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T08:50:01.371190+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 42664}
+{"client_ip": "172.26.8.195", "client_port": 37444, "conn_key": "9d7873795c934dd0a6f03ad9cb7da986", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T08:50:01.371647+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 42670}
+{"bytes_in": 842, "bytes_out": 0, "conn_key": "9d7873795c934dd0a6f03ad9cb7da986", "event": "close", "timestamp": "2026-12-03T08:50:02.555722+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 37460, "conn_key": "ead518183d07490b93371498caab6792", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T08:50:02.563045+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 42686}
+{"bytes_in": 842, "bytes_out": 2644, "conn_key": "f107e0a99c114011b5674b63fa411d7e", "event": "close", "timestamp": "2026-12-03T08:50:02.568951+00:00"}
+{"bytes_in": 634, "bytes_out": 296, "conn_key": "ead518183d07490b93371498caab6792", "event": "close", "timestamp": "2026-12-03T08:50:02.764993+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 50094, "conn_key": "fcfe45a80f6644a8aaf8c7c387a74927", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T08:50:09.368504+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 48074}
+{"client_ip": "172.26.8.195", "client_port": 50084, "conn_key": "013c12460a2a45a1b2046fb166c1792c", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T08:50:09.368920+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 48086}
+{"bytes_in": 847, "bytes_out": 0, "conn_key": "013c12460a2a45a1b2046fb166c1792c", "event": "close", "timestamp": "2026-12-03T08:50:15.380848+00:00"}
+{"bytes_in": 847, "bytes_out": 2647, "conn_key": "fcfe45a80f6644a8aaf8c7c387a74927", "event": "close", "timestamp": "2026-12-03T08:50:15.416586+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 50104, "conn_key": "f2b352324b444ca6bb7032b75a838099", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T08:50:15.417437+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 48090}
+{"bytes_in": 634, "bytes_out": 296, "conn_key": "f2b352324b444ca6bb7032b75a838099", "event": "close", "timestamp": "2026-12-03T08:50:15.459208+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 53060, "conn_key": "5cb4e918538742da81a8a163c6dbe25e", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T08:50:18.975289+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 33294}
+{"client_ip": "172.26.8.195", "client_port": 53066, "conn_key": "830a788890da435b97208a3f7838561a", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T08:50:18.975677+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 33308}
+{"bytes_in": 845, "bytes_out": 0, "conn_key": "830a788890da435b97208a3f7838561a", "event": "close", "timestamp": "2026-12-03T08:50:34.632267+00:00"}
+{"bytes_in": 854, "bytes_out": 709, "conn_key": "5cb4e918538742da81a8a163c6dbe25e", "event": "close", "timestamp": "2026-12-03T08:50:34.645421+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 50420, "conn_key": "a75ef4cef3b14a7698da3ffbd169e9de", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T08:50:34.656309+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 39714}
+{"bytes_in": 741, "bytes_out": 4120, "conn_key": "a75ef4cef3b14a7698da3ffbd169e9de", "event": "close", "timestamp": "2026-12-03T08:50:34.669829+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 50436, "conn_key": "87d69590a52c45978335fba52654f48b", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T08:50:34.718606+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 39730}
+{"bytes_in": 678, "bytes_out": 296, "conn_key": "87d69590a52c45978335fba52654f48b", "event": "close", "timestamp": "2026-12-03T08:50:34.729505+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 37866, "conn_key": "4771cdb8c358416d939359fc6462f136", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T08:50:43.379551+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 58250}
+{"client_ip": "172.26.8.195", "client_port": 37868, "conn_key": "1676c281454c4a3a9497afc15a099ef8", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T08:50:43.438689+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 58260}
+{"bytes_in": 756, "bytes_out": 4841, "conn_key": "4771cdb8c358416d939359fc6462f136", "event": "close", "timestamp": "2026-12-03T08:50:43.443126+00:00"}
+{"bytes_in": 759, "bytes_out": 2332, "conn_key": "1676c281454c4a3a9497afc15a099ef8", "event": "close", "timestamp": "2026-12-03T08:50:45.992304+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 37872, "conn_key": "557c23f01e5844c5b6ff20f5245f76ea", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T08:50:45.993433+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 58268}
+{"client_ip": "172.26.8.195", "client_port": 33736, "conn_key": "9618ba4075f44f2390f004c671713843", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T08:53:33.549278+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 48394}
+{"bytes_in": 135, "bytes_out": 0, "conn_key": "9618ba4075f44f2390f004c671713843", "event": "close", "timestamp": "2026-12-03T08:54:20.663167+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 34236, "conn_key": "0fa29c678e9147e1aca60061393c7a1d", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T08:54:34.576326+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 35932}
+{"bytes_in": 135, "bytes_out": 0, "conn_key": "0fa29c678e9147e1aca60061393c7a1d", "event": "close", "timestamp": "2026-12-03T08:54:44.336978+00:00"}
+{"bytes_in": 0, "bytes_out": 0, "conn_key": "557c23f01e5844c5b6ff20f5245f76ea", "event": "close", "timestamp": "2026-12-03T08:54:55.786813+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 35240, "conn_key": "dc70eada1cc041d1a01f2f1e1dabb04e", "event": "open", "mode": "lan", "service": "SSH", "timestamp": "2026-12-03T09:02:40.015224+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 57372}
+{"bytes_in": 4763, "bytes_out": 4744, "conn_key": "dc70eada1cc041d1a01f2f1e1dabb04e", "event": "close", "timestamp": "2026-12-03T09:03:16.739672+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 50376, "conn_key": "18de0fe588cc4626a37a5252099e11e4", "event": "open", "mode": "lan", "service": "SSH", "timestamp": "2026-12-03T09:03:23.886772+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 44570}
+{"bytes_in": 2363, "bytes_out": 1368, "conn_key": "18de0fe588cc4626a37a5252099e11e4", "event": "close", "timestamp": "2026-12-03T09:03:43.165019+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 59816, "conn_key": "93caff96528d4922ae94ae35fe74974d", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T09:03:59.639563+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 47670}
+{"client_ip": "172.26.8.195", "client_port": 59826, "conn_key": "46cb350aee1f40da890c7957fa50bdc9", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T09:03:59.640140+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 47684}
+{"bytes_in": 753, "bytes_out": 3245, "conn_key": "93caff96528d4922ae94ae35fe74974d", "event": "close", "timestamp": "2026-12-03T09:03:59.648544+00:00"}
+{"bytes_in": 656, "bytes_out": 296, "conn_key": "46cb350aee1f40da890c7957fa50bdc9", "event": "close", "timestamp": "2026-12-03T09:03:59.696303+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 49650, "conn_key": "cd0024d69ba44251b457476b32de5b99", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T09:14:27.051998+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 49724}
+{"bytes_in": 135, "bytes_out": 523, "conn_key": "cd0024d69ba44251b457476b32de5b99", "event": "close", "timestamp": "2026-12-03T09:14:27.061811+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 34042, "conn_key": "45429bde6c1a4410ab2b744f385fec70", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T09:16:04.034506+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 53446}
+{"client_ip": "172.26.8.195", "client_port": 34050, "conn_key": "555cf7371afe4a90b29a97eef5360158", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T09:16:04.111476+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 53450}
+{"bytes_in": 752, "bytes_out": 4120, "conn_key": "45429bde6c1a4410ab2b744f385fec70", "event": "close", "timestamp": "2026-12-03T09:16:04.117325+00:00"}
+{"bytes_in": 631, "bytes_out": 296, "conn_key": "555cf7371afe4a90b29a97eef5360158", "event": "close", "timestamp": "2026-12-03T09:16:04.165224+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 58818, "conn_key": "c97471473a254bfc88c3c6232aa52261", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T10:17:45.862497+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 54900}
+{"client_ip": "172.26.8.195", "client_port": 58814, "conn_key": "9c2db827cd6e48c08347ab7e7c5f2680", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T10:17:45.868974+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 54910}
+{"bytes_in": 514, "bytes_out": 0, "conn_key": "9c2db827cd6e48c08347ab7e7c5f2680", "event": "close", "timestamp": "2026-12-03T10:19:03.689673+00:00"}
+{"bytes_in": 0, "bytes_out": 0, "conn_key": "c97471473a254bfc88c3c6232aa52261", "event": "close", "timestamp": "2026-12-03T10:19:03.690241+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 37036, "conn_key": "c700a633c55c4b45b7abc54df89328c2", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T10:19:03.743016+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 60276}
+{"client_ip": "172.26.8.195", "client_port": 37024, "conn_key": "6ccbb03cabef453fb2aa7c83d21b0b30", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T10:19:03.743397+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 60280}
+{"bytes_in": 661, "bytes_out": 442, "conn_key": "c700a633c55c4b45b7abc54df89328c2", "event": "close", "timestamp": "2026-12-03T10:19:03.756562+00:00"}
+{"bytes_in": 677, "bytes_out": 4120, "conn_key": "6ccbb03cabef453fb2aa7c83d21b0b30", "event": "close", "timestamp": "2026-12-03T10:19:03.865404+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 37046, "conn_key": "f82126046288434c901e13f85cfc9eeb", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T10:19:04.295176+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 60288}
+{"bytes_in": 631, "bytes_out": 296, "conn_key": "f82126046288434c901e13f85cfc9eeb", "event": "close", "timestamp": "2026-12-03T10:19:04.308384+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 37050, "conn_key": "2721b5f942b543ffbec8e625da5555af", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T10:19:06.502158+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 41314}
+{"bytes_in": 717, "bytes_out": 626, "conn_key": "2721b5f942b543ffbec8e625da5555af", "event": "close", "timestamp": "2026-12-03T10:19:06.609981+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 37052, "conn_key": "af0242f062e4458fb9c774a51d54567c", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T10:19:06.661107+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 41316}
+{"bytes_in": 675, "bytes_out": 2539, "conn_key": "af0242f062e4458fb9c774a51d54567c", "event": "close", "timestamp": "2026-12-03T10:19:06.675014+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 37054, "conn_key": "052ae12810a349ceb5455d50b7832ea4", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T10:19:06.751954+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 41328}
+{"bytes_in": 630, "bytes_out": 296, "conn_key": "052ae12810a349ceb5455d50b7832ea4", "event": "close", "timestamp": "2026-12-03T10:19:06.763149+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 57326, "conn_key": "3701bc4060904506b6a9e89345c982ff", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T10:20:09.444082+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 46458}
+{"client_ip": "172.26.8.195", "client_port": 57352, "conn_key": "66481834a474471f8e9e99841c4be147", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T10:20:09.444489+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 46462}
+{"client_ip": "172.26.8.195", "client_port": 57340, "conn_key": "ab3087121d654c3c93d9cf9c584b0ee5", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-03T10:20:09.444729+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 46464}
+{"bytes_in": 678, "bytes_out": 956, "conn_key": "3701bc4060904506b6a9e89345c982ff", "event": "close", "timestamp": "2026-12-03T10:20:09.457611+00:00"}
+{"bytes_in": 0, "bytes_out": 0, "conn_key": "66481834a474471f8e9e99841c4be147", "event": "close", "timestamp": "2026-12-03T10:20:18.604618+00:00"}
+{"bytes_in": 645, "bytes_out": 296, "conn_key": "ab3087121d654c3c93d9cf9c584b0ee5", "event": "close", "timestamp": "2026-12-03T10:20:18.617470+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 57652, "conn_key": "361bff8e13c44bc29544485f55d59690", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:35:06.778758+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 58128}
+{"client_ip": "172.26.8.195", "client_port": 57640, "conn_key": "3be14c40a0af429b986b13313ce7cc32", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:35:06.779168+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 58144}
+{"client_ip": "172.26.8.195", "client_port": 57628, "conn_key": "b2253ae0da2249d9966e890377439f42", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:35:06.779663+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 58158}
+{"bytes_in": 705, "bytes_out": 0, "conn_key": "3be14c40a0af429b986b13313ce7cc32", "event": "close", "timestamp": "2026-12-04T09:35:06.998806+00:00"}
+{"bytes_in": 705, "bytes_out": 0, "conn_key": "b2253ae0da2249d9966e890377439f42", "event": "close", "timestamp": "2026-12-04T09:35:16.921229+00:00"}
+{"bytes_in": 629, "bytes_out": 2539, "conn_key": "361bff8e13c44bc29544485f55d59690", "event": "close", "timestamp": "2026-12-04T09:35:16.933186+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 40200, "conn_key": "f81e14425b3645eb8f2495399da9c769", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:35:17.018935+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 48678}
+{"bytes_in": 583, "bytes_out": 296, "conn_key": "f81e14425b3645eb8f2495399da9c769", "event": "close", "timestamp": "2026-12-04T09:35:17.025296+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 43942, "conn_key": "cafa79e904e844bdb53d45f0387fa64a", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:35:27.275325+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 49378}
+{"client_ip": "172.26.8.195", "client_port": 43940, "conn_key": "910e9075710d4a3d8043c94254eab794", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:35:27.275736+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 49388}
+{"client_ip": "172.26.8.195", "client_port": 43934, "conn_key": "cee04d59e67847d381c392b036b32a14", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:35:27.275989+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 49390}
+{"bytes_in": 850, "bytes_out": 0, "conn_key": "910e9075710d4a3d8043c94254eab794", "event": "close", "timestamp": "2026-12-04T09:35:47.380073+00:00"}
+{"bytes_in": 629, "bytes_out": 2539, "conn_key": "cafa79e904e844bdb53d45f0387fa64a", "event": "close", "timestamp": "2026-12-04T09:36:08.345912+00:00"}
+{"bytes_in": 850, "bytes_out": 710, "conn_key": "cee04d59e67847d381c392b036b32a14", "event": "close", "timestamp": "2026-12-04T09:36:08.361225+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 60824, "conn_key": "7be5cf8159654a4b8f75986aa5d8753f", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:36:08.437029+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 57226}
+{"client_ip": "172.26.8.195", "client_port": 60832, "conn_key": "010fdfba7ffb42d0901fee19ccf2cf39", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:36:08.437394+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 57240}
+{"bytes_in": 615, "bytes_out": 296, "conn_key": "7be5cf8159654a4b8f75986aa5d8753f", "event": "close", "timestamp": "2026-12-04T09:36:08.444583+00:00"}
+{"bytes_in": 737, "bytes_out": 4120, "conn_key": "010fdfba7ffb42d0901fee19ccf2cf39", "event": "close", "timestamp": "2026-12-04T09:36:08.458474+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 60836, "conn_key": "40a91da2fb3640798c809c0d9d502e54", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:36:08.546255+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 57250}
+{"bytes_in": 631, "bytes_out": 296, "conn_key": "40a91da2fb3640798c809c0d9d502e54", "event": "close", "timestamp": "2026-12-04T09:36:08.551926+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 42526, "conn_key": "df49676c820f4de7a7a56bfbafde0658", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:36:24.016382+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 45724}
+{"client_ip": "172.26.8.195", "client_port": 42528, "conn_key": "cb1c0de284654948bbc388f8ab3483d9", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:36:24.063973+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 45732}
+{"bytes_in": 760, "bytes_out": 2331, "conn_key": "df49676c820f4de7a7a56bfbafde0658", "event": "close", "timestamp": "2026-12-04T09:36:24.072672+00:00"}
+{"bytes_in": 0, "bytes_out": 0, "conn_key": "cb1c0de284654948bbc388f8ab3483d9", "event": "close", "timestamp": "2026-12-04T09:37:56.240433+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 42996, "conn_key": "706db15149404176ac1ca886e2d7f09f", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:37:56.245069+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 44620}
+{"client_ip": "172.26.8.195", "client_port": 42992, "conn_key": "dc6e688eea1545b8aa6479d05f1f5d82", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:37:56.245388+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 44636}
+{"bytes_in": 727, "bytes_out": 0, "conn_key": "dc6e688eea1545b8aa6479d05f1f5d82", "event": "close", "timestamp": "2026-12-04T09:37:58.407119+00:00"}
+{"bytes_in": 728, "bytes_out": 2068, "conn_key": "706db15149404176ac1ca886e2d7f09f", "event": "close", "timestamp": "2026-12-04T09:37:58.418822+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 43000, "conn_key": "30a68632abbf422a8cab37c701d624e5", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:37:58.431456+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 44642}
+{"bytes_in": 632, "bytes_out": 296, "conn_key": "30a68632abbf422a8cab37c701d624e5", "event": "close", "timestamp": "2026-12-04T09:37:58.482825+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 43002, "conn_key": "a531fd8ff4814921b131e00f57d3cd88", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:37:59.557437+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 55126}
+{"client_ip": "172.26.8.195", "client_port": 43006, "conn_key": "c0ea5aee729c4fd49281c2bcb9fb68c5", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:37:59.661129+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 55128}
+{"bytes_in": 726, "bytes_out": 2059, "conn_key": "a531fd8ff4814921b131e00f57d3cd88", "event": "close", "timestamp": "2026-12-04T09:37:59.667552+00:00"}
+{"bytes_in": 676, "bytes_out": 296, "conn_key": "c0ea5aee729c4fd49281c2bcb9fb68c5", "event": "close", "timestamp": "2026-12-04T09:37:59.736989+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 43010, "conn_key": "d48f6ddfc34341c39ad673ae35428502", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:38:00.330019+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 55138}
+{"client_ip": "172.26.8.195", "client_port": 43016, "conn_key": "2868e4756cf24ac2b454588b65f27368", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:38:00.429028+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 55150}
+{"bytes_in": 724, "bytes_out": 2062, "conn_key": "d48f6ddfc34341c39ad673ae35428502", "event": "close", "timestamp": "2026-12-04T09:38:00.436092+00:00"}
+{"bytes_in": 677, "bytes_out": 296, "conn_key": "2868e4756cf24ac2b454588b65f27368", "event": "close", "timestamp": "2026-12-04T09:38:00.513115+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 36282, "conn_key": "f7065f7c97aa4e9f9625b551c11c35e2", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:38:01.702155+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 55154}
+{"client_ip": "172.26.8.195", "client_port": 36296, "conn_key": "cfacb489eb90421ea8a8c2cc751ff9eb", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:38:01.770470+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 55168}
+{"bytes_in": 726, "bytes_out": 2439, "conn_key": "f7065f7c97aa4e9f9625b551c11c35e2", "event": "close", "timestamp": "2026-12-04T09:38:01.771876+00:00"}
+{"bytes_in": 678, "bytes_out": 296, "conn_key": "cfacb489eb90421ea8a8c2cc751ff9eb", "event": "close", "timestamp": "2026-12-04T09:38:01.820599+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 36306, "conn_key": "a74f9cf90ea44c17b0d8bdaac679f866", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:38:02.691912+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 55172}
+{"client_ip": "172.26.8.195", "client_port": 36302, "conn_key": "dd7a640baf4141cb8c4b13e5db7d017b", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:38:02.692303+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 55184}
+{"client_ip": "172.26.8.195", "client_port": 36320, "conn_key": "b0c0041daf0b4edb9ecba8d604095010", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:38:02.692850+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 55200}
+{"bytes_in": 727, "bytes_out": 0, "conn_key": "dd7a640baf4141cb8c4b13e5db7d017b", "event": "close", "timestamp": "2026-12-04T09:38:06.689083+00:00"}
+{"bytes_in": 727, "bytes_out": 0, "conn_key": "b0c0041daf0b4edb9ecba8d604095010", "event": "close", "timestamp": "2026-12-04T09:38:13.069381+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 45890, "conn_key": "2b890308d4a24c0b8a2ee72c0028ef7a", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:38:13.099422+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 34696}
+{"bytes_in": 727, "bytes_out": 4120, "conn_key": "a74f9cf90ea44c17b0d8bdaac679f866", "event": "close", "timestamp": "2026-12-04T09:38:13.106201+00:00"}
+{"bytes_in": 678, "bytes_out": 296, "conn_key": "2b890308d4a24c0b8a2ee72c0028ef7a", "event": "close", "timestamp": "2026-12-04T09:38:13.142842+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 45906, "conn_key": "c8d6b89bf7734608acaa3dedd8b37cef", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:38:16.511692+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 34708}
+{"client_ip": "172.26.8.195", "client_port": 45908, "conn_key": "1d98a1bbf06e454083f27d22cf8c7a15", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:38:16.548534+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 34714}
+{"bytes_in": 717, "bytes_out": 629, "conn_key": "c8d6b89bf7734608acaa3dedd8b37cef", "event": "close", "timestamp": "2026-12-04T09:38:16.550299+00:00"}
+{"bytes_in": 678, "bytes_out": 2536, "conn_key": "1d98a1bbf06e454083f27d22cf8c7a15", "event": "close", "timestamp": "2026-12-04T09:38:16.568088+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 45916, "conn_key": "527558c9d29543ad84fe19e6b54f3158", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:38:16.600384+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 34722}
+{"bytes_in": 627, "bytes_out": 296, "conn_key": "527558c9d29543ad84fe19e6b54f3158", "event": "close", "timestamp": "2026-12-04T09:38:16.605486+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 40986, "conn_key": "35087a4dd6a24ece8ed88593987cdc2b", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:38:24.848560+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 49150}
+{"client_ip": "172.26.8.195", "client_port": 40982, "conn_key": "6dba06d8550740fe91bef7d3a4ac8f4a", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:38:24.849070+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 49166}
+{"client_ip": "172.26.8.195", "client_port": 40970, "conn_key": "41d2a48611854fe2b194766d8ecc5c09", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:38:24.849315+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 49170}
+{"bytes_in": 842, "bytes_out": 0, "conn_key": "6dba06d8550740fe91bef7d3a4ac8f4a", "event": "close", "timestamp": "2026-12-04T09:39:01.985663+00:00"}
+{"bytes_in": 842, "bytes_out": 0, "conn_key": "41d2a48611854fe2b194766d8ecc5c09", "event": "close", "timestamp": "2026-12-04T09:39:16.021786+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 35276, "conn_key": "5d997f89c7454afcb2101aadf887fd08", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:39:16.540402+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 34110}
+{"bytes_in": 702, "bytes_out": 2535, "conn_key": "35087a4dd6a24ece8ed88593987cdc2b", "event": "close", "timestamp": "2026-12-04T09:39:16.542969+00:00"}
+{"bytes_in": 626, "bytes_out": 296, "conn_key": "5d997f89c7454afcb2101aadf887fd08", "event": "close", "timestamp": "2026-12-04T09:39:16.601145+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 39464, "conn_key": "f6dbd2efae9d4e8584e1e1b1eca53176", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:39:22.908029+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 48090}
+{"client_ip": "172.26.8.195", "client_port": 39460, "conn_key": "ab813b0ac26d41e89f2143f9759358aa", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:39:22.908572+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 48096}
+{"bytes_in": 835, "bytes_out": 0, "conn_key": "ab813b0ac26d41e89f2143f9759358aa", "event": "close", "timestamp": "2026-12-04T09:39:26.591526+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 39472, "conn_key": "4776b8e115a948b5a6c098269d97573b", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:39:26.598182+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 48106}
+{"bytes_in": 835, "bytes_out": 2637, "conn_key": "f6dbd2efae9d4e8584e1e1b1eca53176", "event": "close", "timestamp": "2026-12-04T09:39:26.602735+00:00"}
+{"bytes_in": 631, "bytes_out": 296, "conn_key": "4776b8e115a948b5a6c098269d97573b", "event": "close", "timestamp": "2026-12-04T09:39:26.683676+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 39498, "conn_key": "e9e6a18ed7c343509cf170be8faca3e7", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:39:31.202081+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 37726}
+{"client_ip": "172.26.8.195", "client_port": 39480, "conn_key": "60240fc1b34146bfa19b4beb458ca09c", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:39:31.202433+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 37728}
+{"client_ip": "172.26.8.195", "client_port": 39488, "conn_key": "fca37c7338404dbcb1164ae707299ee5", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:39:31.202878+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 37744}
+{"bytes_in": 841, "bytes_out": 2637, "conn_key": "e9e6a18ed7c343509cf170be8faca3e7", "event": "close", "timestamp": "2026-12-04T09:39:31.215878+00:00"}
+{"bytes_in": 631, "bytes_out": 296, "conn_key": "60240fc1b34146bfa19b4beb458ca09c", "event": "close", "timestamp": "2026-12-04T09:39:31.398410+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 54030, "conn_key": "1e03f8d734da407d81bd56b751a98884", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:39:44.216323+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 35974}
+{"bytes_in": 849, "bytes_out": 2646, "conn_key": "fca37c7338404dbcb1164ae707299ee5", "event": "close", "timestamp": "2026-12-04T09:39:44.220189+00:00"}
+{"bytes_in": 635, "bytes_out": 296, "conn_key": "1e03f8d734da407d81bd56b751a98884", "event": "close", "timestamp": "2026-12-04T09:39:44.334454+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 54046, "conn_key": "80202169a4924387835848d415f862f0", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:39:49.339436+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 47044}
+{"client_ip": "172.26.8.195", "client_port": 54062, "conn_key": "03f2999e31e34aba8b80a0591b074716", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:39:49.339617+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 47054}
+{"bytes_in": 853, "bytes_out": 0, "conn_key": "03f2999e31e34aba8b80a0591b074716", "event": "close", "timestamp": "2026-12-04T09:39:56.153269+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 45098, "conn_key": "177bcac1f45f4c57835d43cbf5e3d3ab", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:39:56.203969+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 47068}
+{"bytes_in": 855, "bytes_out": 711, "conn_key": "80202169a4924387835848d415f862f0", "event": "close", "timestamp": "2026-12-04T09:39:56.207636+00:00"}
+{"bytes_in": 743, "bytes_out": 4120, "conn_key": "177bcac1f45f4c57835d43cbf5e3d3ab", "event": "close", "timestamp": "2026-12-04T09:39:56.224321+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 45114, "conn_key": "adf642cef6ba4b19977054eefcde37a8", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:39:56.272545+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 47084}
+{"bytes_in": 678, "bytes_out": 296, "conn_key": "adf642cef6ba4b19977054eefcde37a8", "event": "close", "timestamp": "2026-12-04T09:39:56.284029+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 56038, "conn_key": "d99f9aa4f00a4279bb401c790bffe778", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:40:08.050062+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 45864}
+{"client_ip": "172.26.8.195", "client_port": 56030, "conn_key": "9b08dde342fd4a89a9872690eb6d1fdc", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:40:08.050507+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 45876}
+{"bytes_in": 717, "bytes_out": 630, "conn_key": "d99f9aa4f00a4279bb401c790bffe778", "event": "close", "timestamp": "2026-12-04T09:40:08.057320+00:00"}
+{"bytes_in": 679, "bytes_out": 2539, "conn_key": "9b08dde342fd4a89a9872690eb6d1fdc", "event": "close", "timestamp": "2026-12-04T09:40:08.073852+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 56050, "conn_key": "82cf414304544123ab726a515990fccc", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:40:08.217078+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 45878}
+{"bytes_in": 630, "bytes_out": 296, "conn_key": "82cf414304544123ab726a515990fccc", "event": "close", "timestamp": "2026-12-04T09:40:08.223235+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 56586, "conn_key": "5157a84b4a0940cb9873677c4d3eb9ea", "event": "open", "mode": "lan", "service": "SSH", "timestamp": "2026-12-04T09:40:31.454535+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 50948}
+{"bytes_in": 2363, "bytes_out": 1368, "conn_key": "5157a84b4a0940cb9873677c4d3eb9ea", "event": "close", "timestamp": "2026-12-04T09:40:48.675030+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 56798, "conn_key": "79c1cb49b3364a5286bf4e76263e6f27", "event": "open", "mode": "lan", "service": "SSH", "timestamp": "2026-12-04T09:41:02.694946+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 40832}
+{"bytes_in": 16251, "bytes_out": 35560, "conn_key": "79c1cb49b3364a5286bf4e76263e6f27", "event": "close", "timestamp": "2026-12-04T09:46:19.102033+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 60140, "conn_key": "23902985e0004c0bbacd3c149aaeb90b", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T09:46:51.610186+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 57082}
+{"bytes_in": 135, "bytes_out": 521, "conn_key": "23902985e0004c0bbacd3c149aaeb90b", "event": "close", "timestamp": "2026-12-04T09:46:52.044979+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 48556, "conn_key": "1ed99b500bc94a91bb6b58ae125e1b4a", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T11:01:08.893078+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 60322}
+{"client_ip": "172.26.8.195", "client_port": 48544, "conn_key": "84903502c9e8455280c698dbdf4c25c8", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T11:01:08.894721+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 60324}
+{"client_ip": "172.26.8.195", "client_port": 48560, "conn_key": "8534277af832443e9cd68e5ac3044962", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T11:01:08.895067+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 60332}
+{"bytes_in": 705, "bytes_out": 0, "conn_key": "8534277af832443e9cd68e5ac3044962", "event": "close", "timestamp": "2026-12-04T11:01:55.204190+00:00"}
+{"bytes_in": 629, "bytes_out": 0, "conn_key": "84903502c9e8455280c698dbdf4c25c8", "event": "close", "timestamp": "2026-12-04T11:01:58.988991+00:00"}
+{"bytes_in": 629, "bytes_out": 2539, "conn_key": "1ed99b500bc94a91bb6b58ae125e1b4a", "event": "close", "timestamp": "2026-12-04T11:01:59.002728+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 45130, "conn_key": "f26adf721bee4bb981d33362c9e550bb", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T11:01:59.016260+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 34182}
+{"bytes_in": 583, "bytes_out": 296, "conn_key": "f26adf721bee4bb981d33362c9e550bb", "event": "close", "timestamp": "2026-12-04T11:01:59.202913+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 57482, "conn_key": "28d1a57d13ed4038887b6cad7e1388a3", "event": "open", "mode": "lan", "service": "SSH", "timestamp": "2026-12-04T11:04:14.802865+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 53184}
+{"bytes_in": 1883, "bytes_out": 1128, "conn_key": "28d1a57d13ed4038887b6cad7e1388a3", "event": "close", "timestamp": "2026-12-04T11:04:16.034258+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 38552, "conn_key": "0c6c3c90807f4d8e855ff36cb85b47fb", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T11:24:48.942660+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 33108}
+{"client_ip": "172.26.8.195", "client_port": 38564, "conn_key": "3c7484fb69d04d398b3bc7da9fd5709a", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T11:24:48.943294+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 33114}
+{"client_ip": "172.26.8.195", "client_port": 38560, "conn_key": "c26d6df0cca34538add8f6d38161d53a", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T11:24:48.943788+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 33116}
+{"bytes_in": 844, "bytes_out": 0, "conn_key": "c26d6df0cca34538add8f6d38161d53a", "event": "close", "timestamp": "2026-12-04T11:24:49.960756+00:00"}
+{"bytes_in": 844, "bytes_out": 2641, "conn_key": "0c6c3c90807f4d8e855ff36cb85b47fb", "event": "close", "timestamp": "2026-12-04T11:24:49.970645+00:00"}
+{"bytes_in": 587, "bytes_out": 296, "conn_key": "3c7484fb69d04d398b3bc7da9fd5709a", "event": "close", "timestamp": "2026-12-04T11:24:50.051758+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 37866, "conn_key": "4069999eb4ae4730ba6b29491866f725", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T11:24:58.713826+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 37862}
+{"client_ip": "172.26.8.195", "client_port": 37850, "conn_key": "d3c7cd895772426ab7ff675ba41ee0c6", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T11:24:58.714230+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 37876}
+{"bytes_in": 845, "bytes_out": 0, "conn_key": "d3c7cd895772426ab7ff675ba41ee0c6", "event": "close", "timestamp": "2026-12-04T11:25:00.245973+00:00"}
+{"bytes_in": 845, "bytes_out": 2641, "conn_key": "4069999eb4ae4730ba6b29491866f725", "event": "close", "timestamp": "2026-12-04T11:25:00.259603+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 37872, "conn_key": "9b882e7ac54d45969b2cfe63253ea0eb", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T11:25:00.475303+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 37880}
+{"bytes_in": 634, "bytes_out": 296, "conn_key": "9b882e7ac54d45969b2cfe63253ea0eb", "event": "close", "timestamp": "2026-12-04T11:25:00.485666+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 51180, "conn_key": "95cfe43e6c1649beb698c598637eb678", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T11:25:08.270953+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 55590}
+{"client_ip": "172.26.8.195", "client_port": 51168, "conn_key": "c31b09c0964d460bb084b207e56a6113", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T11:25:08.271307+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 55592}
+{"client_ip": "172.26.8.195", "client_port": 51184, "conn_key": "d3b02ec2bf0740b88c65ee89cf0870bb", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T11:25:08.277058+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 55600}
+{"bytes_in": 854, "bytes_out": 710, "conn_key": "95cfe43e6c1649beb698c598637eb678", "event": "close", "timestamp": "2026-12-04T11:25:08.281267+00:00"}
+{"bytes_in": 742, "bytes_out": 4120, "conn_key": "c31b09c0964d460bb084b207e56a6113", "event": "close", "timestamp": "2026-12-04T11:25:08.311924+00:00"}
+{"bytes_in": 678, "bytes_out": 296, "conn_key": "d3b02ec2bf0740b88c65ee89cf0870bb", "event": "close", "timestamp": "2026-12-04T11:25:08.443270+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 34608, "conn_key": "07ce1a341da64b178fd16ce58b4d2cfd", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T11:25:43.901699+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 59126}
+{"client_ip": "172.26.8.195", "client_port": 34618, "conn_key": "02de4e3df3a944ea9e76bc721422c11d", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T11:25:43.902068+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 59130}
+{"client_ip": "172.26.8.195", "client_port": 34604, "conn_key": "9d5e674cc0424d49b68efbd569e0ad0d", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T11:25:43.902409+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 59136}
+{"bytes_in": 757, "bytes_out": 0, "conn_key": "9d5e674cc0424d49b68efbd569e0ad0d", "event": "close", "timestamp": "2026-12-04T11:26:34.017284+00:00"}
+{"bytes_in": 756, "bytes_out": 4843, "conn_key": "07ce1a341da64b178fd16ce58b4d2cfd", "event": "close", "timestamp": "2026-12-04T11:26:34.030786+00:00"}
+{"bytes_in": 758, "bytes_out": 5325, "conn_key": "02de4e3df3a944ea9e76bc721422c11d", "event": "close", "timestamp": "2026-12-04T11:26:35.456976+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 43402, "conn_key": "602dbbc4cb214d9688045498bf9f10c5", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T11:26:35.858368+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 34070}
+{"bytes_in": 760, "bytes_out": 2332, "conn_key": "602dbbc4cb214d9688045498bf9f10c5", "event": "close", "timestamp": "2026-12-04T11:26:37.195926+00:00"}
+{"client_ip": "172.26.8.195", "client_port": 43404, "conn_key": "6fb5708454914144afe0828f886b28b7", "event": "open", "mode": "lan", "service": "HTTP", "timestamp": "2026-12-04T11:26:37.498295+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 34082}
+{"client_ip": "172.26.8.195", "client_port": 45194, "conn_key": "d5ee22ad20cf463eaa9742abd0f600ad", "event": "open", "mode": "lan", "service": "SSH", "timestamp": "2026-12-04T11:29:18.907476+00:00", "upstream_ip": "172.20.0.4", "upstream_port": 43808}
+{"bytes_in": 0, "bytes_out": 0, "conn_key": "6fb5708454914144afe0828f886b28b7", "event": "close", "timestamp": "2026-12-04T11:29:31.121289+00:00"}
+{"bytes_in": 2203, "bytes_out": 1288, "conn_key": "d5ee22ad20cf463eaa9742abd0f600ad", "event": "close", "timestamp": "2026-12-04T16:51:02.628023+00:00"}

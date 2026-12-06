@@ -1,0 +1,9 @@
+SIMULATED ADMINISTRATION BACKUP NOTES (FICTIONAL)
+
+Environment: CyberTrap Lab
+Panel URL: http://demo.internal/admin
+Backup owner: demo-admin
+Verification token: CT_DEMO_TOKEN_001
+
+Everything in this file is synthetic laboratory data.
+The token is nonfunctional and exists only to detect misuse.

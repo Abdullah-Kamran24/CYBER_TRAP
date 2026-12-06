@@ -1,0 +1,74 @@
+import { Fragment } from 'react'
+import { Circle, CircleMarker, MapContainer, Popup, TileLayer } from 'react-leaflet'
+import { Link } from 'react-router-dom'
+import type { PointGroup } from '../utils/geo'
+import { kmToMeters } from '../utils/geo'
+
+/**
+ * Optional Leaflet street map using OpenStreetMap tiles.
+ * Tile requests go to tile.openstreetmap.org and contain only tile coordinates
+ * (z/x/y), never a source IP. Shown only after the user opts in.
+ */
+export default function StreetMap({ points, height = 480 }: { points: PointGroup[]; height?: number }) {
+  return (
+    <div style={{ height }} className="overflow-hidden rounded-lg border border-line-soft">
+      <MapContainer
+        center={[20, 10]}
+        zoom={2}
+        minZoom={2}
+        maxZoom={10}
+        worldCopyJump
+        scrollWheelZoom={false}
+        style={{ height: '100%', width: '100%' }}
+        attributionControl
+      >
+        <TileLayer
+          url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"
+          attribution='&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">OpenStreetMap</a> contributors'
+          maxZoom={10}
+        />
+        {points.map((group) => {
+          const radius = kmToMeters(group.accuracyKm)
+          const first = group.records[0]
+          return (
+            <Fragment key={group.key}>
+              {radius && (
+                <Circle
+                  center={[group.latitude, group.longitude]}
+                  radius={radius}
+                  pathOptions={{ color: '#38BDF8', weight: 1, opacity: 0.6, fillOpacity: 0.08, dashArray: '4 4' }}
+                />
+              )}
+              <CircleMarker
+                center={[group.latitude, group.longitude]}
+                radius={6 + Math.sqrt(group.records.length) * 2}
+                pathOptions={{ color: '#7DD3FC', weight: 1.5, fillColor: '#0EA5E9', fillOpacity: 0.55 }}
+              >
+                <Popup>
+                  <div className="space-y-1 text-[12.5px]">
+                    <p className="font-semibold">
+                      {[first.city, first.country].filter(Boolean).join(', ') || 'Unknown place'}
+                    </p>
+                    <p>
+                      {group.records.length} session{group.records.length === 1 ? '' : 's'}
+                      {group.accuracyKm ? ` · ±${group.accuracyKm} km` : ''}
+                    </p>
+                    <ul className="space-y-0.5">
+                      {group.records.slice(0, 5).map((r) => (
+                        <li key={r.session_id} className="font-mono">
+                          {r.source_ip ?? 'unknown IP'} ·{' '}
+                          <Link to={`/sessions/${encodeURIComponent(r.session_id)}`}>open</Link>
+                        </li>
+                      ))}
+                    </ul>
+                    <p className="text-[11px] opacity-75">Estimated network location, not a device position.</p>
+                  </div>
+                </Popup>
+              </CircleMarker>
+            </Fragment>
+          )
+        })}
+      </MapContainer>
+    </div>
+  )
+}

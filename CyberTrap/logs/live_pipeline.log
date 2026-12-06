@@ -1,0 +1,396 @@
+2026-12-02 21:22:19 started (PID 1091656, interval 5s, export=1)
+2026-12-02 21:22:25 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 21:33:54 analysed: RESULT: no new records. Did you export logs after generating activity? 
+2026-12-02 22:07:19 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:12:14 analysed: RESULT: no new records. Did you export logs after generating activity? 
+2026-12-02 22:13:31 analysed: RESULT: no new records. Did you export logs after generating activity? 
+2026-12-02 22:14:38 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:14:38 2026-12-02T17:14:38Z
+2026-12-02 22:14:38 [CYBERTRAP RISK UPDATE]
+2026-12-02 22:14:38   Attacker:       10.164.38.101
+2026-12-02 22:14:38   Session:        -
+2026-12-02 22:14:38   Event:          -
+2026-12-02 22:14:38   Rule:           -
+2026-12-02 22:14:38   Previous score: none
+2026-12-02 22:14:38   New score:      0 (+0)
+2026-12-02 22:14:38   Risk level:     Low
+2026-12-02 22:14:38 
+2026-12-02 22:14:49 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:15:12 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:15:12 2026-12-02T17:15:12Z
+2026-12-02 22:15:12 [CYBERTRAP RISK UPDATE]
+2026-12-02 22:15:12   Attacker:       10.164.38.101
+2026-12-02 22:15:12   Session:        a0621cee7d35
+2026-12-02 22:15:12   Event:          cowrie.login.success
+2026-12-02 22:15:12   Rule:           decoy_login  (Logged in to the fake SSH terminal.)
+2026-12-02 22:15:12   Previous score: 0 (Low)
+2026-12-02 22:15:12   New score:      10 (+10)
+2026-12-02 22:15:12   Risk level:     Low
+2026-12-02 22:15:12 
+2026-12-02 22:15:23 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:15:40 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:15:40 2026-12-02T17:15:40Z
+2026-12-02 22:15:40 [CYBERTRAP RISK UPDATE]
+2026-12-02 22:15:40   Attacker:       10.164.38.101
+2026-12-02 22:15:40   Session:        a0621cee7d35
+2026-12-02 22:15:40   Event:          cowrie.command.input
+2026-12-02 22:15:40   Rule:           discovery  (Ran system discovery commands after logging in.)
+2026-12-02 22:15:40   Previous score: 10 (Low)
+2026-12-02 22:15:40   New score:      20 (+10)
+2026-12-02 22:15:40   Risk level:     Low
+2026-12-02 22:15:40 
+2026-12-02 22:18:22 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:19:23 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:19:34 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:19:50 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:19:50 2026-12-02T17:19:50Z
+2026-12-02 22:19:50 [CYBERTRAP RISK UPDATE]
+2026-12-02 22:19:50   Attacker:       10.164.38.101
+2026-12-02 22:19:51   Session:        d89df1c7025c
+2026-12-02 22:19:51   Event:          cowrie.login.failed
+2026-12-02 22:19:51   Rule:           failed_single  (Failed SSH login attempt(s) on the honeypot.)
+2026-12-02 22:19:51   Previous score: 20 (Low)
+2026-12-02 22:19:51   New score:      25 (+5)
+2026-12-02 22:19:51   Risk level:     Medium
+2026-12-02 22:19:51 
+2026-12-02 22:20:08 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:20:08 2026-12-02T17:20:07Z
+2026-12-02 22:20:08 [CYBERTRAP RISK UPDATE]
+2026-12-02 22:20:08   Attacker:       10.164.38.101
+2026-12-02 22:20:08   Session:        d89df1c7025c
+2026-12-02 22:20:08   Event:          cowrie.login.failed
+2026-12-02 22:20:08   Rule:           failed_multiple  (Repeated failed SSH logins (3 or more): password guessing.)
+2026-12-02 22:20:08   Previous score: 25 (Medium)
+2026-12-02 22:20:08   New score:      35 (+10)
+2026-12-02 22:20:08   Risk level:     Medium
+2026-12-02 22:20:08 
+2026-12-02 22:20:19 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:21:32 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:21:43 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:21:54 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:22:05 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:27:44 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:27:55 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:28:06 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:28:24 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:30:03 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:37:40 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:37:57 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:38:21 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:38:45 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:39:08 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:39:19 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:39:36 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:39:53 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:40:04 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:40:34 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:40:34 2026-12-02T17:40:34Z
+2026-12-02 22:40:34 [CYBERTRAP RISK UPDATE]
+2026-12-02 22:40:34   Attacker:       10.164.38.101
+2026-12-02 22:40:34   Session:        1c6c9b71e6d3
+2026-12-02 22:40:34   Event:          decoy.accessed
+2026-12-02 22:40:34   Rule:           ssh_decoy_access  (Opened a planted decoy file in the fake SSH server.)
+2026-12-02 22:40:34   Previous score: 35 (Medium)
+2026-12-02 22:40:34   New score:      55 (+20)
+2026-12-02 22:40:34   Risk level:     High
+2026-12-02 22:40:34   !!! WARNING: 10.164.38.101 reached HIGH risk. Investigate in the dashboard (Attackers).
+2026-12-02 22:40:34 
+2026-12-02 22:43:28 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:44:47 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:44:58 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:45:40 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:45:51 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:46:02 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:46:13 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:46:24 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:46:24 2026-12-02T17:46:24Z
+2026-12-02 22:46:24 [CYBERTRAP RISK UPDATE]
+2026-12-02 22:46:24   Attacker:       10.164.38.101
+2026-12-02 22:46:24   Session:        23c8fce774e0
+2026-12-02 22:46:24   Event:          cowrie.command.input
+2026-12-02 22:46:24   Rule:           credential_access  (Suspicious command: tried to read credential files.)
+2026-12-02 22:46:24   Previous score: 55 (High)
+2026-12-02 22:46:24   New score:      75 (+20)
+2026-12-02 22:46:24   Risk level:     Critical
+2026-12-02 22:46:24   !!! WARNING: 10.164.38.101 reached CRITICAL risk. Investigate in the dashboard (Attackers).
+2026-12-02 22:46:24 
+2026-12-02 22:46:53 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:47:04 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:47:15 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:47:51 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:47:51 2026-12-02T17:47:51Z
+2026-12-02 22:47:51 [CYBERTRAP RISK UPDATE]
+2026-12-02 22:47:51   Attacker:       10.164.38.101
+2026-12-02 22:47:51   Session:        23c8fce774e0
+2026-12-02 22:47:51   Event:          cowrie.command.input
+2026-12-02 22:47:51   Rule:           tool_download  (Suspicious command: tried to download tools or payloads.)
+2026-12-02 22:47:51   Previous score: 75 (Critical)
+2026-12-02 22:47:51   New score:      95 (+20)
+2026-12-02 22:47:51   Risk level:     Critical
+2026-12-02 22:47:51 
+2026-12-02 22:48:02 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:48:02 2026-12-02T17:48:02Z
+2026-12-02 22:48:02 [CYBERTRAP RISK UPDATE]
+2026-12-02 22:48:02   Attacker:       10.164.38.101
+2026-12-02 22:48:02   Session:        23c8fce774e0
+2026-12-02 22:48:02   Event:          cowrie.command.input
+2026-12-02 22:48:02   Rule:           privilege  (Suspicious command: tried to escalate privileges.)
+2026-12-02 22:48:02   Previous score: 95 (Critical)
+2026-12-02 22:48:02   New score:      100 (+5)
+2026-12-02 22:48:02   Risk level:     Critical
+2026-12-02 22:48:02 
+2026-12-02 22:48:13 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 22:49:59 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 23:14:56 analysed: RESULT: no new records. Did you export logs after generating activity? 
+2026-12-02 23:55:44 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 23:55:52 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 23:56:07 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-02 23:59:09 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:00:02 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:00:22 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:01:04 analysed: RESULT: no new records. Did you export logs after generating activity? 
+2026-12-03 00:01:13 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:02:17 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:03:50 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:04:05 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:04:13 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:04:22 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:04:31 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:04:40 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:04:48 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:04:57 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:05:06 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:05:15 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:05:24 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:05:33 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:07:11 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:08:04 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:08:13 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:13:13 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:15:42 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:16:41 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:16:49 analysed: RESULT: no new records. Did you export logs after generating activity? 
+2026-12-03 00:16:58 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:17:07 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:17:21 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:17:30 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:17:39 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:17:48 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:18:02 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:19:29 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:19:38 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:25:56 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:26:05 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:26:14 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:26:22 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:26:37 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 00:26:57 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:00:03 analysed: RESULT: no new records. Did you export logs after generating activity? 
+2026-12-03 13:00:14 analysed: RESULT: no new records. Did you export logs after generating activity? 
+2026-12-03 13:00:50 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:00:50 2026-12-03T08:00:50Z
+2026-12-03 13:00:50 [CYBERTRAP RISK UPDATE]
+2026-12-03 13:00:50   Attacker:       172.26.8.195
+2026-12-03 13:00:50   Session:        -
+2026-12-03 13:00:50   Event:          -
+2026-12-03 13:00:50   Rule:           -
+2026-12-03 13:00:50   Previous score: none
+2026-12-03 13:00:50   New score:      0 (+0)
+2026-12-03 13:00:50   Risk level:     Low
+2026-12-03 13:00:50 
+2026-12-03 13:02:48 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:03:05 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:03:05 2026-12-03T08:03:05Z
+2026-12-03 13:03:05 [CYBERTRAP RISK UPDATE]
+2026-12-03 13:03:05   Attacker:       172.26.8.195
+2026-12-03 13:03:05   Session:        9bf4eeb47e47
+2026-12-03 13:03:05   Event:          cowrie.login.failed
+2026-12-03 13:03:05   Rule:           failed_single  (Failed SSH login attempt(s) on the honeypot.)
+2026-12-03 13:03:05   Previous score: 0 (Low)
+2026-12-03 13:03:05   New score:      5 (+5)
+2026-12-03 13:03:05   Risk level:     Low
+2026-12-03 13:03:05 
+2026-12-03 13:03:23 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:03:23 2026-12-03T08:03:22Z
+2026-12-03 13:03:23 [CYBERTRAP RISK UPDATE]
+2026-12-03 13:03:23   Attacker:       172.26.8.195
+2026-12-03 13:03:23   Session:        9bf4eeb47e47
+2026-12-03 13:03:23   Event:          cowrie.login.success
+2026-12-03 13:03:23   Rule:           decoy_login  (Logged in to the fake SSH terminal.)
+2026-12-03 13:03:23   Previous score: 5 (Low)
+2026-12-03 13:03:23   New score:      15 (+10)
+2026-12-03 13:03:23   Risk level:     Low
+2026-12-03 13:03:23 
+2026-12-03 13:04:24 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:18:22 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:18:46 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:18:57 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:18:57 2026-12-03T08:18:57Z
+2026-12-03 13:18:57 [CYBERTRAP RISK UPDATE]
+2026-12-03 13:18:57   Attacker:       172.26.8.195
+2026-12-03 13:18:57   Session:        214d1532dea7
+2026-12-03 13:18:57   Event:          cowrie.login.failed
+2026-12-03 13:18:57   Rule:           failed_multiple  (Repeated failed SSH logins (3 or more): password guessing.)
+2026-12-03 13:18:57   Previous score: 15 (Low)
+2026-12-03 13:18:57   New score:      25 (+10)
+2026-12-03 13:18:57   Risk level:     Medium
+2026-12-03 13:18:57 
+2026-12-03 13:19:09 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:21:26 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:21:37 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:23:30 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:23:41 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:23:53 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:25:20 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:25:32 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:25:43 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:35:43 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:35:52 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:37:19 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:37:29 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:37:29 2026-12-03T08:37:29Z
+2026-12-03 13:37:29 [CYBERTRAP RISK UPDATE]
+2026-12-03 13:37:29   Attacker:       172.26.8.195
+2026-12-03 13:37:29   Session:        c56cc5406ec3
+2026-12-03 13:37:29   Event:          cowrie.command.input
+2026-12-03 13:37:29   Rule:           discovery  (Ran system discovery commands after logging in.)
+2026-12-03 13:37:29   Previous score: 25 (Medium)
+2026-12-03 13:37:29   New score:      35 (+10)
+2026-12-03 13:37:29   Risk level:     Medium
+2026-12-03 13:37:29 
+2026-12-03 13:38:45 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:39:00 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:41:01 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:41:10 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:41:19 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:41:50 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:42:00 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:42:20 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:42:29 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:42:37 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:42:38 2026-12-03T08:42:37Z
+2026-12-03 13:42:38 [CYBERTRAP RISK UPDATE]
+2026-12-03 13:42:38   Attacker:       172.26.8.195
+2026-12-03 13:42:38   Session:        96d01c87197c
+2026-12-03 13:42:38   Event:          cowrie.command.input
+2026-12-03 13:42:38   Rule:           credential_access  (Suspicious command: tried to read credential files.)
+2026-12-03 13:42:38   Previous score: 35 (Medium)
+2026-12-03 13:42:38   New score:      55 (+20)
+2026-12-03 13:42:38   Risk level:     High
+2026-12-03 13:42:38   !!! WARNING: 172.26.8.195 reached HIGH risk. Investigate in the dashboard (Attackers).
+2026-12-03 13:42:38 
+2026-12-03 13:43:09 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:43:09 2026-12-03T08:43:09Z
+2026-12-03 13:43:09 [CYBERTRAP RISK UPDATE]
+2026-12-03 13:43:09   Attacker:       172.26.8.195
+2026-12-03 13:43:09   Session:        96d01c87197c
+2026-12-03 13:43:09   Event:          decoy.accessed
+2026-12-03 13:43:09   Rule:           ssh_decoy_access  (Opened a planted decoy file in the fake SSH server.)
+2026-12-03 13:43:09   Previous score: 55 (High)
+2026-12-03 13:43:09   New score:      75 (+20)
+2026-12-03 13:43:09   Risk level:     Critical
+2026-12-03 13:43:09   !!! WARNING: 172.26.8.195 reached CRITICAL risk. Investigate in the dashboard (Attackers).
+2026-12-03 13:43:09 
+2026-12-03 13:44:02 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:44:02 2026-12-03T08:44:02Z
+2026-12-03 13:44:02 [CYBERTRAP RISK UPDATE]
+2026-12-03 13:44:02   Attacker:       172.26.8.195
+2026-12-03 13:44:02   Session:        96d01c87197c
+2026-12-03 13:44:02   Event:          cowrie.command.input
+2026-12-03 13:44:02   Rule:           tool_download  (Suspicious command: tried to download tools or payloads.)
+2026-12-03 13:44:02   Previous score: 75 (Critical)
+2026-12-03 13:44:02   New score:      95 (+20)
+2026-12-03 13:44:02   Risk level:     Critical
+2026-12-03 13:44:02 
+2026-12-03 13:44:17 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:44:54 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:45:31 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:45:31 2026-12-03T08:45:31Z
+2026-12-03 13:45:31 [CYBERTRAP RISK UPDATE]
+2026-12-03 13:45:31   Attacker:       172.26.8.195
+2026-12-03 13:45:31   Session:        96d01c87197c
+2026-12-03 13:45:31   Event:          cowrie.command.input
+2026-12-03 13:45:31   Rule:           privilege  (Suspicious command: tried to escalate privileges.)
+2026-12-03 13:45:31   Previous score: 95 (Critical)
+2026-12-03 13:45:31   New score:      100 (+5)
+2026-12-03 13:45:31   Risk level:     Critical
+2026-12-03 13:45:31 
+2026-12-03 13:45:40 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:46:12 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:47:50 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:49:23 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:49:43 analysed: RESULT: no new records. Did you export logs after generating activity? 
+2026-12-03 13:49:52 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:50:07 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:50:16 analysed: RESULT: no new records. Did you export logs after generating activity? 
+2026-12-03 13:50:25 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:50:39 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:50:48 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:50:57 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 13:53:37 analysed: RESULT: no new records. Did you export logs after generating activity? 
+2026-12-03 13:54:26 analysed: RESULT: no new records. Did you export logs after generating activity? 
+2026-12-03 13:54:40 analysed: RESULT: no new records. Did you export logs after generating activity? 
+2026-12-03 13:54:49 analysed: RESULT: no new records. Did you export logs after generating activity? 
+2026-12-03 13:55:04 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 14:02:48 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 14:02:57 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 14:03:06 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 14:03:14 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 14:03:24 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 14:03:33 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 14:03:42 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 14:03:51 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 14:04:05 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 14:14:36 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 14:16:09 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 15:17:53 analysed: RESULT: no new records. Did you export logs after generating activity? 
+2026-12-03 15:19:14 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 15:20:15 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-03 15:20:26 analysed: RESULT: no new records. Did you export logs after generating activity? 
+2026-12-04 14:35:11 analysed: RESULT: no new records. Did you export logs after generating activity? 
+2026-12-04 14:35:25 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 14:35:34 analysed: RESULT: no new records. Did you export logs after generating activity? 
+2026-12-04 14:35:54 analysed: RESULT: no new records. Did you export logs after generating activity? 
+2026-12-04 14:36:14 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 14:36:29 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 14:38:02 analysed: RESULT: no new records. Did you export logs after generating activity? 
+2026-12-04 14:38:10 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 14:38:19 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 14:38:28 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 14:39:11 analysed: RESULT: no new records. Did you export logs after generating activity? 
+2026-12-04 14:39:20 analysed: RESULT: no new records. Did you export logs after generating activity? 
+2026-12-04 14:39:28 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 14:39:37 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 14:39:52 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 14:40:01 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 14:40:15 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 14:40:35 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 14:40:44 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 14:40:53 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 14:41:07 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 14:41:16 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 14:41:25 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 14:41:56 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 14:42:05 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 14:42:14 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 14:42:51 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 14:43:17 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 14:44:21 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 14:44:42 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 14:44:51 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 14:45:00 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 14:46:27 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 14:46:58 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 16:01:17 analysed: RESULT: no new records. Did you export logs after generating activity? 
+2026-12-04 16:02:05 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 16:04:21 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 16:04:32 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 16:24:55 analysed: RESULT: no new records. Did you export logs after generating activity? 
+2026-12-04 16:25:06 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 16:25:17 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 16:25:53 analysed: RESULT: no new records. Did you export logs after generating activity? 
+2026-12-04 16:26:41 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 16:26:52 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 16:29:27 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 16:29:38 analysed: RESULT: records increased - capture pipeline works. 
+2026-12-04 21:51:12 analysed: RESULT: records increased - capture pipeline works. 

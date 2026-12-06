@@ -1,0 +1,2 @@
+session_id,total_events,failed_logins,successful_logins,unique_usernames,command_count,unique_commands,duration_seconds,stage_count,average_command_interval,label,scenario,origin
+5c7fe2839b1f,14,0,1,1,6,6,152.668,11,10.791,,,controlled_lab

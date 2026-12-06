@@ -1,0 +1,25 @@
+{% extends "portal_base.html" %}
+{% block title %}{{ file.name }}{% endblock %}
+{% block content %}
+<div class="page-head">
+  <h1>{{ file.name }}</h1>
+  <div class="page-actions">
+    <a class="btn btn-ghost" href="/portal/documents">Back to documents</a>
+    <a class="btn btn-blue" href="/portal/documents/{{ file.name }}/download">Download</a>
+  </div>
+</div>
+<div class="panel">
+  <dl class="meta">
+    <dt>Description</dt><dd>{{ file.description }}</dd>
+    <dt>Format</dt><dd>{{ file.format }}</dd>
+    <dt>Size</dt><dd>{{ file.size }}</dd>
+    <dt>Owner</dt><dd>{{ file.owner }}</dd>
+    <dt>Loaded on</dt><dd>{{ file.loaded }}</dd>
+  </dl>
+  {% if preview %}
+  <pre class="preview">{{ preview }}</pre>
+  {% else %}
+  <div class="empty">Preview is not available for this format. Download the file to open it.</div>
+  {% endif %}
+</div>
+{% endblock %}
