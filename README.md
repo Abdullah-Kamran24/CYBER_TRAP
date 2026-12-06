@@ -24,7 +24,6 @@ scores the risk with explainable rules and machine learning, and shows it on a l
 [Attack demo](#-running-an-attack-demonstration) ·
 [Risk scoring](#-explainable-risk-scoring) ·
 [Security](#-security-model) ·
-[Docs](#-documentation)
 
 </div>
 
@@ -333,20 +332,6 @@ The tests use temporary databases and a simulated Docker CLI, so they never touc
 | Safe demo reset | `./scripts/reset_demo_data.sh --dry-run` |
 | Schema version | `python3 -m backend.migrations --status` |
 
-## 📚 Documentation
-
-| Document | Contents |
-|---|---|
-| [RUN_WEBSITE.md](RUN_WEBSITE.md) | Step-by-step setup, operation and troubleshooting |
-| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | System design and data flow |
-| [docs/DATABASE_DESIGN.md](docs/DATABASE_DESIGN.md) | Tables, migrations and relationships |
-| [docs/API_DOCUMENTATION.md](docs/API_DOCUMENTATION.md) | REST and SSE endpoints |
-| [docs/SECURITY.md](docs/SECURITY.md) | Security design and residual risks |
-| [docs/REMOTE_LAB_SETUP.md](docs/REMOTE_LAB_SETUP.md) | Two-laptop LAN setup |
-| [docs/PUBLIC_ACCESS.md](docs/PUBLIC_ACCESS.md) | Optional public mode, CGNAT and router forwarding |
-| [docs/DEMO_GUIDE.md](docs/DEMO_GUIDE.md) | Live demonstration script |
-| [docs/TESTING.md](docs/TESTING.md) | Test strategy and coverage |
-| [UPDATE5_NOTES.md](UPDATE5_NOTES.md) | Latest release notes and rollback |
 
 ## 📸 Screenshots
 
