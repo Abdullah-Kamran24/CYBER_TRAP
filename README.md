@@ -30,11 +30,6 @@ scores the risk with explainable rules and machine learning, and shows it on a l
 
 ---
 
-> [!WARNING]
-> CyberTrap is a **university research and teaching project**. Deploy it only on networks and
-> machines you own or are authorised to use. All credentials, documents and API keys inside the
-> honeypots are **fictional decoys**. Never place real secrets in them.
-
 ## 📖 Overview
 
 CyberTrap lures attackers into two convincing but fake services:
@@ -377,17 +372,12 @@ then remove this comment block's markers to show them:
 - The ML model is an unsupervised anomaly signal. It is never treated as proof of an attack.
 - A source IP is an observed network address, not a verified identity. NAT and VPNs can hide or share addresses.
 
-## 🙏 Acknowledgements
+## Acknowledgements
 
 - [Cowrie](https://github.com/cowrie/cowrie), the SSH/Telnet honeypot
 - [MaxMind GeoLite2](https://dev.maxmind.com/geoip/geolite2-free-geolocation-data) for IP geolocation
 - [scikit-learn](https://scikit-learn.org/), [Flask](https://flask.palletsprojects.com/), [React](https://react.dev/), [Vite](https://vite.dev/) and [Tailwind CSS](https://tailwindcss.com/)
 
-## 📄 License
-
-This project was developed for academic purposes. Add a `LICENSE` file (for example MIT) before
-publishing if you want others to reuse the code. Cowrie and other third-party components keep
-their own licenses.
 
 <div align="center">
 <sub>CyberTrap · Information Security university project · use responsibly</sub>
